@@ -1,0 +1,21 @@
+# Dataset: fetched by scripts/download_data.py
+data/
+
+# Course handouts (not ours to redistribute)
+/CE6146_FinalProject.pdf
+/1151_CE6146_*.pdf
+*:Zone.Identifier
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Secrets
+.env
+kaggle.json
