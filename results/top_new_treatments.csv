@@ -1,0 +1,201 @@
+rank,drug,disease,probability,therapeutic_in_ctd_today
+1,Paclitaxel,Pancreatic Neoplasms,0.849,False
+2,Biperiden,Muscle Rigidity,0.825,False
+3,Doxorubicin,"Carcinoma, Non-Small-Cell Lung",0.818,False
+4,Risperidone,Anxiety Disorders,0.803,False
+5,Benazepril,Cardiomegaly,0.803,False
+6,Etoposide,Ovarian Neoplasms,0.800,False
+7,Pregabalin,Pain,0.784,False
+8,Omeprazole,Esophageal Diseases,0.779,False
+9,Rosiglitazone,Weight Loss,0.772,False
+10,Piperacillin,Sepsis,0.768,False
+11,Paclitaxel,Colonic Neoplasms,0.767,False
+12,Aripiprazole,"Depressive Disorder, Major",0.766,False
+13,Fenofibrate,Atherosclerosis,0.763,False
+14,Metoprolol,Cardiomegaly,0.762,False
+15,Prednisone,Granulomatosis with Polyangiitis,0.761,False
+16,Bromocriptine,"Parkinson Disease, Secondary",0.758,False
+17,Ibuprofen,"Arthritis, Rheumatoid",0.758,False
+18,Ramipril,Cardiomegaly,0.755,False
+19,Acetylcysteine,"Liver Cirrhosis, Experimental",0.748,False
+20,Nadolol,"Arrhythmias, Cardiac",0.746,False
+21,Olanzapine,Personality Disorders,0.739,False
+22,Amoxicillin,Staphylococcal Infections,0.722,False
+23,Dopamine,Bradycardia,0.722,False
+24,Bezafibrate,Metabolic Syndrome,0.721,False
+25,Methylprednisolone,Inflammation,0.721,False
+26,Phenytoin,"Epilepsies, Myoclonic",0.721,True
+27,Citalopram,Schizophrenia,0.718,False
+28,Prednisolone,"Pemphigoid, Bullous",0.717,False
+29,Zuclopenthixol,Schizophrenia,0.713,False
+30,Procyclidine,Catalepsy,0.709,False
+31,Docetaxel,Carcinoma,0.708,False
+32,Vincristine,Neoplasms,0.707,False
+33,Resveratrol,Lung Neoplasms,0.706,False
+34,Physostigmine,Muscle Rigidity,0.705,False
+35,Physostigmine,Paralysis,0.703,False
+36,Bisoprolol,"Arrhythmias, Cardiac",0.700,False
+37,Fluphenazine,Depressive Disorder,0.700,False
+38,Diltiazem,Cardiomegaly,0.695,False
+39,Prednisone,Autoimmune Diseases,0.695,False
+40,Perindopril,Heart Failure,0.694,False
+41,Benzatropine,Hypokinesia,0.693,False
+42,Nifedipine,Myocardial Reperfusion Injury,0.692,False
+43,Clozapine,Anxiety Disorders,0.692,False
+44,Prednisolone,"Purpura, Thrombocytopenic, Idiopathic",0.691,False
+45,Epirubicin,Neoplasms,0.691,False
+46,Vincristine,Glioblastoma,0.690,False
+47,Prednisone,"Glomerulonephritis, Membranoproliferative",0.687,False
+48,Vincristine,Melanoma,0.687,False
+49,Carvedilol,Coronary Disease,0.684,False
+50,Flurbiprofen,Osteoarthritis,0.684,False
+51,Quetiapine,Autistic Disorder,0.682,False
+52,Baclofen,Tremor,0.681,False
+53,Cyclophosphamide,Wilms Tumor,0.681,False
+54,Nifedipine,"Vasospasm, Intracranial",0.681,False
+55,Atenolol,Ventricular Premature Complexes,0.680,False
+56,Ziprasidone,Depressive Disorder,0.679,False
+57,Acenocoumarol,Thrombosis,0.676,False
+58,Vincristine,"Carcinoma, Non-Small-Cell Lung",0.676,False
+59,Acetylcysteine,Weight Loss,0.675,True
+60,Acetaminophen,Edema,0.674,False
+61,Prednisone,Psoriasis,0.674,False
+62,Warfarin,Embolism and Thrombosis,0.672,False
+63,Clonazepam,Psychotic Disorders,0.672,False
+64,Ciprofloxacin,Pneumococcal Infections,0.671,False
+65,Ciprofloxacin,Respiratory Tract Infections,0.671,False
+66,Phenytoin,Brain Injuries,0.670,False
+67,Doxorubicin,Glioma,0.669,False
+68,Simvastatin,Cardiovascular Diseases,0.668,False
+69,Clofibrate,Hyperlipoproteinemia Type II,0.667,False
+70,Etoposide,Glioblastoma,0.665,False
+71,Carvedilol,Cardiovascular Diseases,0.664,False
+72,Carvedilol,Coronary Artery Disease,0.664,False
+73,Clodronic acid,Osteoporosis,0.664,False
+74,Docetaxel,Colorectal Neoplasms,0.663,False
+75,Prednisone,"Encephalomyelitis, Autoimmune, Experimental",0.662,False
+76,Prednisolone,Urticaria,0.661,False
+77,Baclofen,"Pain, Postoperative",0.657,False
+78,Curcumin,Neoplasm Metastasis,0.657,False
+79,Bezafibrate,Hyperlipoproteinemia Type IV,0.656,False
+80,Baclofen,Fasciculation,0.656,False
+81,Ajmaline,Tachycardia,0.656,False
+82,Methotrexate,Neoplasms,0.655,False
+83,Milrinone,"Ventricular Dysfunction, Left",0.655,False
+84,Methylprednisolone,Edema,0.655,True
+85,Arsenic trioxide,Colonic Neoplasms,0.653,False
+86,Pentazocine,Hyperalgesia,0.653,False
+87,Clozapine,Autistic Disorder,0.652,False
+88,Nicorandil,Hypertension,0.651,False
+89,Naproxen,Hyperalgesia,0.651,False
+90,Sotalol,Hypertension,0.650,False
+91,Foscarnet,Hepatitis B,0.649,False
+92,Ceftriaxone,Pseudomonas Infections,0.648,False
+93,Nitroglycerin,Pulmonary Embolism,0.645,False
+94,Biperiden,Hypokinesia,0.645,False
+95,Piroxicam,Arthritis,0.645,False
+96,Lipoic acid,Necrosis,0.645,False
+97,Resveratrol,Emphysema,0.645,False
+98,Irbesartan,"Ventricular Dysfunction, Left",0.644,False
+99,Trandolapril,Cardiomegaly,0.642,False
+100,Salbutamol,Pulmonary Edema,0.642,False
+101,Diltiazem,Ventricular Premature Complexes,0.642,False
+102,Zidovudine,HIV Seropositivity,0.640,False
+103,Indomethacin,Low Back Pain,0.640,False
+104,Naloxone,Amphetamine-Related Disorders,0.639,False
+105,Baclofen,Epilepsy,0.639,False
+106,Pantoprazole,Duodenal Ulcer,0.635,False
+107,Diazepam,Sleep Wake Disorders,0.635,False
+108,Phenytoin,"Spasms, Infantile",0.635,False
+109,Resveratrol,Myocardial Ischemia,0.634,False
+110,Alfacalcidol,Hyperparathyroidism,0.633,False
+111,Valsartan,"Glomerulosclerosis, Focal Segmental",0.633,False
+112,Olmesartan,"Hypertrophy, Left Ventricular",0.632,False
+113,Amoxicillin,Pneumonia,0.632,False
+114,Fluoxetine,Attention Deficit Disorder with Hyperactivity,0.631,False
+115,Benazepril,Myocardial Infarction,0.630,False
+116,Ceftazidime,Bacterial Infections,0.629,False
+117,Paclitaxel,"Cell Transformation, Neoplastic",0.628,False
+118,Hydrochlorothiazide,Diabetic Nephropathies,0.627,False
+119,Mepivacaine,"Pain, Postoperative",0.627,False
+120,Curcumin,Adenocarcinoma,0.626,False
+121,Amlodipine,"Ventricular Dysfunction, Left",0.626,False
+122,Rosiglitazone,Hypertriglyceridemia,0.626,False
+123,Methylphenidate,Schizophrenia,0.626,False
+124,Dapagliflozin,"Diabetes Mellitus, Type 2",0.626,False
+125,Curcumin,"Mammary Neoplasms, Experimental",0.626,False
+126,Rabeprazole,Peptic Ulcer,0.622,False
+127,Trazodone,Cocaine-Related Disorders,0.622,False
+128,Docetaxel,Liver Neoplasms,0.622,False
+129,Baclofen,Brain Injuries,0.621,False
+130,Oxprenolol,Atrial Fibrillation,0.620,False
+131,Amoxicillin,Bacteremia,0.620,False
+132,Vincristine,Head and Neck Neoplasms,0.620,False
+133,Arsenic trioxide,"Lymphoma, Non-Hodgkin",0.620,False
+134,Ifosfamide,Multiple Myeloma,0.620,False
+135,Furosemide,"Ventricular Dysfunction, Left",0.619,False
+136,Docetaxel,Small Cell Lung Carcinoma,0.619,False
+137,Buspirone,Hyperkinesis,0.618,False
+138,Curcumin,Colorectal Neoplasms,0.618,False
+139,Leuprolide,Breast Neoplasms,0.618,False
+140,Vindesine,Neoplasm Metastasis,0.618,False
+141,Ribavirin,Hepatitis B,0.617,False
+142,Nicardipine,Myocardial Infarction,0.617,False
+143,Amlodipine,Heart Failure,0.616,False
+144,Cimetidine,Stomach Diseases,0.616,False
+145,Fenofibrate,Hypoalphalipoproteinemias,0.615,False
+146,Naloxone,Psychomotor Agitation,0.615,False
+147,Valproic acid,"Dyskinesia, Drug-Induced",0.614,False
+148,Nortriptyline,Anxiety Disorders,0.613,False
+149,Meticillin,Urinary Tract Infections,0.613,False
+150,Docetaxel,Head and Neck Neoplasms,0.613,False
+151,Thalidomide,Psoriasis,0.613,False
+152,Curcumin,Reperfusion Injury,0.613,False
+153,Rosiglitazone,Proteinuria,0.612,False
+154,Curcumin,Hyperplasia,0.611,False
+155,Etoposide,Neoplasm Metastasis,0.611,False
+156,Procyclidine,Movement Disorders,0.611,False
+157,Prednisolone,"Glomerulosclerosis, Focal Segmental",0.611,False
+158,Cimetidine,Gastrointestinal Diseases,0.610,False
+159,Cilazapril,"Hypertrophy, Left Ventricular",0.610,False
+160,Vitamin C,Brain Injuries,0.610,True
+161,Apraclonidine,Glaucoma,0.608,False
+162,Pioglitazone,Fatty Liver,0.608,False
+163,Troglitazone,"Neoplasms, Experimental",0.608,False
+164,Primidone,Status Epilepticus,0.608,False
+165,Rosuvastatin,Atherosclerosis,0.606,False
+166,Montelukast,Edema,0.606,False
+167,Hydralazine,"Hypertrophy, Left Ventricular",0.605,False
+168,Trifluoperazine,Mental Disorders,0.605,False
+169,Dexamethasone,Postoperative Complications,0.604,False
+170,Thiopental,Epilepsy,0.604,False
+171,Desloratadine,"Rhinitis, Allergic, Perennial",0.604,False
+172,alpha-Tocopherol succinate,Inflammation,0.603,False
+173,Nifedipine,Pain,0.603,False
+174,Zonisamide,"Epilepsy, Absence",0.603,False
+175,Curcumin,Liver Neoplasms,0.602,False
+176,Prednisolone,Anaphylaxis,0.601,False
+177,Ceftazidime,Sepsis,0.601,False
+178,Buspirone,Schizophrenia,0.601,False
+179,Tizanidine,"Pain, Postoperative",0.601,False
+180,Oxprenolol,"Tachycardia, Ventricular",0.601,False
+181,Quetiapine,Personality Disorders,0.600,False
+182,Valsartan,"Kidney Failure, Chronic",0.600,False
+183,Buspirone,Mental Disorders,0.599,False
+184,Minocycline,Escherichia coli Infections,0.598,False
+185,Arsenic trioxide,Lymphoma,0.597,False
+186,Paroxetine,Schizophrenia,0.596,False
+187,Paclitaxel,"Carcinoma, Renal Cell",0.596,False
+188,Capecitabine,Lung Neoplasms,0.596,False
+189,Curcumin,"Liver Neoplasms, Experimental",0.595,False
+190,Curcumin,Liver Cirrhosis,0.594,False
+191,Carbamazepine,Anxiety Disorders,0.593,False
+192,Etoposide,Uterine Cervical Neoplasms,0.593,False
+193,Hydroxychloroquine,"Malaria, Falciparum",0.593,False
+194,Bivalirudin,Venous Thrombosis,0.592,False
+195,Etoposide,Melanoma,0.592,False
+196,Simvastatin,"Ventricular Dysfunction, Left",0.592,False
+197,Indomethacin,Pancreatic Neoplasms,0.591,False
+198,Doxorubicin,Medulloblastoma,0.591,False
+199,Enalapril,Myocardial Reperfusion Injury,0.590,False
+200,Loratadine,Rhinitis,0.590,False

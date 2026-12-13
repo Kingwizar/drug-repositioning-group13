@@ -1,0 +1,8 @@
+quantity,value
+ctd_release,Tue Nov 24 13:17:47 EST 2026
+drugs_found_in_ctd,1405
+known_pairs_of_those_drugs,41846
+therapeutic_only,13191
+therapeutic_and_marker,2752
+marker_only,25878
+not_in_ctd_today,25

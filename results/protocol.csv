@@ -1,0 +1,61 @@
+setting,method,negatives,fold,auroc,auprc
+known_drugs,popularity,all unlisted pairs,0,0.9150015258250452,0.09378009291235351
+known_drugs,popularity,"random, 1:1",0,0.9153869763878513,0.911712028452299
+known_drugs,popularity,"easy, 1:1",0,0.9669248913776375,0.974607107638523
+known_drugs,neighbour_attention,all unlisted pairs,0,0.9543158014388852,0.21561303082294117
+known_drugs,neighbour_attention,"random, 1:1",0,0.9547764289085136,0.9539909657098038
+known_drugs,neighbour_attention,"easy, 1:1",0,0.9803809975263633,0.9828512799321623
+known_drugs,popularity,all unlisted pairs,1,0.914651849866659,0.09471005595632076
+known_drugs,popularity,"random, 1:1",1,0.9146156240658877,0.9101444771822863
+known_drugs,popularity,"easy, 1:1",1,0.9661951543349521,0.9741204210519857
+known_drugs,neighbour_attention,all unlisted pairs,1,0.9512974419249136,0.21259429241851582
+known_drugs,neighbour_attention,"random, 1:1",1,0.9514444713163472,0.949166487165339
+known_drugs,neighbour_attention,"easy, 1:1",1,0.9787828358674944,0.9815860021450565
+known_drugs,popularity,all unlisted pairs,2,0.9129210695531579,0.092094280525583
+known_drugs,popularity,"random, 1:1",2,0.9111976472388205,0.9072361252029358
+known_drugs,popularity,"easy, 1:1",2,0.9644096252411836,0.9727153437227991
+known_drugs,neighbour_attention,all unlisted pairs,2,0.9534392538925878,0.20850327609070915
+known_drugs,neighbour_attention,"random, 1:1",2,0.9524265569618102,0.9506047418961937
+known_drugs,neighbour_attention,"easy, 1:1",2,0.9792408401261379,0.981408015184539
+known_drugs,popularity,all unlisted pairs,3,0.9157469912674383,0.09224326846278605
+known_drugs,popularity,"random, 1:1",3,0.915076332696119,0.9110721980631054
+known_drugs,popularity,"easy, 1:1",3,0.9666317659090451,0.9746814797062993
+known_drugs,neighbour_attention,all unlisted pairs,3,0.9537489022291608,0.20729294887926342
+known_drugs,neighbour_attention,"random, 1:1",3,0.9525437409388512,0.9514548166464054
+known_drugs,neighbour_attention,"easy, 1:1",3,0.978982739165553,0.9814451075802132
+known_drugs,popularity,all unlisted pairs,4,0.9166600378253543,0.09215196477832618
+known_drugs,popularity,"random, 1:1",4,0.9153913828531881,0.9115594696956723
+known_drugs,popularity,"easy, 1:1",4,0.9679118668451393,0.9751904276161893
+known_drugs,neighbour_attention,all unlisted pairs,4,0.9546270081386965,0.21052990033519303
+known_drugs,neighbour_attention,"random, 1:1",4,0.9542667897064185,0.9526134141197451
+known_drugs,neighbour_attention,"easy, 1:1",4,0.9803737868015248,0.9823180420554796
+new_drugs,popularity,all unlisted pairs,0,0.8418193721536386,0.12136483694012211
+new_drugs,popularity,"random, 1:1",0,0.8455874856578404,0.8324442286112046
+new_drugs,popularity,"easy, 1:1",0,0.8501505769139239,0.8510247124730266
+new_drugs,neighbour_attention,all unlisted pairs,0,0.9230118829786412,0.3307649546252867
+new_drugs,neighbour_attention,"random, 1:1",0,0.924812608211772,0.92454901696518
+new_drugs,neighbour_attention,"easy, 1:1",0,0.9266564104429755,0.9279856139602417
+new_drugs,popularity,all unlisted pairs,1,0.8326632076482725,0.1104560167454533
+new_drugs,popularity,"random, 1:1",1,0.8358800396860414,0.825134337164076
+new_drugs,popularity,"easy, 1:1",1,0.8449835323514044,0.8483876289999626
+new_drugs,neighbour_attention,all unlisted pairs,1,0.9174969014804065,0.28681040140871505
+new_drugs,neighbour_attention,"random, 1:1",1,0.9208011777502909,0.9194506660052753
+new_drugs,neighbour_attention,"easy, 1:1",1,0.9248546782752789,0.9246134405179388
+new_drugs,popularity,all unlisted pairs,2,0.8367349023684649,0.11542275806900312
+new_drugs,popularity,"random, 1:1",2,0.8338945835540263,0.8214788533434549
+new_drugs,popularity,"easy, 1:1",2,0.8473164486167589,0.849168899622666
+new_drugs,neighbour_attention,all unlisted pairs,2,0.9239613147822003,0.3254403648860474
+new_drugs,neighbour_attention,"random, 1:1",2,0.9233599948847362,0.9223083250652709
+new_drugs,neighbour_attention,"easy, 1:1",2,0.9303317645397602,0.9300397466454118
+new_drugs,popularity,all unlisted pairs,3,0.8437376624706522,0.11198351897969692
+new_drugs,popularity,"random, 1:1",3,0.8458998727637415,0.8321278045153657
+new_drugs,popularity,"easy, 1:1",3,0.8563414880545224,0.8588130310933533
+new_drugs,neighbour_attention,all unlisted pairs,3,0.9240755997756405,0.31027302031821824
+new_drugs,neighbour_attention,"random, 1:1",3,0.9245831310266439,0.9224893273692962
+new_drugs,neighbour_attention,"easy, 1:1",3,0.9296462440381645,0.929592269069386
+new_drugs,popularity,all unlisted pairs,4,0.8296632920820519,0.12331313159650042
+new_drugs,popularity,"random, 1:1",4,0.8336289190805254,0.8225086029863116
+new_drugs,popularity,"easy, 1:1",4,0.8409107561639647,0.8449235164378863
+new_drugs,neighbour_attention,all unlisted pairs,4,0.9207952232751764,0.3520165496691599
+new_drugs,neighbour_attention,"random, 1:1",4,0.9211899323495252,0.9204036308250922
+new_drugs,neighbour_attention,"easy, 1:1",4,0.9262893986660614,0.9278979291293377

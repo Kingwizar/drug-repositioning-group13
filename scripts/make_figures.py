@@ -1,0 +1,201 @@
+"""Draw every figure of the project from the CSV files in results/.
+
+Usage: python scripts/make_figures.py
+"""
+
+import sys
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
+import pandas as pd  # noqa: E402
+from matplotlib.ticker import FuncFormatter, PercentFormatter  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+RESULTS, FIGURES = ROOT / "results", ROOT / "figures"
+
+INK, MUTED, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
+BLUE, ORANGE, GRAY = "#257de0", "#f47230", "#b4b4b4"
+
+METHOD_NAMES = {
+    "neighbour_attention": "Neighbour attention (ours)",
+    "two_tower": "Two-tower network (ours)",
+    "ridge": "Kernel ridge",
+    "knn": "Nearest neighbours",
+    "svd": "Matrix factorisation",
+    "popularity": "Popularity",
+}
+OURS = {"neighbour_attention", "two_tower"}
+SETTING_NAMES = {"known_drugs": "Known drugs: complete the list", "new_drugs": "New drugs: never seen in training"}
+
+plt.rcParams.update({
+    "font.family": "sans-serif", "font.sans-serif": ["Inter", "Segoe UI", "Arial", "DejaVu Sans"],
+    "font.size": 11, "text.color": INK, "axes.labelcolor": MUTED, "xtick.color": MUTED, "ytick.color": INK,
+    "axes.edgecolor": AXIS, "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False,
+    "axes.grid": True, "axes.grid.axis": "x", "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
+    "ytick.major.size": 0, "xtick.major.size": 0, "axes.titlesize": 12, "axes.titleweight": "bold",
+    "axes.titlelocation": "left", "axes.titlepad": 12, "savefig.dpi": 200, "savefig.bbox": "tight",
+    "savefig.pad_inches": 0.2, "legend.frameon": False,
+})
+
+
+def save(fig: plt.Figure, name: str) -> None:
+    fig.savefig(FIGURES / f"{name}.png")
+    plt.close(fig)
+    print(f"figures/{name}.png")
+
+
+def bars(ax, names, values, colors, errors=None, fmt="{:.2f}") -> None:
+    """Horizontal bars, first name on top, value written after the bar (and its error)."""
+    y = np.arange(len(names))[::-1]
+    values = np.asarray(values)
+    ax.barh(y, values, height=0.56, color=colors)
+    if errors is not None:
+        ax.errorbar(values, y, xerr=errors, fmt="none", ecolor=INK, elinewidth=1, capsize=2.5)
+    reach = values + (0 if errors is None else np.asarray(errors))
+    for yi, value, end in zip(y, values, reach):
+        ax.annotate(fmt.format(value), (end, yi), xytext=(6, 0), textcoords="offset points", va="center", color=INK)
+    ax.set_yticks(y, names)
+    ax.set_xlim(0, reach.max() * 1.16)
+
+
+def composition() -> None:
+    from drugrepo.ctd import load_evidence
+    from drugrepo.data import load_tables
+
+    drugs, diseases, labels = load_tables()
+    therapeutic, marker, _, _ = load_evidence(drugs, diseases)
+    known = labels > 0
+    treats, only_marker = known & therapeutic, known & marker & ~therapeutic
+    top = np.argsort(-known.sum(0))[:15]
+    y = np.arange(len(top))[::-1]
+    fig, ax = plt.subplots(figsize=(8.6, 5.6))
+    a, b = treats.sum(0)[top], only_marker.sum(0)[top]
+    ax.barh(y, a, height=0.6, color=BLUE, label="Treats it")
+    ax.barh(y, b, left=a, height=0.6, color=ORANGE, label="Causes it or is otherwise involved", edgecolor="white", linewidth=1.2)
+    names = diseases["DiseaseName"].to_numpy()[top]
+    ax.set_yticks(y, [n.replace("Chemical and Drug Induced Liver Injury", "Drug-induced liver injury") for n in names])
+    ax.set_xlabel("Drugs linked to the disease in the dataset")
+    ax.legend(loc="lower right")
+    save(fig, "dataset_composition")
+
+
+def benchmark() -> None:
+    table = pd.read_csv(RESULTS / "benchmark.csv")
+    table = table[table["views"].isin(["all", "none"])]
+    fig, axes = plt.subplots(1, 2, figsize=(12, 3.9))
+    for ax, setting in zip(axes, SETTING_NAMES):
+        part = table[table["setting"] == setting].groupby("method")[["auprc", "base_rate"]].agg(["mean", "std"])
+        part = part.sort_values(("auprc", "mean"), ascending=False)
+        bars(
+            ax, [METHOD_NAMES[m] for m in part.index], part["auprc", "mean"],
+            [BLUE if m in OURS else GRAY for m in part.index], part["auprc", "std"], "{:.3f}",
+        )
+        ax.set_title(SETTING_NAMES[setting])
+        ax.set_xlabel(f"AUPRC, mean and SD over 5 folds (random = {part['base_rate', 'mean'].iloc[0]:.3f})")
+    fig.tight_layout(w_pad=3)
+    save(fig, "benchmark")
+
+
+def protocol() -> None:
+    table = pd.read_csv(RESULTS / "protocol.csv")
+    table = table[table["setting"] == "known_drugs"]
+    mean = table.groupby(["method", "negatives"])[["auroc", "auprc"]].mean()
+    choices = ["easy, 1:1", "random, 1:1", "all unlisted pairs"]
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.3), sharey=True)
+    for ax, metric in zip(axes, ["auroc", "auprc"]):
+        y = np.arange(len(choices))[::-1]
+        for offset, method, color in [(0.19, "neighbour_attention", BLUE), (-0.19, "popularity", GRAY)]:
+            values = mean.loc[method].loc[choices, metric]
+            ax.barh(y + offset, values, height=0.34, color=color, label=METHOD_NAMES[method])
+            for yi, v in zip(y + offset, values):
+                ax.annotate(f"{v:.2f}", (v, yi), xytext=(5, 0), textcoords="offset points", va="center")
+        ax.set_yticks(y, ["Easy negatives, 1:1", "Random negatives, 1:1", "All unlisted pairs"])
+        ax.set_xlim(0, 1.12)
+        ax.set_xticks(np.arange(0, 1.01, 0.25))
+        ax.set_title(metric.upper())
+    handles, names = axes[0].get_legend_handles_labels()
+    fig.legend(handles, names, loc="lower center", ncols=2, bbox_to_anchor=(0.55, -0.06))
+    fig.tight_layout(w_pad=2)
+    save(fig, "protocol")
+
+
+def ablation() -> None:
+    table = pd.read_csv(RESULTS / "ablation.csv").groupby("views")["auprc"].agg(["mean", "std"])
+    full = pd.read_csv(RESULTS / "benchmark.csv").query("setting == 'new_drugs'").groupby(["method", "views"])["auprc"].mean()
+    part = table[table.index.str.startswith("only")].sort_values("mean", ascending=False)
+    fig, ax = plt.subplots(figsize=(7.6, 3.8))
+    names = {
+        "structure": "Chemical structure", "targets": "Protein targets", "categories": "Drug categories",
+        "mechanism": "Mechanism text", "pharmacology": "Pharmacology text", "description": "Description text",
+    }
+    views = [v.removeprefix("only ") for v in part.index]
+    bars(ax, [names[v] for v in views], part["mean"], [GRAY if v in ("structure", "targets") else BLUE for v in views], part["std"], "{:.3f}")
+    ax.set_xlabel("AUPRC on new drugs, network given a single source")
+    ax.set_xlim(0, full["neighbour_attention", "all"] * 1.22)
+    for value, label in [(full["neighbour_attention", "all"], "All six"), (full["popularity", "none"], "Popularity")]:
+        ax.axvline(value, color=MUTED, linewidth=1.5, linestyle=(0, (6, 4)))
+        ax.annotate(f"{label}: {value:.3f}", (value, 1), xycoords=("data", "axes fraction"), xytext=(0, 4),
+                    textcoords="offset points", ha="center", color=MUTED)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (GRAY, BLUE)]
+    ax.legend(handles, ["Known before any clinical use", "Written about the approved drug"], loc="upper center",
+              bbox_to_anchor=(0.4, -0.2), ncols=2)
+    save(fig, "ablation")
+
+
+def evidence() -> None:
+    table = pd.read_csv(RESULTS / "evidence.csv").query("method == 'network'")
+    table = table.groupby(["setting", "trained_on"]).mean(numeric_only=True)
+    trained = ["all links", "treatments only"]
+    fig, axes = plt.subplots(1, 2, figsize=(11, 2.5), width_ratios=[1, 1.25])
+    part = table.loc["new_drugs"].loc[trained]
+    names = ["Trained on all links", "Trained on treatments only"]
+    bars(axes[0], names, part["treatment_vs_marker_auroc"], [GRAY, BLUE])
+    axes[0].set_xlim(0, 1)
+    axes[0].axvline(0.5, color=MUTED, linewidth=1.5, linestyle=(0, (6, 4)))
+    axes[0].annotate("Coin flip: 0.50", (0.5, 1), xycoords=("data", "axes fraction"), xytext=(0, 4),
+                     textcoords="offset points", ha="center", color=MUTED)
+    axes[0].set_xlabel("AUROC, treatments ranked above side effects")
+    y = [1, 0]
+    a, b = part["top10_treatment"], part["top10_marker_only"]
+    axes[1].barh(y, a, height=0.5, color=BLUE, label="Treatment")
+    axes[1].barh(y, b, left=a, height=0.5, color=ORANGE, label="Side effect or marker", edgecolor="white", linewidth=1.2)
+    for yi, va, vb in zip(y, a, b):
+        axes[1].annotate(f"{va:.0%}", (va / 2, yi), ha="center", va="center", color="white", weight="bold")
+        axes[1].annotate(f"{vb:.0%}", (va + vb / 2, yi), ha="center", va="center", color="white", weight="bold")
+    axes[1].set_yticks(y, names)
+    axes[1].set_xlim(0, 0.6)
+    axes[1].xaxis.set_major_formatter(PercentFormatter(1, decimals=0))
+    axes[1].set_xlabel("Share of each drug's top 10 that is a known link")
+    axes[1].legend(loc="upper center", bbox_to_anchor=(0.5, 1.24), ncols=2)
+    fig.tight_layout(w_pad=3)
+    save(fig, "evidence")
+
+
+def new_links() -> None:
+    table = pd.read_csv(RESULTS / "new_links.csv").set_index(["method", "trained_on"])
+    names = {
+        ("network", "treatments only"): "Network, on treatments",
+        ("network", "all links"): "Network, on all links",
+        ("popularity", "treatments only"): "Popularity, on treatments",
+        ("ridge", "treatments only"): "Kernel ridge, on treatments",
+        ("svd", "all links"): "Matrix factorisation",
+    }
+    part = table.loc[list(names)].sort_values("confirmed_in_top_1000", ascending=False)
+    chance = part["base_rate"].iloc[0] * 1000
+    fig, ax = plt.subplots(figsize=(7.6, 3.2))
+    bars(ax, [names[m] for m in part.index], part["confirmed_in_top_1000"],
+         [BLUE if m[0] == "network" else GRAY for m in part.index], fmt="{:.0f}")
+    ax.set_xlabel(f"Confirmed treatments among the 1,000 best-ranked unlisted pairs (by chance: {chance:.1f})")
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}"))
+    save(fig, "new_links")
+
+
+if __name__ == "__main__":
+    FIGURES.mkdir(exist_ok=True)
+    for draw in [composition, benchmark, protocol, ablation, evidence, new_links]:
+        draw()
