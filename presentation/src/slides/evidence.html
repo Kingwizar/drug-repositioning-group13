@@ -1,0 +1,14 @@
+<section id="evidence" data-transition="fade">
+<p class="eyebrow">FINDING 4 · FIXING WHAT IT LEARNS</p>
+<h2>Train on treatments only, and it stops predicting harm</h2>
+<div class="figcard" style="margin-top:28px"><img src="/_blob/fdcf4bd8e64a00f7b898fb6b6a0dabd3" alt="Left: AUROC for ranking treatments above side effects is 0.54 when trained on all links and 0.77 when trained on treatments only. Right: the share of each drug's top ten that is a treatment rises from 20 to 27 percent while side effects fall from 18 to 6 percent." style="width:1664px; height:361px; object-fit:contain"></div>
+<div class="cols" style="margin-top:36px">
+<div class="col">
+<p class="body" style="font-size:28px">Trained on all 42,200 links, the network cannot tell a treatment from a side effect at all: AUROC <b>0.54</b>, a coin flip. It was never asked to.</p>
+</div>
+<div class="col">
+<p class="body" style="font-size:28px">Trained on CTD&rsquo;s therapeutic links only, the same architecture reaches <b>0.77</b> on drugs it has never seen, and treatment AUPRC rises from 0.165 to <b>0.261</b>.</p>
+</div>
+</div>
+<aside>Changing the supervision helped far more than anything we did to the architecture. The right-hand panel is the practical version of the same point: in the top ten suggestions for an unseen drug, side effects drop from eighteen percent to six. Note this needed no new features and no new model — only labels that mean what we actually want to predict. The CTD evidence labels are the target here, never an input.</aside>
+</section>

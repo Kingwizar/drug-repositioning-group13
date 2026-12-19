@@ -1,0 +1,22 @@
+<section id="thanks" class="accent" data-transition="fade">
+<p class="eyebrow">GROUP 13 · CE6146</p>
+<div class="spacer"></div>
+<h1>Thank you</h1>
+<p class="sub">Questions welcome &mdash; especially about the protocol.</p>
+<p class="big-link">github.com/Kingwizar/drug-repositioning-group13</p>
+<div class="spacer"></div>
+<p class="note">Code, the five result tables, all six figures, and the tests behind them.</p>
+<aside>Answers we have ready.
+
+Why is your AUPRC so much lower than published papers? Because we score every unlisted pair instead of sampling negatives. Slide seven shows the same predictions reaching 0.98 under the usual protocol. The model is not worse; the ruler is different.
+
+Is attention really doing anything? On known drugs, yes — 0.211 against 0.162 for the best baseline. On new drugs the margin over kernel ridge is 0.020 against a fold spread of 0.024, so we do not claim it there. Its clearest value is the external test and the fact that it names the neighbours behind each prediction.
+
+Why not fine-tune PubMedBERT? 1,410 drugs. There is no realistic way to fine-tune a language model on that without memorising it; frozen embeddings plus a small encoder is the honest choice at this scale.
+
+Why not a graph neural network? It is the obvious next step and we say so. We used the disease side only as features, never as a graph, so a bipartite GNN is the first thing we would add.
+
+How do you know the new-drug split does not leak? The molecule grouping by InChIKey skeleton, plus a test that asserts no group straddles a fold and no drug attends to its own variants.
+
+What would you do with another two weeks? Build the disease graph, and repeat the protocol experiment on a second benchmark to show the effect is not specific to this dataset.</aside>
+</section>

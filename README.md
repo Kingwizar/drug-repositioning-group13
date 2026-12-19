@@ -6,6 +6,9 @@ Presentation: 24 December 2026.
 Drug repositioning means finding new therapeutic uses for existing drugs. We predict, for a
 (drug, disease) pair, whether the drug is associated with the disease.
 
+The slides for the talk, and the script that goes with them, are in
+[`presentation/`](presentation/) — open `presentation/index.html` in a browser.
+
 ## What we found
 
 **1. The dataset is mostly side effects, not treatments.** Its 42,200 "associations" come from CTD,
@@ -214,8 +217,9 @@ Feature building (fingerprints and PubMedBERT embeddings) runs once on first use
 | `drugrepo/baselines.py` | Popularity, nearest neighbours, kernel ridge, matrix factorisation |
 | `drugrepo/metrics.py` | AUROC, AUPRC, per-drug AUROC, hit@10, precision@10 |
 | `drugrepo/ctd.py` | Matching the dataset to CTD (analysis only, never a model input) |
-| `scripts/` | Download, run experiments, draw figures, predict |
+| `scripts/` | Download, run experiments, draw figures, predict, build the slides |
 | `results/`, `figures/` | Every number and figure in this README |
+| `presentation/` | The eighteen slides we present, and the speaker script |
 
 ## Data
 

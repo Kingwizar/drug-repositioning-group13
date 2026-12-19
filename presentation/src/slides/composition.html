@@ -1,0 +1,13 @@
+<section id="composition" data-transition="fade">
+<p class="eyebrow">FINDING 1 · WHAT THE LABELS MEAN</p>
+<h2>62% of the links are side effects, not treatments</h2>
+<div class="figrow">
+<div class="figcard"><img src="/_blob/f8f5cf2627b71214c92e8be1ad47be8d" alt="Stacked bars for the fifteen most frequent diseases, split into drugs that treat them and drugs that cause them. Side effects dominate most bars; drug-induced liver injury is the largest, almost entirely side effect." style="width:980px; height:518px; object-fit:contain"></div>
+<div class="figcol">
+<p style="font-size:28px">The source database, CTD, labels every link either <b>therapeutic</b> or <b>marker/mechanism</b>. The Kaggle files dropped that label.</p>
+<p style="font-size:28px; color:#4e5f75">We matched 1,405 of the 1,410 drugs back to CTD and recovered it: <b>15,943</b> treatments against <b>25,878</b> side effects or disease markers.</p>
+<p style="font-size:28px; color:#4e5f75">The single most frequent &ldquo;association&rdquo; in a dataset named for drug repositioning is drug-induced liver injury.</p>
+</div>
+</div>
+<aside>This is the first thing we checked and it reframed the project. CTD distinguishes a drug that treats a disease from a drug that causes it, and the Kaggle version keeps only the fact that a link exists. So a model trained on this data as published learns to predict harm just as readily as benefit. We use the CTD labels only for analysis and for the experiment on slide nine; they are never a model input.</aside>
+</section>

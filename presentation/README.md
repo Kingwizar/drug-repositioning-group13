@@ -1,0 +1,41 @@
+# Presentation
+
+The slides we give in class on 24 December 2026, and the script that goes with them. Eighteen
+slides, about twenty minutes.
+
+Open **`index.html`** in any browser. Arrow keys, page keys or the space bar step through the deck;
+scrolling works too. The slides are 1920 × 1080 and scale to the window.
+
+**`speaker-notes.md`** holds the words for each slide, in order, plus the running order and the
+section each slide belongs to. The last entry also carries six questions we expect and the answers
+we would give.
+
+## What is in each slide
+
+| # | Slide | What it shows |
+|---|---|---|
+| 1–5 | Cover, roadmap, the task, the six feature views, what the labels mean | 62% of the links in the dataset are side effects, not treatments |
+| 6–7 | The two cross-validation settings, the negative-sampling experiment | The same model scores 0.21 or 0.98 depending only on how negatives are chosen |
+| 8–9 | The two networks, the benchmark against four baselines | Both networks beat every baseline in both settings |
+| 10–13 | The ablation, both halves; treatments versus side effects; the external test | The signal is in prose written about already-approved drugs |
+| 14–18 | A worked prediction, how the work is checked, the limits, what we take away | |
+
+Every figure in `assets/` is produced by `scripts/make_figures.py`, except
+`ablation_single_source.png`, which is the left panel of `figures/ablation.png` as it stood when the
+deck was built.
+
+## Making a PDF, or taking it into Canva
+
+Open `index.html`, print it (`Ctrl`/`Cmd` + `P`), choose *Save as PDF*, set margins to none and
+switch background graphics on. The print stylesheet puts one slide on each page at full size.
+
+Canva imports that PDF directly (*Create a design* → *Import file*), which is how to add transitions
+or animations on top of these layouts. Each slide is built from separate blocks — heading, figure,
+text column, cards — so they stay independent elements after the import.
+
+## Editing
+
+`src/` holds the deck sources: `deck.json` is the running order, `deck.css` the shared styling, and
+`src/slides/<id>.html` one file per slide. Each slide file ends with an `<aside>` holding that
+slide's speaker note. `index.html` is generated from those files, with the notes stripped and the
+image paths pointed at `assets/`, so edit `src/` and rebuild rather than editing `index.html`.

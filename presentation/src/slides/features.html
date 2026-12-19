@@ -1,0 +1,15 @@
+<section id="features" data-transition="fade">
+<p class="eyebrow">METHOD · FROM RECORDS TO VECTORS</p>
+<h2>Six views of a drug, one vector per disease</h2>
+<table>
+<tr><th>SOURCE</th><th>HOW WE ENCODE IT</th><th>SIZE</th><th>KNOWN BEFORE APPROVAL?</th></tr>
+<tr><td>Chemical structure</td><td class="how">Morgan fingerprint from the SMILES, radius 2</td><td class="dim">2,048</td><td class="yes">yes</td></tr>
+<tr><td>Protein targets</td><td class="how">Multi-hot, targets held by at least two drugs</td><td class="dim">942</td><td class="yes">yes</td></tr>
+<tr><td>Drug categories</td><td class="how">Multi-hot over DrugBank categories</td><td class="dim">1,621</td><td class="no">no</td></tr>
+<tr><td>Description, mechanism,<br>pharmacology</td><td class="how">PubMedBERT, mean-pooled, frozen</td><td class="dim">768 each</td><td class="no">no</td></tr>
+<tr><td>Disease</td><td class="how">Name and description through PubMedBERT, plus its MeSH group</td><td class="dim">803</td><td class="no">&mdash;</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="note">Variants of one molecule share the first block of their InChIKey, so omeprazole and esomeprazole stay together: 1,410 drugs fall into <b>1,384 groups</b>, and a group is never split across folds.</p>
+<aside>This is the engineering half of the project. Each source becomes its own vector and keeps its own encoder, which is what later lets us switch sources off one at a time. The text encoder is PubMedBERT, frozen — we embed once, cache to disk, and never fine-tune it, because with 1,410 drugs there is nothing like enough signal to train a language model. Note the last column now, because it comes back twice: only the first two rows are things a chemist could measure for a molecule that has never been through a trial. Everything else is prose written about a drug that is already approved. The InChIKey grouping is a small detail with a large effect: without it esomeprazole sits in training while omeprazole is being tested, and the new-drug numbers are inflated.</aside>
+</section>

@@ -1,0 +1,13 @@
+<section id="limits" data-transition="fade">
+<p class="eyebrow">LIMITS</p>
+<h2>What these numbers cannot tell you</h2>
+<div class="lims">
+<div class="lim"><p class="h">Unlisted is not negative</p><p class="b">An unlisted pair means unknown. Every AUPRC here is a lower bound, and a pair we rank highly may be a real treatment nobody recorded.</p></div>
+<div class="lim"><p class="h">The features leak</p><p class="b">Four of our six sources are prose about approved drugs. A molecule nobody has written about yet has two, and they add nothing.</p></div>
+<div class="lim"><p class="h">CTD is not complete either</p><p class="b">Our external test treats it as ground truth. Paclitaxel for pancreatic cancer is standard care and still counts against us as unconfirmed.</p></div>
+<div class="lim"><p class="h">One dataset</p><p class="b">We did not check whether the protocol effect reproduces on other repositioning benchmarks. We expect it does; we did not show it.</p></div>
+<div class="lim"><p class="h">Thin drug records</p><p class="b">1,201 of the 1,410 drugs have an empty conditions field, and five never matched CTD at all, so they sit out the label analysis.</p></div>
+<div class="lim"><p class="h">No therapeutic claim</p><p class="b">Nothing here is a discovery and nothing here is medical advice. The top of our ranking is textbook medicine the snapshot omits.</p></div>
+</div>
+<aside>We would rather say these ourselves than be asked. The first one bounds everything: with no labelled negatives, a model that correctly predicts an unrecorded treatment is punished for it, so 0.21 is a floor and the true value is unknowable from this data alone. The third is the one people miss — when we say twenty-eight confirmed out of a thousand, the other nine hundred and seventy-two are not wrong, they are unverified, and we saw established therapies among them. The fourth is the honest gap in our main claim: we show the protocol decides the score on this benchmark, and we believe it generalises, but believing is not showing.</aside>
+</section>

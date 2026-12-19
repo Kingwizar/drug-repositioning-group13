@@ -1,0 +1,13 @@
+<section id="ablation" data-transition="fade">
+<p class="eyebrow">FINDING 3 · WHERE THE SIGNAL COMES FROM</p>
+<h2>Half of it is text written about approved drugs</h2>
+<div class="figrow">
+<div class="figcard"><img src="/_blob/03c197df932b2c547bf22f7ca7ec38ec" alt="Bar chart of AUPRC for each single source on new drugs. Drug categories reaches 0.289, the three text fields 0.248 to 0.261, protein targets 0.165 and chemical structure 0.137, against 0.321 for all six together." style="width:950px; height:539px; object-fit:contain"></div>
+<div class="figcol">
+<p style="font-size:28px">Each bar is the network given one source and nothing else.</p>
+<p style="font-size:28px; color:#4e5f75">Only two of the six — structure and protein targets — are known for a molecule that was never approved. On those alone the network reaches <b>0.164</b>, about half of the <b>0.321</b> it gets with all six.</p>
+<p style="font-size:28px; color:#4e5f75">The other four are prose written about drugs that already have an approved use. They describe what the drug is for, which is close to the thing we are predicting.</p>
+</div>
+</div>
+<aside>This is the limit of what the benchmark can tell us. Drug categories is the strongest single source at 0.289, and a category list like antimanic agents is close to a diagnosis. The leakage is not a bug in our pipeline, it is in the nature of the features, and it means a score measured here will overstate what the same model would do on a genuinely novel compound. That is why we split the ablation into what is known before clinical use and what is not. The next slide reads the same experiment from the other side, and the answer there is sharper than this one.</aside>
+</section>
