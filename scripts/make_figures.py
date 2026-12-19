@@ -124,26 +124,62 @@ def protocol() -> None:
     save(fig, "protocol")
 
 
+VIEW_NAMES = {
+    "structure": "Chemical structure", "targets": "Protein targets", "categories": "Drug categories",
+    "mechanism": "Mechanism text", "pharmacology": "Pharmacology text", "description": "Description text",
+}
+PRECLINICAL = ("structure", "targets")
+
+
 def ablation() -> None:
-    table = pd.read_csv(RESULTS / "ablation.csv").groupby("views")["auprc"].agg(["mean", "std"])
-    full = pd.read_csv(RESULTS / "benchmark.csv").query("setting == 'new_drugs'").groupby(["method", "views"])["auprc"].mean()
-    part = table[table.index.str.startswith("only")].sort_values("mean", ascending=False)
-    fig, ax = plt.subplots(figsize=(7.6, 3.8))
-    names = {
-        "structure": "Chemical structure", "targets": "Protein targets", "categories": "Drug categories",
-        "mechanism": "Mechanism text", "pharmacology": "Pharmacology text", "description": "Description text",
-    }
-    views = [v.removeprefix("only ") for v in part.index]
-    bars(ax, [names[v] for v in views], part["mean"], [GRAY if v in ("structure", "targets") else BLUE for v in views], part["std"], "{:.3f}")
-    ax.set_xlabel("AUPRC on new drugs, network given a single source")
-    ax.set_xlim(0, full["neighbour_attention", "all"] * 1.22)
-    for value, label in [(full["neighbour_attention", "all"], "All six"), (full["popularity", "none"], "Popularity")]:
-        ax.axvline(value, color=MUTED, linewidth=1.5, linestyle=(0, (6, 4)))
-        ax.annotate(f"{label}: {value:.3f}", (value, 1), xycoords=("data", "axes fraction"), xytext=(0, 4),
-                    textcoords="offset points", ha="center", color=MUTED)
+    """Left: each source alone. Right: what is lost when a source is removed."""
+    folds = pd.read_csv(RESULTS / "ablation.csv").pivot(index="fold", columns="views", values="auprc")
+    benchmark = pd.read_csv(RESULTS / "benchmark.csv").query("setting == 'new_drugs'")
+    full = benchmark[benchmark.method.eq("neighbour_attention") & benchmark.views.eq("all")].set_index("fold")["auprc"]
+    popularity = benchmark.query("method == 'popularity'")["auprc"].mean()
+
+    alone = folds[[c for c in folds if c.startswith("only")]].agg(["mean", "std"]).T.sort_values("mean", ascending=False)
+    # Paired per fold: the same five splits, with and without the source.
+    dropped = folds[[c for c in folds if c.startswith("without")]].sub(full, axis=0)
+    dropped = dropped.agg(["mean", "std"]).T.sort_values("mean")
+
+    fig, axes = plt.subplots(1, 2, figsize=(13.4, 4.1), width_ratios=[1, 1])
+    views = [v.removeprefix("only ") for v in alone.index]
+    colour = lambda names: [GRAY if v in PRECLINICAL else BLUE for v in names]
+    bars(axes[0], [VIEW_NAMES[v] for v in views], alone["mean"], colour(views), alone["std"], "{:.3f}")
+    axes[0].set_title("Each source on its own", pad=24)
+    axes[0].set_xlabel("AUPRC on new drugs, network given a single source")
+    axes[0].set_xlim(0, full.mean() * 1.22)
+    for value, label in [(full.mean(), "All six"), (popularity, "Popularity")]:
+        axes[0].axvline(value, color=MUTED, linewidth=1.5, linestyle=(0, (6, 4)))
+        axes[0].annotate(f"{label}: {value:.3f}", (value, 1), xycoords=("data", "axes fraction"), xytext=(0, 4),
+                         textcoords="offset points", ha="center", color=MUTED)
+
+    ax = axes[1]
+    views = [v.removeprefix("without ") for v in dropped.index]
+    y = np.arange(len(views))[::-1]
+    mean, sd = dropped["mean"].to_numpy(), dropped["std"].to_numpy()
+    ax.barh(y, mean, height=0.56, color=colour(views))
+    ax.errorbar(mean, y, xerr=sd, fmt="none", ecolor=INK, elinewidth=1, capsize=2.5)
+    for yi, value, error in zip(y, mean, sd):
+        side = -1 if value < 0 else 1
+        ax.annotate(f"{value:+.3f}", (value + side * error, yi), xytext=(side * 7, 0), textcoords="offset points",
+                    va="center", ha="right" if value < 0 else "left", color=INK)
+    ax.set_yticks(y, [VIEW_NAMES[v] for v in views])
+    ax.axvline(0, color=AXIS, linewidth=1.2)
+    reach = np.abs(mean) + sd
+    ax.set_xlim(-reach.max() * 1.75, reach.max() * 1.35)
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:+.02f}".replace("+0.00", "0")))
+    ax.set_title("What is lost when one source is removed", pad=24)
+    ax.set_xlabel("Change in AUPRC against all six, same five folds")
+    for x, text, ha in [(0.03, "removing it hurts", "left"), (0.97, "removing it helps", "right")]:
+        ax.annotate(text, (x, 1.0), xycoords="axes fraction", xytext=(0, 6), textcoords="offset points",
+                    va="bottom", ha=ha, color=MUTED, style="italic")
+
     handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (GRAY, BLUE)]
-    ax.legend(handles, ["Known before any clinical use", "Written about the approved drug"], loc="upper center",
-              bbox_to_anchor=(0.4, -0.2), ncols=2)
+    fig.legend(handles, ["Known before any clinical use", "Written about the approved drug"],
+               loc="lower center", bbox_to_anchor=(0.5, -0.06), ncols=2)
+    fig.tight_layout(w_pad=5)
     save(fig, "ablation")
 
 

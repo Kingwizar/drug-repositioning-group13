@@ -27,7 +27,8 @@ drops from 18% to 6%.
 
 **4. It finds real treatments the dataset is missing.** CTD has grown since the dataset was built.
 Of 1,036 therapeutic links added later, the model ranks **28 in its top 1,000** out of 2.2 million
-candidate pairs — 56× better than chance, and nearly twice the best baseline.
+candidate pairs — 59× better than chance. The best baseline finds 20, so the margin over simply
+ranking diseases by how often they are treated is real but modest.
 
 ## Results
 
@@ -93,16 +94,35 @@ those alone the network reaches 0.164 — half of the full 0.321. The rest comes
 *about drugs that already have an approved use*, which inflates what the benchmark suggests about
 genuinely new molecules.
 
+Removing one source at a time, paired on the same five folds:
+
+| Source removed | Change in AUPRC |
+|---|---|
+| Drug categories | −0.040 |
+| Description text | −0.019 |
+| Pharmacology text | −0.008 |
+| Mechanism text | −0.006 |
+| Protein targets | ±0.000 |
+| **Chemical structure** | **+0.010** |
+
+Dropping the chemical structure *improves* the model, on five folds out of five, and dropping the
+protein targets changes nothing at all. So the two preclinical sources are not merely the weakest:
+once the text is present they contribute nothing, and the fingerprints are noise the network has to
+work around. Everything the benchmark rewards is written about drugs that are already approved.
+
 ![Ablation](figures/ablation.png)
 
 ### Treatments versus side effects
 
-| Trained on | Treatment vs side effect (AUROC) | Top 10: treatments | Top 10: side effects |
-|---|---|---|---|
-| All links | 0.54 | 20% | 18% |
-| Treatments only | 0.77 | 27% | 6% |
+| Model | Trained on | Treatment vs side effect (AUROC) | Top 10: treatments | Top 10: side effects |
+|---|---|---|---|---|
+| Network | All links | 0.54 | 20% | 18% |
+| Network | Treatments only | 0.77 | 27% | 6% |
+| Kernel ridge | Treatments only | 0.76 | 26% | 6% |
 
-New drugs; CTD's own labels are the ground truth, and are never used as model input.
+New drugs; CTD's own labels are the ground truth, and are never used as model input. The kernel
+ridge trained the same way lands within 0.01 of the network: what fixes the behaviour is the choice
+of training labels, not the architecture — the same lesson as the protocol above.
 
 ![Evidence](figures/evidence.png)
 
@@ -119,6 +139,10 @@ today (0.05%). No model saw any of them.
 | Matrix factorisation | 0.823 | 13 |
 | Kernel ridge, trained on treatments | 0.808 | 6 |
 | By chance | 0.500 | 0.5 |
+
+The lead is not uniform across the ranking: among the top 500, popularity confirms 11 against the
+network's 10. These are single counts over one averaged ranking, with no fold-to-fold spread to
+average, so 28 against 20 is a tendency rather than a precise factor.
 
 ![New links](figures/new_links.png)
 
