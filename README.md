@@ -55,7 +55,8 @@ needs a drug's own training links, so it cannot run there.
 Neighbour attention wins every fold against every baseline in both settings, but the margin over
 kernel ridge on new drugs (+0.020) is small next to the fold-to-fold spread (± 0.024). The honest
 reading: on new drugs a well-tuned similarity baseline is close, and the network's advantage is
-clearer on known drugs (+0.11) and in the external test below.
+clearer on known drugs, where it leads kernel ridge by +0.110 and matrix factorisation, the best
+baseline there, by +0.049.
 
 ![Benchmark](figures/benchmark.png)
 
