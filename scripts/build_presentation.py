@@ -96,12 +96,12 @@ def heading(raw: str, slide_id: str) -> str:
 
 
 def main() -> None:
-    deck = json.loads((SRC / "deck.json").read_text())
+    deck = json.loads((SRC / "deck.json").read_text(encoding="utf-8"))
     order = deck["order"]
 
     bodies, notes = [], []
     for slide_id in order:
-        raw = (SRC / f"slides/{slide_id}.html").read_text()
+        raw = (SRC / f"slides/{slide_id}.html").read_text(encoding="utf-8")
         body = ASIDE.sub("", raw).strip()
         for content_id, name in IMAGES.items():
             body = body.replace(f"/_blob/{content_id}", f"assets/{name}")
@@ -133,7 +133,7 @@ def main() -> None:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{html.escape(deck["faces"]["space-grotesk"]["href"])}">
 <style>
-{(SRC / "deck.css").read_text().strip()}
+{(SRC / "deck.css").read_text(encoding="utf-8").strip()}
 {VIEWER_CSS.strip()}
 </style>
 </head>
@@ -144,7 +144,7 @@ def main() -> None:
 </script>
 </body>
 </html>
-""")
+""", encoding="utf-8")
 
     starts = {section["start"]: section["description"] for section in deck["sections"].values()}
     lines = [
@@ -170,7 +170,7 @@ def main() -> None:
         if entry["eyebrow"]:
             lines += [f"*{entry['eyebrow']}*", ""]
         lines += [entry["note"] or "_No note._", ""]
-    (DECK / "speaker-notes.md").write_text("\n".join(lines))
+    (DECK / "speaker-notes.md").write_text("\n".join(lines), encoding="utf-8")
 
     print(f"presentation/index.html and presentation/speaker-notes.md: {len(order)} slides")
 
