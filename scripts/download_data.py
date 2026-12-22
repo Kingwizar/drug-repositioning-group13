@@ -11,6 +11,7 @@ Usage: python scripts/download_data.py
 
 import hashlib
 import io
+import ssl
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -21,6 +22,21 @@ RAW_DIR = DATA_DIR / "raw"
 CTD_DIR = DATA_DIR / "ctd"
 CTD_URL = "https://ctdbase.org/reports/"
 CTD_FILES = ["CTD_curated_chemicals_diseases.tsv.gz", "CTD_chemicals.tsv.gz"]
+
+
+def tls_context() -> ssl.SSLContext:
+    """Trust certifi's CA bundle when it is installed.
+
+    The python.org build of Python on macOS ships without root certificates, so a plain
+    urlopen fails with CERTIFICATE_VERIFY_FAILED there. certifi comes with requests.
+    """
+    try:
+        import certifi
+    except ImportError:
+        return ssl.create_default_context()
+    return ssl.create_default_context(cafile=certifi.where())
+
+
 SHA256 = {
     "diseasesInfo.csv": "3d11d07755053d553bfebee87fb4ccbbd97c4aa5024c57733d97071e8f6669f3",
     "drugsInfo.csv": "96e9ccfb3772d8af8da14060c9ca17d4c81cf9390728ebfef8bb5fb722ee0b65",
@@ -40,7 +56,7 @@ def download_ctd() -> None:
             print(f"{name} already in {CTD_DIR}")
             continue
         print(f"Downloading {CTD_URL}{name}")
-        with urllib.request.urlopen(CTD_URL + name, timeout=120) as response:
+        with urllib.request.urlopen(CTD_URL + name, timeout=120, context=tls_context()) as response:
             path.write_bytes(response.read())
 
 
@@ -50,7 +66,7 @@ def download_kaggle() -> None:
         return
 
     print(f"Downloading {URL}")
-    with urllib.request.urlopen(URL, timeout=60) as response:
+    with urllib.request.urlopen(URL, timeout=60, context=tls_context()) as response:
         archive = zipfile.ZipFile(io.BytesIO(response.read()))
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
