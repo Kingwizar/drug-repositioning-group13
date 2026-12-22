@@ -31,6 +31,10 @@ deck was built.
 
 ## Making a PDF, or taking it into Canva
 
+`Group13_DrugRepositioning_slides.pdf` is a ready-made export of the nineteen slides, one per page at
+1920 × 1080, for presenting without a browser or without internet (the HTML loads two web fonts).
+Regenerate it after any change to the slides.
+
 Open `index.html`, print it (`Ctrl`/`Cmd` + `P`), choose *Save as PDF*, set margins to none and
 switch background graphics on. The print stylesheet puts one slide on each page at full size.
 

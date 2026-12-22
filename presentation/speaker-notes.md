@@ -59,7 +59,7 @@ This is the engineering half of the project. Each source becomes its own vector 
 
 *FINDING 1 · WHAT THE LABELS MEAN*
 
-This is the first thing we checked and it reframed the project. CTD distinguishes a drug that treats a disease from a drug that causes it, and the Kaggle version keeps only the fact that a link exists. So a model trained on this data as published learns to predict harm just as readily as benefit. We use the CTD labels only for analysis and for the experiment on slide nine; they are never a model input.
+This is the first thing we checked and it reframed the project. CTD distinguishes a drug that treats a disease from a drug that causes it, and the Kaggle version keeps only the fact that a link exists. So a model trained on this data as published learns to predict harm just as readily as benefit. We use the CTD labels only for analysis and for the experiment on slide thirteen; they are never a model input.
 
 ## 6. Two settings, and no sampled negatives
 
@@ -71,7 +71,7 @@ Two settings because they answer different questions. Omeprazole and esomeprazol
 
 *FINDING 2 · THE HEADLINE*
 
-This is the slide we care most about. Easy negatives means unlisted pairs that a separate classifier already rejects, in the spirit of the hard-negative-mining filter used by the paper that published this dataset. Pick negatives that way, balance them one to one, and almost any model looks near-perfect — including one that ignores the drug entirely and ranks diseases by how common they are. So when a paper reports AUPRC above 0.99 on drug-disease prediction, the protocol deserves as much scrutiny as the architecture. We report the 0.21 number everywhere else in this talk.
+This is the slide we care most about. Easy negatives means unlisted pairs that a separate classifier already rejects, in the spirit of the hard-negative-mining filter used by the paper that published this dataset. Pick negatives that way, balance them one to one, and almost any model looks near-perfect — including one that has no chemistry and no text and simply ranks diseases by how common they are. On new drugs the effect is smaller but still there: 0.93 for the network, 0.85 for popularity. So when a paper reports AUPRC above 0.99 on drug-disease prediction, the protocol deserves as much scrutiny as the architecture. We report the 0.21 number everywhere else in this talk.
 
 ## 8. Two networks, both scoring one drug against all 1,573 diseases
 
@@ -113,7 +113,7 @@ Changing the supervision helped far more than anything we did to the architectur
 
 *FINDING 5 · AN EXTERNAL TEST*
 
-This is the closest thing we have to a prospective test: the labels were added to CTD after the dataset was frozen, so no amount of tuning on our side could have reached them. Two warnings about how to read it. First, the margin. Twenty-eight against twenty is a 1.4 times lead over a baseline that ignores the drug entirely, these are single counts with no fold spread to average, and at the top five hundred the baseline is ahead, eleven to ten. We report it as a tendency, not a factor. Second, the content of the list. We looked the leading predictions up, and they are overwhelmingly textbook uses the snapshot is missing rather than anything new. That is the right result for a sanity check, and we make no therapeutic claim from it.
+This is the closest thing we have to a prospective test: the labels were added to CTD after the dataset was frozen, so no amount of tuning on our side could have reached them. Two warnings about how to read it. First, the margin. Twenty-eight against twenty is a 1.4 times lead over a baseline that knows nothing about the drug's chemistry or text, these are single counts with no fold spread to average, and at the top five hundred the baseline is ahead, eleven to ten. We report it as a tendency, not a factor. Second, the content of the list. We looked the leading predictions up, and they are overwhelmingly textbook uses the snapshot is missing rather than anything new. That is the right result for a sanity check, and we make no therapeutic claim from it.
 
 ## 15. Every prediction names the drugs it came from
 
