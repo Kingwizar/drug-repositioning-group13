@@ -22,13 +22,14 @@ the `<aside>` at the end of its slide file. Edit the slide, not this file.
 | 9 | Both networks beat every baseline |  |
 | 10 | Half of it is text written about approved drugs | Where the signal comes from, and whether it finds real treatments. |
 | 11 | Remove the structure and the model improves |  |
-| 12 | Train on treatments only, and it stops predicting harm |  |
-| 13 | It ranks treatments the dataset never listed |  |
-| 14 | Every prediction names the drugs it came from | A worked example, how the work is checked, the limits, and what we take away. |
-| 15 | Every number in this talk is one command away |  |
-| 16 | What these numbers cannot tell you |  |
-| 17 | Four things we would tell the next group |  |
-| 18 | Thank you |  |
+| 12 | But the text is not naming the answer |  |
+| 13 | Train on treatments only, and it stops predicting harm |  |
+| 14 | It ranks treatments the dataset never listed |  |
+| 15 | Every prediction names the drugs it came from | A worked example, how the work is checked, the limits, and what we take away. |
+| 16 | Every number in this talk is one command away |  |
+| 17 | What these numbers cannot tell you |  |
+| 18 | Four things we would tell the next group |  |
+| 19 | Thank you |  |
 
 ## 1. Drug repositioning
 
@@ -96,43 +97,49 @@ This is the limit of what the benchmark can tell us. Drug categories is the stro
 
 We nearly did not run this half of the ablation, and it is the result we would defend hardest. Single-source bars tell you what a source contains; leave-one-out tells you what it adds to the others, and those are different questions. Here the answer is blunt. Chemical structure on its own reaches 0.137, well above chance, so it does contain information — but every bit of it is already implied by the text, and the extra two thousand sparse dimensions cost more than they return. The honest reading of our whole benchmark follows from this slide: the score is carried by prose that describes what the drug is already used for. Any number measured this way overstates what the same model would do on a compound nobody has written about yet.
 
-## 12. Train on treatments only, and it stops predicting harm
+## 12. But the text is not naming the answer
+
+*FINDING 3 · PUT TO THE TEST*
+
+The last two slides argued that the benchmark is carried by text written about drugs that are already approved, so the fair question is whether the model is just reading the answer off the label. And the suspicion starts well: the disease of a known pair is spelled out in that drug's own description three and a half percent of the time, eighteen times what chance would give. So we masked every one of the fifteen hundred and seventy-three disease names out of all three text fields, re-embedded them, and ran the five folds again. Nothing happened. The model is very slightly better without the names, on five folds out of five. Take the clinical categories away too and it still scores 0.312 against 0.320. So the margin over structure and targets is real and it is not circular: what the network reads is ordinary pharmacological vocabulary, biguanide and antihyperglycemic, not the diagnosis. The right-hand panel is the one we did not expect. A bag of chemical class words beats Morgan fingerprints and protein targets put together, which says the weakness of the structure view is the descriptor, not the chemistry.
+
+## 13. Train on treatments only, and it stops predicting harm
 
 *FINDING 4 · FIXING WHAT IT LEARNS*
 
 Changing the supervision helped far more than anything we did to the architecture. The right-hand panel is the practical version of the same point: in the top ten suggestions for an unseen drug, side effects drop from eighteen percent to six. Note this needed no new features and no new model — only labels that mean what we actually want to predict. The CTD evidence labels are the target here, never an input.
 
-## 13. It ranks treatments the dataset never listed
+## 14. It ranks treatments the dataset never listed
 
 *FINDING 5 · AN EXTERNAL TEST*
 
 This is the closest thing we have to a prospective test: the labels were added to CTD after the dataset was frozen, so no amount of tuning on our side could have reached them. Two warnings about how to read it. First, the margin. Twenty-eight against twenty is a 1.4 times lead over a baseline that ignores the drug entirely, these are single counts with no fold spread to average, and at the top five hundred the baseline is ahead, eleven to ten. We report it as a tendency, not a factor. Second, the content of the list. We looked the leading predictions up, and they are overwhelmingly textbook uses the snapshot is missing rather than anything new. That is the right result for a sanity check, and we make no therapeutic claim from it.
 
-## 14. Every prediction names the drugs it came from
+## 15. Every prediction names the drugs it came from
 
 *A WORKED EXAMPLE*
 
 Thirty seconds on a GPU. Metformin is the obvious demo because it is the repositioning poster child, and the model recovers its diabetes indications from structure and text alone, having never seen a single metformin label. Try riluzole for a more interesting case: it ranks epilepsy and status epilepticus, which are not in the dataset, from its similarity to levetiracetam and felbamate.
 
-## 15. Every number in this talk is one command away
+## 16. Every number in this talk is one command away
 
 *HOW WE KEPT OURSELVES HONEST*
 
 A short slide, but it is the reason we trust the rest. The leak test is the important one: it runs both split settings on a toy matrix where every drug has a variant, and asserts that no training pair appears in test, that molecule groups never straddle a fold, and that every known pair is tested exactly once across the five folds. The self-attention test matters just as much — without the mask a drug reads its own labels through the attention term and the new-drug setting quietly collapses into the known-drug one. Hyperparameters were fixed once and never touched again, so nothing in the comparison is tuned per method. The full run is about ninety minutes on an RTX 3070, features cached after the first pass.
 
-## 16. What these numbers cannot tell you
+## 17. What these numbers cannot tell you
 
 *LIMITS*
 
 We would rather say these ourselves than be asked. The first one bounds everything: with no labelled negatives, a model that correctly predicts an unrecorded treatment is punished for it, so 0.21 is a floor and the true value is unknowable from this data alone. The third is the one people miss — when we say twenty-eight confirmed out of a thousand, the other nine hundred and seventy-two are not wrong, they are unverified, and we saw established therapies among them. The fourth is the honest gap in our main claim: we show the protocol decides the score on this benchmark, and we believe it generalises, but believing is not showing.
 
-## 17. Four things we would tell the next group
+## 18. Four things we would tell the next group
 
 *WHAT WE TAKE AWAY*
 
 If we had another two weeks we would add the disease side of the graph, which we barely used, and test on one of the smaller public benchmarks to see whether the protocol effect holds there too. Thank you — happy to take questions.
 
-## 18. Thank you
+## 19. Thank you
 
 *GROUP 13 · CE6146*
 

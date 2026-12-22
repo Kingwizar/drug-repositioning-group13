@@ -24,6 +24,7 @@ IMAGES = {
     "3475822069b9c252cf6e34b618e08912": "ablation_leave_one_out.png",
     "fdcf4bd8e64a00f7b898fb6b6a0dabd3": "evidence.png",
     "b8a2b66e637ed8c44b132f7f81c6642b": "new_links.png",
+    "b14cf94e581dfa11255e7b53fa599848": "leakage.png",
 }
 
 # The editor draws the 1920x1080 slide box; a plain browser does not, so add it here.

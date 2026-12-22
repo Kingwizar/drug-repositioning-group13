@@ -1,6 +1,6 @@
 """Run every experiment of the project and write the numbers to results/.
 
-Usage: python scripts/run_experiments.py [benchmark] [ablation] [protocol] [evidence] [new_links]
+Usage: python scripts/run_experiments.py [benchmark] [ablation] [protocol] [evidence] [new_links] [leakage]
 With no argument, everything runs in that order. "benchmark" saves the scores that the
 last three read, and "evidence" saves the treatment scores that "new_links" reads.
 """
@@ -214,8 +214,50 @@ def new_links(data: Dataset) -> None:
     }).to_csv(RESULTS / "top_new_treatments.csv", index=False, float_format="%.3f")
 
 
+def leakage(data: Dataset) -> None:
+    """How much of the signal is knowledge recorded after the drug's use was known?
+
+    Two things in the data are written about drugs that already have an approved use: the
+    free text, which often names the disease outright, and the curated therapeutic
+    categories. Here they are taken away. Disease names are masked out of all three text
+    fields, and the category vocabulary is split by what kind of statement each category
+    makes. New drugs, the same five folds and seeds as the ablation.
+    """
+    from drugrepo.leakage import category_split, category_views, masked_text_views, mention_report
+
+    mention_report(data.drugs, data.diseases, data.labels).to_csv(RESULTS / "leakage_mentions.csv", index=False)
+    categories = category_split(data.drugs)
+    categories.to_csv(RESULTS / "category_split.csv", index=False)
+    print("categories by kind:", categories["kind"].value_counts().to_dict(), flush=True)
+
+    extra = masked_text_views(data.drugs, data.diseases) | category_views(data.drugs, categories)
+    data = replace(data, drug_views=data.drug_views | extra)
+    masked = ["mechanism_masked", "pharmacology_masked", "description_masked"]
+    conditions = {
+        "all six": ALL_VIEWS,
+        "disease names masked": ["structure", "targets", "categories", *masked],
+        "only categories": ["categories"],
+        "only categories: clinical": ["categories_clinical"],
+        "only categories: mechanism": ["categories_mechanism"],
+        "only categories: chemical": ["categories_chemical"],
+        "only description, masked": ["description_masked"],
+        "only mechanism, masked": ["mechanism_masked"],
+        "only pharmacology, masked": ["pharmacology_masked"],
+        "no clinical knowledge": ["structure", "targets", "categories_mechanism", "categories_chemical", *masked],
+        "preclinical only": PRECLINICAL_VIEWS,
+    }
+    rows = []
+    for fold, split in enumerate(make_splits(data.labels, data.drug_groups, "new_drugs")):
+        for name, views in conditions.items():
+            score = train_and_score(data, split, views, "new_drugs", MAIN_MODEL, seed=fold)
+            rows.append({"condition": name, "fold": fold, **evaluate(score, data.labels, split.test_mask)})
+            print(fold, name, round(rows[-1]["auprc"], 3), flush=True)
+        pd.DataFrame(rows).to_csv(RESULTS / "leakage.csv", index=False)
+
+
 EXPERIMENTS = {
-    "benchmark": benchmark, "ablation": ablation, "protocol": protocol, "evidence": evidence, "new_links": new_links
+    "benchmark": benchmark, "ablation": ablation, "protocol": protocol, "evidence": evidence,
+    "new_links": new_links, "leakage": leakage,
 }
 
 if __name__ == "__main__":

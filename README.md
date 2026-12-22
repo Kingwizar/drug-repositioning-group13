@@ -116,6 +116,59 @@ work around. Everything the benchmark rewards is written about drugs that are al
 
 ![Ablation](figures/ablation.png)
 
+### Is the answer written in the text?
+
+The section above says the score is carried by sources written about drugs that already have an
+approved use. The uncomfortable reading is that this is circular: a drug's description often names
+the disease it treats, and a category such as "Antidiabetic Agents" is a label for the indication.
+So we took both away and measured what changed.
+
+The worry is well founded as far as it goes. The disease of a known pair appears verbatim in that
+drug's own text for **1,498 of the 42,200 links (3.5%)**, eighteen times what the same mentions
+would produce if they had nothing to do with the links, and 1,182 of the 1,410 drugs name at least
+one disease somewhere in their text.
+
+It is not, however, where the score comes from. Masking all 1,573 disease names out of all three
+text fields and re-embedding costs nothing: the model is slightly *better* without them, on five
+folds out of five.
+
+| New drugs, five folds | AUPRC | Against all six |
+|---|---|---|
+| All six sources | 0.320 ± 0.028 | — |
+| Disease names masked out of the text | 0.323 ± 0.027 | **+0.003**, better on 5 folds of 5 |
+| ...and the clinical categories dropped as well | 0.312 ± 0.023 | **−0.008**, worse on 5 folds of 5 |
+| Chemical structure and protein targets only | 0.163 ± 0.010 | −0.157 |
+
+Naming a disease and labelling an indication together account for **5% of the 0.157 margin** the
+four written sources hold over the two a new molecule would have. The margin is real; circularity
+is not what creates it. What survives the masking is the ordinary pharmacological vocabulary of the
+prose — "a biguanide antihyperglycemic used for glycemic control in [DISEASE]" still says a great
+deal once the name is gone. So this sharpens the section above rather than overturning it: the
+benchmark rewards descriptions of approved drugs, but not by quoting the answer back.
+
+Reading the categories the same way, all 2,342 of them are sorted by what kind of statement they
+make. The rule is a keyword heuristic in `drugrepo/leakage.py` and the full assignment is written to
+`results/category_split.csv`, so it can be checked by hand; the three subsets partition exactly the
+vocabulary the `categories` view already used.
+
+| Categories given to the network, alone | AUPRC |
+|---|---|
+| Every category | 0.289 |
+| Clinical — what it does in patients, "Antidiabetic Agents" (426 categories) | 0.269 |
+| Mechanism — how it acts, "CYP2C9 Inhibitors" (662) | 0.213 |
+| Chemical class — what it is, "Benzodiazepines" (1,254) | 0.188 |
+
+The clinical third is the strongest, as expected. The surprise is the last row: a bag of
+chemical-class words reaches 0.188, above the 0.163 that Morgan fingerprints and protein targets
+reach together. Even for structure, the curated word beats the computed descriptor.
+
+Per text field, masked against unmasked and paired on the same folds: description 0.272 against
+0.261, mechanism 0.261 against 0.255, pharmacology 0.246 against 0.248. This run also reproduces
+two rows of the main benchmark independently — 0.320 against the 0.321 recorded there for all six
+sources, and 0.163 against 0.164 for structure and targets.
+
+![Leakage](figures/leakage.png)
+
 ### Treatments versus side effects
 
 | Model | Trained on | Treatment vs side effect (AUROC) | Top 10: treatments | Top 10: side effects |
@@ -217,9 +270,10 @@ Feature building (fingerprints and PubMedBERT embeddings) runs once on first use
 | `drugrepo/baselines.py` | Popularity, nearest neighbours, kernel ridge, matrix factorisation |
 | `drugrepo/metrics.py` | AUROC, AUPRC, per-drug AUROC, hit@10, precision@10 |
 | `drugrepo/ctd.py` | Matching the dataset to CTD (analysis only, never a model input) |
+| `drugrepo/leakage.py` | Masking disease names out of the drug text; sorting categories by what they state |
 | `scripts/` | Download, run experiments, draw figures, predict, build the slides |
 | `results/`, `figures/` | Every number and figure in this README |
-| `presentation/` | The eighteen slides we present, and the speaker script |
+| `presentation/` | The nineteen slides we present, and the speaker script |
 
 ## Data
 
