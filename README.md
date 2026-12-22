@@ -7,7 +7,22 @@ Drug repositioning means finding new therapeutic uses for existing drugs. We pre
 (drug, disease) pair, whether the drug is associated with the disease.
 
 The slides for the talk, and the script that goes with them, are in
-[`presentation/`](presentation/) — open `presentation/index.html` in a browser.
+[`presentation/`](presentation/) — open `presentation/index.html` in a browser, or read the PDF
+export [`presentation/Group13_DrugRepositioning_slides.pdf`](presentation/Group13_DrugRepositioning_slides.pdf).
+
+To check every number below in a few seconds, without the dataset or a GPU, run
+[`notebooks/reproduce_results.ipynb`](notebooks/reproduce_results.ipynb): it rebuilds each table from
+the files in `results/`.
+
+## Team
+
+Group 13, CE6146 Introduction to Deep Learning, National Central University.
+
+| Member | Contribution |
+|---|---|
+| _name_ | _to fill in_ |
+| _name_ | _to fill in_ |
+| _name_ | _to fill in_ |
 
 ## What we found
 
@@ -20,7 +35,8 @@ this data as-is learns to predict harm as readily as benefit.
 **2. Evaluation protocol matters more than the model.** Our model scores **AUPRC 0.21** when ranked
 against every unlisted pair, and **0.98** on the same predictions when the test negatives are
 sampled 1:1 and filtered to easy ones. Nothing about the model changed. A popularity baseline that
-ignores the drug entirely reaches 0.97 the same way. Near-perfect numbers in this field are largely
+ranks diseases by how often they are listed, with no chemistry and no text, reaches 0.97 the same way
+(known drugs; on new drugs the drop is smaller, 0.93 for the network and 0.85 for popularity). Near-perfect numbers in this field are largely
 an artefact of how negatives are chosen.
 
 **3. Training on treatments only fixes what the model learns.** Trained on all links, the network
@@ -73,7 +89,7 @@ Same model, same predictions, three ways of choosing the test negatives:
 | Random, 1:1 | 0.95 | 0.91 |
 | Easy, 1:1 (filtered by another classifier) | 0.98 | 0.97 |
 
-With 1:1 easy negatives a model that never looks at the drug scores 0.97. This is how a method can
+With 1:1 easy negatives a baseline that looks at neither the chemistry nor the text of the drug scores 0.97 (known-drugs setting; on new drugs it scores 0.85 and the network 0.93). This is how a method can
 report near-perfect AUPRC while being of little practical use: in reality a candidate disease
 competes against 1,500 others, not against one easy negative.
 
@@ -253,11 +269,25 @@ pip install -r requirements.txt
 python scripts/download_data.py      # Kaggle dataset + current CTD release, no account needed
 python scripts/run_experiments.py    # about 90 min on an RTX 3070; writes results/
 python scripts/make_figures.py       # writes figures/
-python -m pytest tests               # splits do not leak, metrics match scikit-learn
+python -m pytest tests               # 15 checks: splits do not leak, metrics match scikit-learn, ...
+jupyter notebook notebooks/reproduce_results.ipynb   # rebuilds the tables from results/, no GPU
 ```
 
 Feature building (fingerprints and PubMedBERT embeddings) runs once on first use and is cached in
 `data/processed/`. Data is not stored in this repository.
+
+Notes for reproducing:
+
+- Developed with Python 3.12. The experiments use a GPU when there is one and fall back to the CPU,
+  where they are much slower; `scripts/predict.py` and the tests are fine on a laptop.
+- Every split and every model is seeded (the fold number), so a rerun on the same data gives the same
+  folds. GPU kernels are not bit-for-bit deterministic, so expect differences in the third decimal.
+- CTD is updated monthly and `download_data.py` fetches the current release. Tables built from CTD
+  (treatments versus side effects, the external test) were computed on the 24 November 2026 release
+  and can move slightly on a newer one. The Kaggle files are checked against a fixed SHA-256.
+- On macOS with the python.org build of Python, an `SSL: CERTIFICATE_VERIFY_FAILED` error at download
+  time means the system has no root certificates. `certifi` is in `requirements.txt`, and the script
+  uses it when present.
 
 ## Layout
 
@@ -272,6 +302,8 @@ Feature building (fingerprints and PubMedBERT embeddings) runs once on first use
 | `drugrepo/ctd.py` | Matching the dataset to CTD (analysis only, never a model input) |
 | `drugrepo/leakage.py` | Masking disease names out of the drug text; sorting categories by what they state |
 | `scripts/` | Download, run experiments, draw figures, predict, build the slides |
+| `notebooks/reproduce_results.ipynb` | Rebuilds every table of this README from `results/`, with no data and no GPU |
+| `tests/` | 15 checks for what would silently invalidate the results (leaking splits, metrics, self-attention, text masking) |
 | `results/`, `figures/` | Every number and figure in this README |
 | `presentation/` | The nineteen slides we present, and the speaker script |
 
