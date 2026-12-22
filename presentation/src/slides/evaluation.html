@@ -1,0 +1,22 @@
+<section id="evaluation" data-transition="fade">
+<p class="eyebrow">METHOD · HOW WE EVALUATE</p>
+<h2>Two settings, and no sampled negatives</h2>
+<div class="cols">
+<div class="col">
+<p class="kicker">Known drugs</p>
+<div class="bar" style="width:220px; height:8px"></div>
+<p class="body">Pairs are split at random, so a test drug still has other diseases in training. The task is to complete the list of a familiar drug.</p>
+</div>
+<div class="col">
+<p class="kicker">New drugs</p>
+<div class="bar" style="width:220px; height:8px"></div>
+<p class="body">Whole drugs are held out, with variants of one molecule kept in the same fold. The model has never seen a single disease for this drug.</p>
+</div>
+</div>
+<div class="spacer"></div>
+<div class="card" style="background:#ffffff">
+<p class="kicker" style="font-size:32px">Every unlisted pair in the fold is scored</p>
+<p class="body" style="font-size:28px">No negatives are sampled, in training or in testing. A candidate disease competes against all 1,573, which is the situation a real screen faces. We report AUPRC, because AUROC sits near 0.9 for everything here and hides the differences.</p>
+</div>
+<aside>Two settings because they answer different questions. Omeprazole and esomeprazole are the same molecule, so we group variants by their InChIKey skeleton and keep a group whole inside one fold — otherwise the new-drug setting leaks. Five folds, and we report mean and standard deviation. The no-sampling rule is what makes our numbers look modest compared with published ones, which is exactly the point of the next slide.</aside>
+</section>

@@ -1,0 +1,13 @@
+<section id="leaveout" data-transition="fade">
+<p class="eyebrow">FINDING 3 · CONTINUED</p>
+<h2>Remove the structure and the model improves</h2>
+<div class="figrow">
+<div class="figcard"><img src="/_blob/3475822069b9c252cf6e34b618e08912" alt="Diverging bar chart of the change in AUPRC when each source is removed. Drug categories costs 0.040, description text 0.019, pharmacology 0.008 and mechanism 0.006. Removing protein targets changes nothing and removing chemical structure gains 0.010." style="width:900px; height:536px; object-fit:contain"></div>
+<div class="figcol">
+<p style="font-size:28px">The same ablation read the other way: drop one source, keep the other five, paired on the same five folds.</p>
+<p style="font-size:28px; color:#4e5f75">Dropping the fingerprints <b>gains 0.010 AUPRC</b> &mdash; on five folds out of five. Dropping the protein targets changes nothing at all.</p>
+<p style="font-size:28px; color:#4e5f75">So the two sources a genuinely new molecule would have are not merely the weakest. Once the text is present, they contribute <b>nothing</b>, and the structure is noise the network works around.</p>
+</div>
+</div>
+<aside>We nearly did not run this half of the ablation, and it is the result we would defend hardest. Single-source bars tell you what a source contains; leave-one-out tells you what it adds to the others, and those are different questions. Here the answer is blunt. Chemical structure on its own reaches 0.137, well above chance, so it does contain information — but every bit of it is already implied by the text, and the extra two thousand sparse dimensions cost more than they return. The honest reading of our whole benchmark follows from this slide: the score is carried by prose that describes what the drug is already used for. Any number measured this way overstates what the same model would do on a compound nobody has written about yet.</aside>
+</section>

@@ -1,0 +1,46 @@
+{
+  "v": 5,
+  "createdOnFiles": { "v": 1, "at": "2026-12-13T18:22:16Z" },
+  "lists": "css",
+  "format": { "v": 1, "shared": ["project/deck.css"] },
+  "title": "Drug repositioning, group 13",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "agenda",
+    "task",
+    "features",
+    "composition",
+    "evaluation",
+    "protocol",
+    "models",
+    "benchmark",
+    "ablation",
+    "leaveout",
+    "evidence",
+    "newlinks",
+    "demo",
+    "engineering",
+    "limits",
+    "takeaways",
+    "thanks"
+  ],
+  "sections": {
+    "s1": { "description": "The task, how we encode a drug, and what the dataset actually contains.", "start": "cover" },
+    "s2": { "description": "How we evaluate, and why the protocol decides the score.", "start": "evaluation" },
+    "s3": { "description": "The two models and how they compare with the baselines.", "start": "models" },
+    "s4": { "description": "Where the signal comes from, and whether it finds real treatments.", "start": "ablation" },
+    "s5": { "description": "A worked example, how the work is checked, the limits, and what we take away.", "start": "demo" }
+  },
+  "faces": {
+    "space-grotesk": {
+      "family": "Space Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap"
+    }
+  },
+  "designSystems": []
+}

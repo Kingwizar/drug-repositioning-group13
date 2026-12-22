@@ -1,0 +1,12 @@
+<section id="engineering" class="dark" data-transition="fade">
+<p class="eyebrow">HOW WE KEPT OURSELVES HONEST</p>
+<h2>Every number in this talk is one command away</h2>
+<div class="cards">
+<div class="card"><p class="num">5</p><p class="lab">folds behind every number, reported as mean and standard deviation &mdash; never a single run</p></div>
+<div class="card"><p class="num">0</p><p class="lab">negatives sampled, in training or in testing: every cell of the matrix is scored</p></div>
+<div class="card"><p class="num">4</p><p class="lab">tests for what would silently invalidate the results, run on every change</p></div>
+</div>
+<div class="spacer"></div>
+<p class="note" style="font-size:27px">The tests check the three things we could not verify by eye: that no split leaks a test pair into training, that our fast metrics match scikit-learn exactly, and that no drug ever attends to itself or to a variant of itself. One configuration is used for every experiment, chosen once on the validation half of three folds.</p>
+<aside>A short slide, but it is the reason we trust the rest. The leak test is the important one: it runs both split settings on a toy matrix where every drug has a variant, and asserts that no training pair appears in test, that molecule groups never straddle a fold, and that every known pair is tested exactly once across the five folds. The self-attention test matters just as much — without the mask a drug reads its own labels through the attention term and the new-drug setting quietly collapses into the known-drug one. Hyperparameters were fixed once and never touched again, so nothing in the comparison is tuned per method. The full run is about ninety minutes on an RTX 3070, features cached after the first pass.</aside>
+</section>

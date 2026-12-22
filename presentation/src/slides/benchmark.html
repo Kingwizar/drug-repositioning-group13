@@ -1,0 +1,7 @@
+<section id="benchmark" data-transition="fade">
+<p class="eyebrow">RESULTS · FIVE-FOLD CROSS-VALIDATION</p>
+<h2>Both networks beat every baseline</h2>
+<div class="figcard" style="margin-top:32px"><img src="/_blob/23f40677bc79ec6b0468c01f107fbc6b" alt="Two bar charts of AUPRC with error bars. On known drugs neighbour attention reaches 0.211 and the best baseline 0.162. On new drugs neighbour attention reaches 0.321 and kernel ridge 0.301." style="width:1500px; height:485px; object-fit:contain"></div>
+<p class="note" style="margin-top:28px; font-size:28px">Neighbour attention wins all five folds in both settings. But on new drugs its margin over kernel ridge, <b>+0.020</b>, is smaller than the spread between folds, <b>± 0.024</b> — a well-tuned similarity baseline is close, and we say so.</p>
+<aside>Read the scale against the random line: 0.004 on known drugs, 0.019 on new drugs, so 0.211 and 0.321 are roughly fifty and seventeen times chance. The honest caveat is on the right-hand panel. Where the network clearly earns its place is the known-drug setting: 0.211 against 0.162 for matrix factorisation, the best baseline there, and against 0.101 for kernel ridge. That and the external test later are where we would stake the claim.</aside>
+</section>

@@ -1,0 +1,14 @@
+<section id="newlinks" data-transition="fade">
+<p class="eyebrow">FINDING 5 · AN EXTERNAL TEST</p>
+<h2>It ranks treatments the dataset never listed</h2>
+<div class="figrow">
+<div class="figcard"><img src="/_blob/b8a2b66e637ed8c44b132f7f81c6642b" alt="Bar chart of confirmed treatments among the thousand best-ranked unlisted pairs: 28 for the network trained on treatments, 20 for popularity, 16 for the network trained on all links, 13 for matrix factorisation and 6 for kernel ridge." style="width:1100px; height:409px; object-fit:contain"></div>
+<div class="figcol">
+<p style="font-size:28px">CTD has grown since the dataset was built. <b>1,036</b> therapeutic links it lists today are absent from our 2.2 million candidate pairs — a base rate of 0.05%, and no model saw any of them.</p>
+<p style="font-size:28px; color:#4e5f75">Our network puts <b>28</b> of them in its top 1,000 — <b>59× chance</b>, and first of every method we tried.</p>
+<p style="font-size:28px; color:#4e5f75">The best baseline finds <b>20</b>. The lead is real, but it is 1.4×, not a different league — and at the top 500 popularity is actually ahead.</p>
+</div>
+</div>
+<p class="note" style="margin-top:36px; font-size:26px">What those top pairs actually are: well-established uses this 2024 snapshot simply omits — paclitaxel for pancreatic cancer, ibuprofen for rheumatoid arthritis. That is the sanity check we wanted to pass. <b>It is not a discovery, and nothing here is medical advice.</b></p>
+<aside>This is the closest thing we have to a prospective test: the labels were added to CTD after the dataset was frozen, so no amount of tuning on our side could have reached them. Two warnings about how to read it. First, the margin. Twenty-eight against twenty is a 1.4 times lead over a baseline that ignores the drug entirely, these are single counts with no fold spread to average, and at the top five hundred the baseline is ahead, eleven to ten. We report it as a tendency, not a factor. Second, the content of the list. We looked the leading predictions up, and they are overwhelmingly textbook uses the snapshot is missing rather than anything new. That is the right result for a sanity check, and we make no therapeutic claim from it.</aside>
+</section>

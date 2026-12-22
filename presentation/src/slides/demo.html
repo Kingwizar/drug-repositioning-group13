@@ -1,0 +1,16 @@
+<section id="demo" class="dark" data-transition="fade">
+<p class="eyebrow">A WORKED EXAMPLE</p>
+<h2>Every prediction names the drugs it came from</h2>
+<div class="term">
+<p class="cmd">$ python scripts/predict.py Metformin</p>
+<p>Metformin: diseases it might treat (its own links were hidden from the model)</p>
+<p>&nbsp;</p>
+<p><span class="hit">1.</span> Diabetes Mellitus, Type 2 &nbsp; known treatment &nbsp; similar to: Glipizide, Gliclazide</p>
+<p><span class="hit">2.</span> Diabetes Mellitus &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;known treatment &nbsp; similar to: Phenformin, Glipizide</p>
+<p><span class="hit">3.</span> Insulin Resistance &nbsp; &nbsp; &nbsp; &nbsp; known treatment &nbsp; similar to: Gliclazide, Vildagliptin</p>
+<p><span class="hit">4.</span> Hyperglycemia &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; known treatment &nbsp; similar to: Gliclazide, Miglitol</p>
+<p><span class="hit">5.</span> Weight Loss &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; known treatment &nbsp; similar to: Gliclazide, Glimepiride</p>
+</div>
+<p class="note" style="margin-top:32px; font-size:26px">The script retrains from scratch with metformin&rsquo;s whole molecule group held out, so the ranking is never a lookup of something the model memorised. The names on the right are the training drugs its attention weighted most.</p>
+<aside>Thirty seconds on a GPU. Metformin is the obvious demo because it is the repositioning poster child, and the model recovers its diabetes indications from structure and text alone, having never seen a single metformin label. Try riluzole for a more interesting case: it ranks epilepsy and status epilepticus, which are not in the dataset, from its similarity to levetiracetam and felbamate.</aside>
+</section>

@@ -1,7 +1,10 @@
-"""Download the Kaggle "Drug Repositioning" dataset into data/raw/.
+"""Download the data used by the project.
 
-No Kaggle account is needed. Each file is checked against a known SHA-256, so
-everyone in the group works on exactly the same data.
+- data/raw/: the Kaggle "Drug Repositioning" dataset. No Kaggle account is needed.
+  Each file is checked against a known SHA-256, so everyone works on the same data.
+- data/ctd/: the current CTD release, used only to analyse results (what kind of
+  link each pair is, and which links were added after the Kaggle dataset was built).
+  CTD is updated monthly, so these files have no fixed checksum.
 
 Usage: python scripts/download_data.py
 """
@@ -13,7 +16,11 @@ import zipfile
 from pathlib import Path
 
 URL = "https://www.kaggle.com/api/v1/datasets/download/ariasha/drug-repositioning"
-RAW_DIR = Path(__file__).resolve().parents[1] / "data" / "raw"
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+RAW_DIR = DATA_DIR / "raw"
+CTD_DIR = DATA_DIR / "ctd"
+CTD_URL = "https://ctdbase.org/reports/"
+CTD_FILES = ["CTD_curated_chemicals_diseases.tsv.gz", "CTD_chemicals.tsv.gz"]
 SHA256 = {
     "diseasesInfo.csv": "3d11d07755053d553bfebee87fb4ccbbd97c4aa5024c57733d97071e8f6669f3",
     "drugsInfo.csv": "96e9ccfb3772d8af8da14060c9ca17d4c81cf9390728ebfef8bb5fb722ee0b65",
@@ -25,7 +32,19 @@ def is_valid(path: Path) -> bool:
     return path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == SHA256[path.name]
 
 
-def main() -> None:
+def download_ctd() -> None:
+    CTD_DIR.mkdir(parents=True, exist_ok=True)
+    for name in CTD_FILES:
+        path = CTD_DIR / name
+        if path.is_file():
+            print(f"{name} already in {CTD_DIR}")
+            continue
+        print(f"Downloading {CTD_URL}{name}")
+        with urllib.request.urlopen(CTD_URL + name, timeout=120) as response:
+            path.write_bytes(response.read())
+
+
+def download_kaggle() -> None:
     if all(is_valid(RAW_DIR / name) for name in SHA256):
         print(f"Dataset already in {RAW_DIR}")
         return
@@ -45,4 +64,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    download_kaggle()
+    download_ctd()

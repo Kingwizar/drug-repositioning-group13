@@ -1,0 +1,7 @@
+<section id="protocol" data-transition="fade">
+<p class="eyebrow">FINDING 2 · THE HEADLINE</p>
+<h2>The protocol decides the score, not the model</h2>
+<div class="figcard" style="margin-top:36px"><img src="/_blob/ff666bf24c83868a5f4ed258025261ea" alt="Grouped bars comparing AUROC and AUPRC for our model and the popularity baseline under three negative-sampling choices. AUPRC is 0.21 against all unlisted pairs, 0.95 with random one-to-one negatives, and 0.98 with easy one-to-one negatives." style="width:1400px; height:461px; object-fit:contain"></div>
+<p class="note" style="margin-top:28px; font-size:28px">One model, one set of predictions, scored three ways. AUPRC <b>0.21 → 0.98</b> with nothing changed but the negatives — and a popularity baseline that never looks at the drug reaches <b>0.97</b> the same way.</p>
+<aside>This is the slide we care most about. Easy negatives means unlisted pairs that a separate classifier already rejects, in the spirit of the hard-negative-mining filter used by the paper that published this dataset. Pick negatives that way, balance them one to one, and almost any model looks near-perfect — including one that ignores the drug entirely and ranks diseases by how common they are. So when a paper reports AUPRC above 0.99 on drug-disease prediction, the protocol deserves as much scrutiny as the architecture. We report the 0.21 number everywhere else in this talk.</aside>
+</section>

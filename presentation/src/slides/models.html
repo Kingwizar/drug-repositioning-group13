@@ -1,0 +1,21 @@
+<section id="models" class="dark" data-transition="fade">
+<p class="eyebrow">THE MODELS</p>
+<h2>Two networks, both scoring one drug against all 1,573 diseases</h2>
+<div class="cols">
+<div class="col">
+<p class="kicker">Two-tower</p>
+<div class="bar" style="width:200px; height:8px"></div>
+<p class="body">One encoder per source — structure, targets, categories and three text fields — concatenated into a single drug vector. The score is its dot product with the disease vector.</p>
+<p class="body">Diseases also get a learned embedding. Drugs get one only when test drugs appear in training.</p>
+</div>
+<div class="col">
+<p class="kicker">Neighbour attention</p>
+<div class="bar" style="width:200px; height:8px"></div>
+<p class="body">The same score, plus a lookup over the training drugs. The drug attends to them, one head per source, and reads which diseases its neighbours treat.</p>
+<p class="body">A drug never attends to itself or to a variant of itself, so it cannot read its own answers. The weights say which known drugs a prediction came from.</p>
+</div>
+</div>
+<div class="spacer"></div>
+<p class="note" style="font-size:28px">Trained on every cell of the matrix with binary cross-entropy — no negative sampling in training either. Early stopping on validation AUPRC. One configuration for every experiment, chosen on the validation half of three folds.</p>
+<aside>The attention term is the part we designed. Six heads, one per source, so similar is learned separately for chemical structure and for text. The self-exclusion mask matters: without it a drug reads its own labels during training and the new-drug setting collapses. What the heads give us in practice is explanation — predict dot py prints the three known drugs that drove each suggestion.</aside>
+</section>
