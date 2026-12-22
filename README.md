@@ -169,6 +169,36 @@ sources, and 0.163 against 0.164 for structure and targets.
 
 ![Leakage](figures/leakage.png)
 
+### What about the disease side?
+
+The six drug views are ablated one by one above, but `disease_features` never is, even though it is
+also two sources concatenated: PubMedBERT over the disease name and description (768 dimensions),
+and a multi-hot of its MeSH `SlimMapping` groups (35). Dropping both is a fair condition rather than
+a broken one, because the model keeps a free learned embedding and a prevalence-initialised bias per
+disease, so the disease side falls back on what the training labels alone teach it.
+
+New drugs, all six drug views, the same five folds:
+
+| Disease input | AUPRC | Paired change |
+|---|---|---|
+| Name and description + MeSH group (803 dims) | 0.320 | — |
+| Only MeSH group (35 dims) | 0.320 | +0.000 |
+| Only name and description (768 dims) | 0.318 | −0.001 |
+| **Nothing — learned embedding only** | **0.310** | **−0.010** |
+
+Deleting the entire disease-side input costs 0.010 AUPRC, about a third of one fold's standard
+deviation of 0.028. Thirty-five binary MeSH flags match 768 dimensions of PubMedBERT exactly. For
+comparison, taking away the drug text costs 0.157.
+
+So the benchmark is almost entirely one-sided: what can be measured here lives on the drug side, and
+the disease side is nearly free. The reason is the protocol, not the biology — in the new-drugs
+setting every disease appears in training, so the model learns what each disease needs from the
+label matrix and the text tells it little more. That also marks the limit of this result: for a
+genuinely new disease, with no training links at all, the features would be all there is. The
+dataset has no such split, and we did not add one, so this says nothing about that case.
+
+Numbers: `results/disease_side.csv`. Reproduce with `python scripts/run_experiments.py disease_side`.
+
 ### Treatments versus side effects
 
 | Model | Trained on | Treatment vs side effect (AUROC) | Top 10: treatments | Top 10: side effects |
@@ -249,15 +279,21 @@ output is never a lookup of what the model memorised.
 git clone https://github.com/Kingwizar/drug-repositioning-group13.git
 cd drug-repositioning-group13
 python -m venv .venv && source .venv/bin/activate
+pip install torch --index-url https://download.pytorch.org/whl/cu126   # see note below
 pip install -r requirements.txt
 python scripts/download_data.py      # Kaggle dataset + current CTD release, no account needed
-python scripts/run_experiments.py    # about 90 min on an RTX 3070; writes results/
+python scripts/run_experiments.py    # all seven, about 2 h on a laptop RTX 4060; writes results/
+python scripts/run_experiments.py ablation disease_side   # or name the ones you want
 python scripts/make_figures.py       # writes figures/
 python -m pytest tests               # splits do not leak, metrics match scikit-learn
 ```
 
 Feature building (fingerprints and PubMedBERT embeddings) runs once on first use and is cached in
 `data/processed/`. Data is not stored in this repository.
+
+Install `torch` from the CUDA index *before* `requirements.txt`. The bare `torch` pin there
+resolves to the CPU-only wheel on Windows, which runs the experiments but turns two hours into
+a night. Check with `python -c "import torch; print(torch.cuda.is_available())"`.
 
 ## Layout
 
