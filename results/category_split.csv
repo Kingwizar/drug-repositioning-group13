@@ -1,0 +1,2343 @@
+category,drugs,kind
+Cytochrome P-450 Substrates,661,mechanism
+Cytochrome P-450 CYP3A Substrates,500,mechanism
+Cytochrome P-450 CYP3A4 Substrates,494,mechanism
+"Heterocyclic Compounds, Fused-Ring",420,chemical
+Cytochrome P-450 Enzyme Inhibitors,417,mechanism
+Drugs that are Mainly Renally Excreted,342,mechanism
+Central Nervous System Depressants,324,clinical
+Central Nervous System Agents,321,clinical
+Neurotransmitter Agents,317,clinical
+Enzyme Inhibitors,306,mechanism
+Nervous System,281,chemical
+Peripheral Nervous System Agents,252,clinical
+QTc Prolonging Agents,241,clinical
+P-glycoprotein substrates,227,mechanism
+Sulfur Compounds,227,chemical
+Anti-Infective Agents,225,clinical
+Cardiovascular Agents,219,clinical
+Cytochrome P-450 CYP3A Inhibitors,215,mechanism
+P-glycoprotein inhibitors,211,mechanism
+Cytochrome P-450 CYP3A4 Inhibitors,203,mechanism
+Cytochrome P-450 CYP2D6 Substrates,203,mechanism
+Agents that produce hypertension,195,clinical
+Cytochrome P-450 CYP2C9 Substrates,183,mechanism
+Amines,174,chemical
+Antiinfectives for Systemic Use,174,clinical
+Cytochrome P-450 CYP2D6 Inhibitors,169,mechanism
+Amides,165,chemical
+Cytochrome P-450 Enzyme Inducers,164,mechanism
+Cytochrome P-450 CYP3A5 Substrates,162,mechanism
+Agents causing hyperkalemia,156,clinical
+Alimentary Tract and Metabolism,155,mechanism
+Cytochrome P-450 CYP1A2 Substrates,150,mechanism
+Hypotensive Agents,150,clinical
+Cytochrome P-450 CYP2C19 Substrates,145,mechanism
+Antineoplastic Agents,143,clinical
+Serotonergic Drugs Shown to Increase Risk of Serotonin Syndrome,142,chemical
+Benzene Derivatives,138,chemical
+Narrow Therapeutic Index Drugs,136,clinical
+Antidepressive Agents,136,clinical
+Agents producing tachycardia,133,clinical
+Antineoplastic and Immunomodulating Agents,129,clinical
+Cytochrome P-450 CYP3A Inducers,127,mechanism
+Cytochrome P-450 CYP2C9 Inhibitors,127,mechanism
+Sensory System Agents,126,clinical
+Analgesics,124,clinical
+Potential QTc-Prolonging Agents,124,clinical
+Anti-Bacterial Agents,124,clinical
+Photosensitizing Agents,122,clinical
+Serotonin Agents,122,clinical
+Immunosuppressive Agents,121,clinical
+"Hormones, Hormone Substitutes, and Hormone Antagonists",120,mechanism
+Drugs causing inadvertant photosensitivity,119,chemical
+Cytochrome P-450 CYP3A4 Inducers,119,mechanism
+Autonomic Agents,118,clinical
+Genito Urinary System and Sex Hormones,117,chemical
+Membrane Transport Modulators,116,mechanism
+Psychotropic Drugs,115,chemical
+Cytochrome P-450 CYP2C8 Substrates,114,mechanism
+Dermatologicals,113,chemical
+Ophthalmologicals,109,chemical
+Cytochrome P-450 CYP3A4 Inhibitors (strength unknown),109,mechanism
+Antihypertensive Agents,109,clinical
+Nephrotoxic agents,107,clinical
+Cytochrome P-450 CYP2C19 Inhibitors,104,mechanism
+Antibacterials for Systemic Use,104,clinical
+Sensory Organs,103,chemical
+Cytochrome P-450 CYP2C8 Inhibitors,102,mechanism
+Adrenergic Agents,98,clinical
+Fused-Ring Compounds,97,chemical
+Anti-Inflammatory Agents,96,clinical
+Vasodilating Agents,95,clinical
+Steroids,94,chemical
+Cytochrome P-450 CYP2C9 Inhibitors (strength unknown),94,mechanism
+Anticholinergic Agents,94,clinical
+Cytochrome P-450 CYP1A2 Inhibitors,93,mechanism
+Cytochrome P-450 CYP3A4 Inducers (strength unknown),92,mechanism
+OAT1/SLC22A6 inhibitors,88,mechanism
+Bradycardia-Causing Agents,88,clinical
+Hyperglycemia-Associated Agents,86,clinical
+Psycholeptics,86,chemical
+Hormones,84,chemical
+OATP1B1/SLCO1B1 Inhibitors,84,mechanism
+Antiarrhythmic agents,84,clinical
+Cytochrome P-450 CYP3A7 Substrates,83,mechanism
+Cytochrome P-450 CYP2D6 Inhibitors (strength unknown),82,mechanism
+"Compounds used in a research, industrial, or household setting",81,chemical
+Adrenergic Antagonists,81,mechanism
+Agents Causing Muscle Toxicity,80,clinical
+Alkaloids,80,chemical
+Neurotoxic agents,79,clinical
+Musculo-Skeletal System,79,chemical
+Cytochrome P-450 CYP2B6 Substrates,78,mechanism
+"Amino Acids, Peptides, and Proteins",77,chemical
+Pyridines,74,chemical
+Tranquilizing Agents,74,clinical
+Agents that reduce seizure threshold,73,clinical
+Histamine Antagonists,73,mechanism
+Cytochrome P-450 CYP3A4 Substrates with a Narrow Therapeutic Index,71,mechanism
+Moderate Risk QTc-Prolonging Agents,70,clinical
+BCRP/ABCG2 Substrates,70,mechanism
+"Analgesics, Non-Narcotic",69,clinical
+Muscarinic Antagonists,69,mechanism
+Serotonin Receptor Antagonists,69,mechanism
+BSEP/ABCB11 Substrates,67,mechanism
+Alcohols,67,chemical
+Myelosuppressive Agents,67,clinical
+Cytochrome P-450 CYP1A2 Inhibitors (strength unknown),66,mechanism
+Sulfones,66,chemical
+Histamine H1 Antagonists,65,mechanism
+OAT3/SLC22A8 Inhibitors,64,mechanism
+Dopamine Agents,64,clinical
+Gastrointestinal Agents,63,clinical
+Serotonin Modulators,61,mechanism
+Adrenal Cortex Hormones,60,chemical
+Antirheumatic Agents,60,clinical
+BCRP/ABCG2 Inhibitors,60,mechanism
+Cytochrome P-450 CYP2C19 inhibitors (strength unknown),60,mechanism
+Cytochrome P-450 CYP2E1 Substrates,60,mechanism
+UGT1A1 Substrates,60,mechanism
+"Acids, Carbocyclic",60,chemical
+"Acids, Acyclic",59,chemical
+OCT2 Inhibitors,58,mechanism
+Antihypertensive Agents Indicated for Hypertension,58,clinical
+Lactams,57,chemical
+Serotonin 5-HT2 Receptor Antagonists,56,mechanism
+Respiratory System Agents,55,clinical
+beta-Lactams,55,chemical
+Adrenergic alpha-Antagonists,55,mechanism
+Dopamine Antagonists,55,mechanism
+P-glycoprotein inducers,54,mechanism
+Cholinergic Agents,53,clinical
+Cytochrome P-450 CYP2D6 Inhibitors (weak),53,mechanism
+Carbohydrates,52,chemical
+Psychoanaleptics,52,chemical
+Phenols,52,chemical
+Antipsychotic Agents,52,clinical
+Dopamine D2 Receptor Antagonists,52,mechanism
+Cytochrome P-450 CYP2E1 Inhibitors,51,mechanism
+Protective Agents,51,clinical
+Anticonvulsants,51,clinical
+Toxic Actions,50,chemical
+Adrenergic Agonists,50,mechanism
+P-glycoprotein substrates with a Narrow Therapeutic Index,49,mechanism
+Amino Alcohols,49,chemical
+Cytochrome P-450 CYP2B6 Inhibitors,49,mechanism
+OAT3/SLC22A8 Substrates,49,mechanism
+Antiviral Agents,49,clinical
+Cardiac Therapy,49,clinical
+Adrenergic alpha-1 Receptor Antagonists,49,mechanism
+Cytochrome P-450 CYP2C8 Inhibitors (strength unknown),48,mechanism
+Gynecological Antiinfectives and Antiseptics,47,chemical
+Lipids,47,chemical
+UGT2B7 substrates,47,mechanism
+Serotonin 5-HT2A Receptor Antagonists,47,mechanism
+"Anti-Inflammatory Agents, Non-Steroidal",47,clinical
+Sulfonamides,46,chemical
+Protease Inhibitors,45,mechanism
+OCT1 inhibitors,45,mechanism
+Pyrimidines,45,chemical
+Noxae,44,chemical
+Antivirals for Systemic Use,44,clinical
+Direct Acting Antivirals,44,chemical
+Histamine Agents,44,clinical
+Neurotransmitter Uptake Inhibitors,43,mechanism
+Antiinflammatory and Antirheumatic Products,43,clinical
+Hypoglycemia-Associated Agents,42,clinical
+Cytochrome P-450 CYP2A6 Substrates,42,mechanism
+Cytochrome P-450 CYP2B6 Inducers,42,mechanism
+UGT1A9 Substrates,42,mechanism
+Anesthetics,42,clinical
+Calcium Channel Blockers,42,mechanism
+Hormone Antagonists,41,mechanism
+Cytochrome P-450 CYP2D6 Inhibitors (moderate),41,mechanism
+Cytochrome P-450 CYP3A5 Inhibitors,41,mechanism
+Hypnotics and Sedatives,41,clinical
+Highest Risk QTc-Prolonging Agents,41,clinical
+Cytochrome P-450 CYP3A4 Inhibitors (weak),41,mechanism
+Blood and Blood Forming Organs,40,chemical
+Hematologic Agents,40,clinical
+OATP1B1/SLCO1B1 Substrates,40,mechanism
+Imidazoles,40,chemical
+Nucleic Acid Synthesis Inhibitors,40,mechanism
+"Antiinflammatory and Antirheumatic Products, Non-Steroids",40,clinical
+Calcium-Regulating Hormones and Agents,39,clinical
+Peptides,38,chemical
+Reproductive Control Agents,38,clinical
+Amino Acids,38,chemical
+Piperidines,38,chemical
+Purines,37,chemical
+Cholinesterase Inhibitors,37,mechanism
+Pregnanes,37,chemical
+Indoles,37,chemical
+Biological Factors,36,chemical
+Drugs for Obstructive Airway Diseases,36,chemical
+Cytochrome P-450 CYP3A4 Substrates (strength unknown),36,mechanism
+Blood Glucose Lowering Agents,36,clinical
+Methemoglobinemia Associated Agents,36,clinical
+OCT1 substrates,35,mechanism
+Cycloparaffins,35,chemical
+Anti-Asthmatic Agents,35,clinical
+GABA Agents,35,clinical
+"Systemic Hormonal Preparations, Excl. Sex Hormones and Insulins",34,chemical
+Cytochrome P-450 CYP3A4 Inhibitors (moderate),34,mechanism
+Cytochrome P-450 CYP2B6 Inducers (strength unknown),34,mechanism
+Quinolines,34,chemical
+Cytochrome P-450 CYP3A4 Inhibitors (strong),34,mechanism
+Thiazines,34,chemical
+Benzoates,34,chemical
+"Anti-Inflammatory Agents, Non-Steroidal (Non-Selective)",34,clinical
+Cytochrome P-450 CYP2B6 Inhibitors (strength unknown),33,mechanism
+Cytochrome P-450 CYP2E1 Inhibitors (strength unknown),33,mechanism
+Sympathomimetics,33,chemical
+Cardiotoxic antineoplastic agents,33,clinical
+Glycosides,33,chemical
+UGT1A3 substrates,33,mechanism
+Adrenergic alpha-Agonists,33,mechanism
+Cytochrome P-450 CYP2C9 Inducers,33,mechanism
+Non COX-2 selective NSAIDS,33,chemical
+"Nucleic Acids, Nucleotides, and Nucleosides",32,chemical
+Antimetabolites,32,mechanism
+Cyclooxygenase Inhibitors,32,mechanism
+Corticosteroids,32,chemical
+Serotonin 5-HT2C Receptor Antagonists,32,mechanism
+Cytochrome P-450 CYP2C8 Inhibitors (moderate),32,mechanism
+Aniline Compounds,32,chemical
+OATP1B3 inhibitors,31,mechanism
+Cytochrome P-450 CYP1A2 Inducers,31,mechanism
+Anti-Anxiety Agents,31,clinical
+Benzazepines,31,chemical
+Antiparasitic Agents,31,clinical
+Diuretics,31,clinical
+Protein Kinase Inhibitors,31,mechanism
+BSEP/ABCB11 Inhibitors,30,mechanism
+Cytochrome P-450 CYP3A5 Substrates with a Narrow Therapeutic Index,30,mechanism
+Immunologic Factors,30,chemical
+Vitamins,30,chemical
+Fatty Acids,30,chemical
+Antidepressive Agents Indicated for Depression,30,clinical
+Agents causing angioedema,30,clinical
+Muscle Relaxants,30,clinical
+"Antiparasitic Products, Insecticides and Repellents",30,clinical
+Cephalosporins,30,chemical
+Sex Hormones and Modulators of the Genital System,30,mechanism
+Cytochrome P-450 CYP3A7 Inhibitors,29,mechanism
+Cytochrome P-450 CYP2C19 Inhibitors (weak),29,mechanism
+Cytochrome P-450 CYP3A5 Inducers,29,mechanism
+Antihistamines for Systemic Use,29,clinical
+Micronutrients,28,chemical
+Nucleosides,28,chemical
+Antiemetics,28,clinical
+Opioids,28,chemical
+Drugs Used in Diabetes,28,chemical
+Piperazines,28,chemical
+Urologicals,28,chemical
+Topoisomerase Inhibitors,28,mechanism
+Bronchodilator Agents,28,clinical
+Supplements,27,chemical
+Hydroxy Acids,27,chemical
+Nasal Preparations,27,chemical
+OATP1B3 substrates,27,mechanism
+Cytochrome P-450 CYP2C19 Inducers,27,mechanism
+Cytochrome P-450 CYP2C9 Inducers (strength unknown),27,mechanism
+Serotonin 5-HT1 Receptor Antagonists,27,mechanism
+Anti-Allergic Agents,27,clinical
+Nicotinic Antagonists,27,mechanism
+Kinase Inhibitor,27,mechanism
+OAT1/SLC22A6 Substrates,26,mechanism
+OCT2 Substrates,26,mechanism
+Cytochrome P-450 CYP1A2 Inducers (strength unknown),26,mechanism
+Agents Acting on the Renin-Angiotensin System,26,clinical
+GABA Modulators,26,mechanism
+Anti-Parkinson Drugs,26,clinical
+Oral Hypoglycemics,26,clinical
+Ethylamines,26,chemical
+Antiprotozoals,26,clinical
+Cytochrome P-450 CYP2C8 Inducers,26,mechanism
+Natriuretic Agents,25,clinical
+Agents that produce neuromuscular block (indirect),25,clinical
+Dietary Supplements,25,chemical
+Food,25,chemical
+Narcotics,25,chemical
+Adrenergic beta-Antagonists,25,mechanism
+Propanols,25,chemical
+Organic Anion Transporting Polypeptide 2B1 Inhibitors,25,mechanism
+Serotonin Receptor Agonists,25,mechanism
+Topoisomerase II Inhibitors,25,mechanism
+Cytochrome P-450 CYP2C18 Substrates,25,mechanism
+Tyrosine Kinase Inhibitors,25,mechanism
+"Diet, Food, and Nutrition",24,chemical
+Cytochrome P-450 CYP1A2 Substrates with a Narrow Therapeutic Index,24,mechanism
+Combined Inhibitors of Serotonin/Norepinephrine Reuptake,24,mechanism
+Propanolamines,24,chemical
+Anti-Retroviral Agents,24,clinical
+Adrenergic beta-Agonists,24,mechanism
+Gonadal Hormones,24,chemical
+Gonadal Steroid Hormones,24,chemical
+Terpenes,23,chemical
+Cytochrome P-450 CYP2A6 Inhibitors,23,mechanism
+Pregnadienes,23,chemical
+"Muscle Relaxants, Centrally Acting Agents",23,clinical
+Benzodiazepines and benzodiazepine derivatives,23,chemical
+Adrenergic alpha-2 Receptor Agonists,23,mechanism
+Anti-HIV Agents,23,clinical
+Sodium Channel Blockers,23,mechanism
+Thyroxine-binding globulin inhibitors,23,mechanism
+Physiological Phenomena,22,chemical
+Thiazoles,22,chemical
+UGT1A1 Inhibitors,22,mechanism
+Corticosteroid Hormone Receptor Agonists,22,mechanism
+Anti-Dyskinesia Agents,22,clinical
+Antiglaucoma Preparations and Miotics,22,clinical
+Antifungal Agents,22,clinical
+"Anesthetics, General",22,clinical
+Opiate Alkaloids,22,chemical
+"Antineoplastic Agents, Hormonal",21,clinical
+Endocrine Therapy,21,clinical
+Vasoconstrictor Agents,21,clinical
+Ethanolamines,21,chemical
+Cyclohexanes,21,chemical
+Lipid Modifying Agents,21,clinical
+Agents to Treat Airway Disease,21,clinical
+Cytochrome P-450 CYP2D6 Substrates with a Narrow Therapeutic Index,21,mechanism
+Phosphodiesterase Inhibitors,21,mechanism
+Vasoprotectives,21,chemical
+Beta-Lactam Antibacterials,21,chemical
+Serotonin 5-HT1A Receptor Antagonists,21,mechanism
+Cytochrome P-450 CYP2C8 Inducers (strength unknown),21,mechanism
+Anticoagulants,20,clinical
+Oligopeptides,20,chemical
+Hypolipidemic Agents,20,clinical
+Lipid Regulating Agents,20,clinical
+Cytochrome P-450 CYP3A5 Inhibitors (strength unknown),20,mechanism
+Naphthalenes,20,chemical
+Cytochrome P-450 CYP2C19 Substrates with a Narrow Therapeutic Index,20,mechanism
+Cytochrome P-450 CYP2C9 Substrates with a Narrow Therapeutic Index,20,mechanism
+Hepatotoxic Agents,20,clinical
+Cytochrome P-450 CYP3A5 Inducers (strength unknown),20,mechanism
+Adrenergic alpha-1 Receptor Agonists,20,mechanism
+Hormonal Contraceptives for Systemic Use,20,clinical
+Topical Products for Joint and Muscular Pain,20,chemical
+Adrenergic beta-2 Receptor Agonists,20,mechanism
+Antipsychotic Agents (First Generation [Typical]),20,clinical
+Androstanes,20,chemical
+Antimycobacterials,19,clinical
+Catechols,19,chemical
+Phenethylamines,19,chemical
+Monoamine Oxidase A Inhibitors for interaction with Monoamine Oxidase A substrates,19,mechanism
+Opioid Agonist,19,mechanism
+Cholinesterase substrates,19,mechanism
+MATE 1 Inhibitors,19,mechanism
+MATE inhibitors,19,mechanism
+"Corticosteroids, Dermatological Preparations",19,chemical
+Phenanthrenes,19,chemical
+Penicillins,19,chemical
+Pyrimidinones,19,chemical
+Morphinans,19,chemical
+Pharmaceutical Preparations,19,chemical
+Quaternary Ammonium Compounds,18,chemical
+Biogenic Amines,18,chemical
+Drugs for Treatment of Tuberculosis,18,clinical
+Pyrans,18,chemical
+UGT1A4 substrates,18,mechanism
+Drugs for Acid Related Disorders,18,chemical
+Drugs for Peptic Ulcer and Gastro-Oesophageal Reflux Disease (Gord),18,chemical
+Quinolones,18,chemical
+Aza Compounds,18,chemical
+Decreased Central Nervous System Disorganized Electrical Activity,18,chemical
+Organophosphorus Compounds,18,chemical
+Phenothiazines,18,chemical
+Onium Compounds,17,chemical
+Antioxidants,17,chemical
+Antidotes,17,clinical
+Bone Density Conservation Agents,17,clinical
+Misc. Skin and Mucous Membrane Agents,17,clinical
+Anti-Acne Preparations,17,clinical
+Anti-Acne Preparations for Topical Use,17,clinical
+Biogenic Monoamines,17,chemical
+NMDA Receptor Antagonists,17,mechanism
+Opiate Agonists,17,mechanism
+Sympatholytics,17,chemical
+Genitourinary Agents,17,clinical
+Urological Agents,17,clinical
+Adrenergic Uptake Inhibitors,17,mechanism
+Cardiac Stimulants Excl. Cardiac Glycosides,17,clinical
+Anti-Ulcer Agents,17,clinical
+Drugs for Functional Gastrointestinal Disorders,17,chemical
+Cytochrome P-450 CYP2C19 Inducers (strength unknown),17,mechanism
+Aminobenzoates,17,chemical
+Cardiotonic Agents,17,clinical
+Cytochrome P-450 CYP3A Inducers (strong),17,mechanism
+Otologicals,17,chemical
+Selective Calcium Channel Blockers With Mainly Vascular Effects,17,mechanism
+"Adjuvants, Anesthesia",17,chemical
+"Antiinflammatory Preparations, Non-Steroids for Topical Use",17,clinical
+Other Nonsteroidal Anti-inflammatory Agents,17,clinical
+MATE 1 Substrates,17,mechanism
+MATE substrates,17,mechanism
+Proteins,16,chemical
+Growth Substances,16,chemical
+Amidines,16,chemical
+Cytochrome P-450 CYP3A7 Inhibitors (strength unknown),16,mechanism
+OATP2B1/SLCO2B1 substrates,16,mechanism
+Cytochrome P-450 CYP2C9 Inhibitors (moderate),16,mechanism
+Central Nervous System Stimulants,16,clinical
+Benzodiazepine hypnotics and sedatives,16,clinical
+Steroid Synthesis Inhibitors,16,mechanism
+Protein Synthesis Inhibitors,16,mechanism
+Cytochrome P-450 CYP2C8 Inhibitors (weak),16,mechanism
+Antiplatelet agents,16,clinical
+Serotonin 5-HT1 Receptor Agonists,16,mechanism
+Fluoroquinolones,16,chemical
+Parasympatholytics,16,chemical
+Antipsychotic Agents (Second Generation [Atypical]),16,clinical
+Anti-epileptic Agent,16,clinical
+Cytochrome P-450 CYP2C8 Substrates with a Narrow Therapeutic Index,16,mechanism
+Cytochrome P-450 CYP3A4 Inducers (strong),16,mechanism
+Voltage-Gated Sodium Channel Blockers,16,mechanism
+"Contraceptive Agents, Female",16,clinical
+Benzenesulfonamides,16,chemical
+Dihydropyridine Derivatives,16,chemical
+Agents for Treatment of Hemorrhoids and Anal Fissures for Topical Use,16,clinical
+"Anesthetics, Local",16,clinical
+"Antidiarrheals, Intestinal Antiinflammatory/antiinfective Agents",16,clinical
+Nerve Tissue Proteins,15,chemical
+Neuropeptides,15,chemical
+"Fatty Acids, Unsaturated",15,chemical
+"Lipid Modifying Agents, Plain",15,clinical
+Angiotensin-Converting Enzyme Inhibitors,15,mechanism
+Adrenals,15,chemical
+Corticosteroids for Systemic Use,15,chemical
+Benzopyrans,15,chemical
+Neuromuscular Agents,15,clinical
+Cytochrome P-450 CYP2C9 Inhibitors (weak),15,mechanism
+Antimalarials,15,clinical
+Indole Alkaloids,15,chemical
+Acid Reducers,15,chemical
+Benzimidazoles,15,chemical
+Isoquinolines,15,chemical
+Ethers,15,chemical
+Thyroxine-binding globulin inducers,15,mechanism
+Negative Inotrope,15,chemical
+"Contraceptive Agents, Hormonal",15,clinical
+Drugs that are Mainly Renally Excreted with a Narrow Therapeutic Index,15,mechanism
+Ketones,15,chemical
+"Adrenergics, Inhalants",15,chemical
+Vitamin B Complex,14,chemical
+Cytochrome P-450 CYP2E1 Inhibitors (weak),14,mechanism
+Vitamins (Fat Soluble),14,chemical
+Hypolipidemic Agents Indicated for Hyperlipidemia,14,clinical
+"Steroids, Fluorinated",14,chemical
+Cytochrome P-450 CYP2E1 Inducers,14,mechanism
+Phenoxypropanolamines,14,chemical
+Purinones,14,chemical
+UGT1A1 Inducers,14,mechanism
+Reverse Transcriptase Inhibitors,14,mechanism
+Pyrimidine Nucleosides,14,chemical
+Anilides,14,chemical
+Pyrrolidines,14,chemical
+Glucocorticoids,14,chemical
+Azabicyclo Compounds,14,chemical
+Decongestants and Antiallergics,14,clinical
+Carbamates,14,chemical
+Androstenes,14,chemical
+Peptide Hormones,13,chemical
+Ribonucleosides,13,chemical
+Guanidines,13,chemical
+Autacoids,13,chemical
+Diagnostic Agents,13,clinical
+"Antidepressive Agents, Second-Generation",13,clinical
+Cytochrome P-450 CYP2C19 Inhibitors (strong),13,mechanism
+Selective Serotonin Reuptake Inhibitors,13,mechanism
+Cytochrome P-450 CYP2E1 Inducers (strength unknown),13,mechanism
+Benzodiazepinones,13,chemical
+Cytochrome P-450 CYP1A2 Inhibitors (moderate),13,mechanism
+Catecholamines,13,chemical
+"Antiobesity Preparations, Excl. Diet Products",13,clinical
+Lactones,13,chemical
+Indolizidines,13,chemical
+Indolizines,13,chemical
+Adrenergic and Dopaminergic Agents,13,clinical
+Antimigraine Preparations,13,clinical
+Miscellaneous Anticonvulsants,13,chemical
+Hydroxybenzoates,13,chemical
+Deoxyribonucleosides,13,chemical
+Cytochrome P-450 CYP3A7 Substrates with a Narrow Therapeutic Index,13,mechanism
+Thyroxine-binding globulin substrates,13,mechanism
+Naphthacenes,13,chemical
+Cytochrome P-450 CYP2C8 Inhibitors (strong),13,mechanism
+Beta Blocking Agents and Thiazides,13,clinical
+"Anesthetics, Intravenous",13,clinical
+Progestins,13,chemical
+Hormone Antagonists and Related Agents,13,mechanism
+Pregnenes,13,chemical
+"Hydrocarbons, Acyclic",13,chemical
+Propionates,13,chemical
+Estranes,13,chemical
+Estrenes,13,chemical
+Monoamine Oxidase Inhibitors,13,mechanism
+Elements,13,chemical
+Hypothalamic Hormones,12,chemical
+Eicosanoids,12,chemical
+ACE Inhibitors and Calcium Channel Blockers,12,mechanism
+Butyrates,12,chemical
+Dopamine Uptake Inhibitors,12,mechanism
+Cytochrome P-450 CYP1A2 Inhibitors (weak),12,mechanism
+Cytochrome P-450 CYP3A4 Inducers (weak),12,mechanism
+Dopamine Agonists,12,mechanism
+COMT Substrates,12,mechanism
+Stomatological Preparations,12,chemical
+Third-Generation Cephalosporins,12,chemical
+Dihydropyridines,12,chemical
+Antipruritics,12,clinical
+Inflammation Mediators,12,chemical
+"Contraceptives, Oral",12,clinical
+"Antidepressive Agents, Tricyclic",12,clinical
+Non-Selective Monoamine Reuptake Inhibitors,12,mechanism
+MATE 2 Substrates,12,mechanism
+Histamine H2 Antagonists,12,mechanism
+Benzamides and benzamide derivatives,12,chemical
+"Hydrocarbons, Halogenated",12,chemical
+Nucleoside Metabolic Inhibitor,12,mechanism
+"Corticosteroids for Systemic Use, Plain",12,chemical
+"Amino Acids, Cyclic",12,chemical
+Selective Cyclooxygenase 2 Inhibitors (NSAIDs),12,mechanism
+Cytochrome P-450 CYP2D6 Inhibitors (strong),12,mechanism
+Androgens,12,chemical
+Testosterone Congeners,12,chemical
+Metals,12,chemical
+Pituitary and Hypothalamic Hormones and Analogues,11,chemical
+Anticholesteremic Agents,11,clinical
+Drugs Used in Addictive Disorders,11,chemical
+Centrally Acting Antiobesity Products,11,chemical
+Antifungals for Dermatological Use,11,clinical
+Antifungals for Topical Use,11,clinical
+Neuromuscular Blocking Agents,11,clinical
+MATE 2 Inhibitors,11,mechanism
+Platelet Aggregation Inhibitors Excl. Heparin,11,mechanism
+Gastric Acid Lowering Agents,11,clinical
+Cytochrome P-450 CYP2A6 Inducers,11,mechanism
+Insulin Secretagogues,11,chemical
+"Corticosteroids, Potent (Group III)",11,chemical
+Pregnadienetriols,11,chemical
+Oxazines,11,chemical
+Antivirals used in combination for the treatment of HIV infections,11,clinical
+Intestinal Antiinflammatory Agents,11,clinical
+Ergot Alkaloids and Derivatives,11,chemical
+Cytochrome P-450 CYP2E1 Substrates with a Narrow Therapeutic Index,11,mechanism
+Estrogens,11,chemical
+"Anti-Infective Agents, Urinary",11,clinical
+Neuroprotective Agents,11,clinical
+"Antiarrhythmics, Class I",11,clinical
+"Antipruritics, Incl. Antihistamines, Anesthetics, Etc.",11,clinical
+Organophosphonates,11,chemical
+Prostaglandins,11,chemical
+Combination Contraceptives (with Estrogen and derivatives),11,clinical
+Antimitotic Agents,11,clinical
+Mitosis Modulators,11,mechanism
+Tubulin Modulators,11,mechanism
+Benzocycloheptenes,11,chemical
+Other Miscellaneous Therapeutic Agents,11,clinical
+Pyrazoles,11,chemical
+Immunotherapy,11,chemical
+Drugs for Constipation,11,chemical
+Selective Beta 2-adrenergic Agonists,11,mechanism
+Miscellaneous Therapeutic Agents,10,clinical
+Purine Nucleosides,10,chemical
+Drugs Affecting Bone Structure and Mineralization,10,chemical
+Drugs for Treatment of Bone Diseases,10,clinical
+Cytochrome P-450 CYP2A6 Inhibitors (strength unknown),10,mechanism
+Cytochrome P-450 CYP1A2 Inhibitors (strong),10,mechanism
+Amphetamines,10,chemical
+Parasympathomimetics,10,chemical
+Cytochrome P-450 CYP2C9 Inhibitors (strong),10,mechanism
+Secologanin Tryptamine Alkaloids,10,chemical
+Experimental Unapproved Treatments for COVID-19,10,clinical
+Monoamine Oxidase A Substrates,10,mechanism
+Mydriatics,10,clinical
+HIV Protease Inhibitors,10,mechanism
+Second-Generation Cephalosporins,10,chemical
+Serotonin 5-HT2 Receptor Agonists,10,mechanism
+Cytochrome P-450 CYP2B6 Substrates with a Narrow Therapeutic Index,10,mechanism
+Sulfanilamides,10,chemical
+Miscellaneous Central Nervous System Agents,10,clinical
+High-risk opioids,10,chemical
+Progestin Contraceptives,10,clinical
+"Progestogens and Estrogens, Sequential Preparations",10,chemical
+Quinazolines,10,chemical
+Penicillins With Extended Spectrum,10,chemical
+Nitro Compounds,10,chemical
+"Histamine H1 Antagonists, Non-Sedating",10,mechanism
+Peripheral alpha-1 blockers,10,mechanism
+Estrogen Antagonists,10,mechanism
+"Beta Blocking Agents, Non-Selective",10,clinical
+Phenyl Ethers,10,chemical
+Pregnenediones,10,chemical
+Antivirals for treatment of HCV infections,10,clinical
+Androstenols,10,chemical
+Estradiol Congeners,10,chemical
+Adrenergics for Systemic Use,10,chemical
+Serine Protease Inhibitors,9,mechanism
+Hormones and Related Agents,9,clinical
+Hemostatics,9,chemical
+BSEP/ABCB11 Substrates with a Narrow Therapeutic Index,9,mechanism
+Membrane Lipids,9,chemical
+Anions,9,chemical
+Electrolytes,9,chemical
+Ions,9,chemical
+Retinoids,9,chemical
+Thiophenes,9,chemical
+Hydroxymethylglutaryl-CoA Reductase Inhibitors,9,mechanism
+Angiotensin Receptor Antagonists,9,mechanism
+ACE Inhibitors and Diuretics,9,mechanism
+"Psychostimulants, Agents Used for ADHD and Nootropics",9,clinical
+Antimycotics for Systemic Use,9,clinical
+Azole Antifungals,9,chemical
+UGT1A6 substrate,9,mechanism
+Purinergic Agents,9,clinical
+Xanthine derivatives,9,chemical
+Drugs Used in Erectile Dysfunction,9,chemical
+Folic Acid Antagonists,9,mechanism
+Cytochrome P-450 CYP3A5 Inhibitors (strong),9,mechanism
+Viral Protease Inhibitors,9,mechanism
+Sulfonylureas,9,chemical
+Cephacetrile,9,chemical
+Increased Diuresis,9,chemical
+para-Aminobenzoates,9,chemical
+UGT1A9 Inhibitors,9,mechanism
+Benzylidene Compounds,9,chemical
+Stilbenes,9,chemical
+"Antibiotics, Antineoplastic",9,clinical
+Cytotoxic Antibiotics and Related Substances,9,chemical
+Nucleoside and Nucleotide Reverse Transcriptase Inhibitors,9,mechanism
+"Antineoplastic Agents, Phytogenic",9,clinical
+"Fatty Acids, Volatile",9,chemical
+Antitussive Agents,9,clinical
+Cough and Cold Preparations,9,chemical
+Penicillin G,9,chemical
+Pyrimidine Analogues,9,chemical
+Tocolytic Agents,9,clinical
+Dibenzazepines,9,chemical
+Antiemetics and Antinauseants,9,clinical
+Miscellaneous Anxiolytics Sedatives and Hypnotics,9,clinical
+Neuromuscular-Blocking Agents (Nondepolarizing),9,clinical
+Antibiotics for Topical Use,9,clinical
+COX-2 Inhibitors,9,mechanism
+Opioid Antagonists,9,mechanism
+Antinematodal Agents,9,clinical
+Laxatives,9,clinical
+Anabolic Agents,9,clinical
+Peripheral Vasodilators,9,clinical
+Minerals,9,chemical
+"Metals, Heavy",9,chemical
+Coenzymes,8,chemical
+Enzymes and Coenzymes,8,mechanism
+Trimethyl Ammonium Compounds,8,chemical
+Cholestanes,8,chemical
+Cholestenes,8,chemical
+Secosteroids,8,chemical
+Sterols,8,chemical
+Vitamin D and Analogues,8,chemical
+"Pigments, Biological",8,chemical
+Blood Substitutes and Perfusion Solutions,8,chemical
+Alkenes,8,chemical
+Diterpenes,8,chemical
+Fibrin Modulating Agents,8,clinical
+Quinones,8,chemical
+Angiotensin II receptor blockers (ARBs) and calcium channel blockers,8,mechanism
+"Angiotensin II receptor blockers (ARBs), plain",8,mechanism
+"Muscle Relaxants, Peripherally Acting Agents",8,clinical
+Anti-Obesity Agents,8,clinical
+Nucleosides and Nucleotides Excl. Reverse Transcriptase Inhibitors,8,mechanism
+Adrenergic beta-1 Receptor Antagonists,8,mechanism
+"Beta Blocking Agents, Selective",8,clinical
+Macrolides,8,chemical
+Purinergic Antagonists,8,mechanism
+Nitrogen Compounds,8,chemical
+Phosphodiesterase 5 Inhibitors,8,mechanism
+Antibiotics for Pneumocystis Pneumonia,8,clinical
+Cytochrome P-450 CYP3A7 Inhibitors (strong),8,mechanism
+Methyl Ethers,8,chemical
+Sodium Chloride Symporter Inhibitors,8,mechanism
+Salicylates,8,chemical
+Morpholines,8,chemical
+Selective Immunosuppressants,8,clinical
+Antianginal Agents,8,clinical
+Tropanes,8,chemical
+Ergolines,8,chemical
+Cytochrome P-450 CYP2A6 Substrates with a Narrow Therapeutic Index,8,mechanism
+Cytochrome P-450 CYP3A7 Inducers,8,mechanism
+Imidazolidines,8,chemical
+Tetracyclines,8,chemical
+Alkylating Activity,8,chemical
+Alkylating Drugs,8,chemical
+Sulfonamides and trimethoprim,8,chemical
+Calcium Channel Blockers (Dihydropyridine),8,mechanism
+Neuraxial Anesthetics,8,clinical
+Norepinephrine Uptake Inhibitors,8,mechanism
+"Prostaglandins, Synthetic",8,chemical
+Norsteroids,8,chemical
+"Contraceptives, Oral, Synthetic",8,clinical
+Barbiturates,8,chemical
+Aminoglycoside Antibacterials,8,chemical
+Tricyclics and Other Norepinephrine-reuptake Inhibitors,8,mechanism
+Acetic Acid Derivatives and Related Substances,8,chemical
+Dibenzocycloheptenes,8,chemical
+Drugs Used in Benign Prostatic Hypertrophy,8,chemical
+Uterotonic agents,8,clinical
+Nucleosides and Nucleotides,8,chemical
+Mydriatics and Cycloplegics,8,clinical
+Parasympathomemetic (Cholinergic) Agents,8,clinical
+Ophthalmological and Otological Preparations,8,chemical
+Keratolytic Agents,8,clinical
+Bridged-Ring Compounds,8,chemical
+Chemically-Induced Disorders,8,clinical
+Transition Elements,8,chemical
+"Peptides, Cyclic",7,chemical
+Pteridines,7,chemical
+"Adjuvants, Immunologic",7,chemical
+Polyenes,7,chemical
+Various Alimentary Tract and Metabolism Products,7,mechanism
+Hydroxylamines,7,chemical
+Angiotensin 2 Receptor Blocker,7,mechanism
+Angiotensin II receptor antagonists,7,mechanism
+Angiotensin II receptor blockers (ARBs) and diuretics,7,mechanism
+Central Nervous System Stimulation,7,chemical
+Cholinergic Agonists,7,mechanism
+14-alpha Demethylase Inhibitors,7,mechanism
+Cytochrome P-450 CYP3A5 Inhibitors (weak),7,mechanism
+Triazoles,7,chemical
+Acetates,7,chemical
+"Macrolides, Lincosamides and Streptogramins",7,chemical
+Potassium Channel Blockers,7,mechanism
+Polyketides,7,chemical
+Cytochrome P-450 CYP2B6 Inhibitors (moderate),7,mechanism
+Cytochrome P-450 CYP2B6 Inhibitors (strong),7,mechanism
+Cytochrome P-450 CYP2C19 Inhibitors (moderate),7,mechanism
+Non Potassium Sparing Diuretics,7,clinical
+Selective Serotonin 5-HT1 Receptor Agonists,7,mechanism
+Selective Serotonin Agonists,7,mechanism
+Serotonin 1b Receptor Agonists,7,mechanism
+Serotonin 1d Receptor Agonists,7,mechanism
+Serotonin-1b and Serotonin-1d Receptor Agonist,7,mechanism
+Triptans,7,chemical
+Quinolone Antimicrobial,7,chemical
+Benzothiadiazines,7,chemical
+Thiazides,7,chemical
+Aminopyridines,7,chemical
+Enzyme Inducing Antiepileptic Drugs,7,mechanism
+UGT1A1 Substrates with a Narrow Therapeutic Index,7,mechanism
+"Anti-Infective Agents, Local",7,clinical
+Antiinfectives and Antiseptics for Local Oral Treatment,7,clinical
+"Antibiotics, Antitubercular",7,clinical
+"Antineoplastic Agents, Alkylating",7,clinical
+Coumarins,7,chemical
+Thyroid Products,7,chemical
+Local Anesthesia,7,chemical
+Bisphosphonates,7,chemical
+Polysaccharides,7,chemical
+Ophthalmics,7,chemical
+Norpregnanes,7,chemical
+Natural Opium Alkaloids,7,chemical
+"Contraceptives, Oral, Hormonal",7,clinical
+Cytochrome P-450 CYP3A4 Inducers (moderate),7,mechanism
+Morphine Derivatives,7,chemical
+Antigout Preparations,7,clinical
+Antimuscarinics Antispasmodics,7,clinical
+Benzhydryl Compounds,7,chemical
+Metal cations,7,chemical
+Metal divalent cations,7,chemical
+Serotonin 5-HT3 Receptor Antagonists,7,mechanism
+Anthracyclines and Related Substances,7,chemical
+Sympathomimetic (Adrenergic) Agents,7,clinical
+Adjuvants,7,chemical
+Phenylacetates,7,chemical
+Glycols,7,chemical
+Propylene Glycols,7,chemical
+"Amino Acids, Aromatic",7,chemical
+Sulfur Acids,7,chemical
+Selective Estrogen Receptor Modulators,7,mechanism
+Nucleoside Reverse Transcriptase Inhibitors,7,mechanism
+Drugs for Urinary Frequency and Incontinence,7,chemical
+Treatments for Hepatitis C,7,clinical
+Excitatory Amino Acid Antagonists,7,mechanism
+Anthelmintics,7,chemical
+Cancer immunotherapy,7,chemical
+Central alpha-2 Adrenergic Agonist,7,mechanism
+Prodrugs,7,chemical
+Replacement Preparations,7,chemical
+Hydroxycorticosteroids,7,chemical
+Organic Anion Transporting Polypeptide 1B1 Inhibitors,7,mechanism
+Antithrombins,6,clinical
+Pituitary Hormone-Releasing Hormones,6,chemical
+Coagulants,6,chemical
+Nootropic Agents,6,clinical
+Polyamines,6,chemical
+Antipsoriatics,6,clinical
+Sulfhydryl Compounds,6,chemical
+Nucleotides,6,chemical
+Carotenoids,6,chemical
+Cyclohexenes,6,chemical
+Dipeptides,6,chemical
+Benzyl Compounds,6,chemical
+Centrally Acting Sympathomimetics,6,chemical
+Cytochrome P-450 CYP2A6 Inhibitors (weak),6,mechanism
+Acids,6,chemical
+Hydrazines,6,chemical
+Increased Sympathetic Activity,6,chemical
+Beta-Blockers (Beta1 Selective),6,mechanism
+Imidazole and Triazole Derivatives,6,chemical
+Ammonium Compounds,6,chemical
+"Antiarrhythmics, Class III",6,clinical
+"Antiadrenergic Agents, Centrally Acting",6,clinical
+Decreased Platelet Aggregation,6,chemical
+Sulfoxides,6,chemical
+Propylamines,6,chemical
+"Anesthetics, Inhalation",6,clinical
+Phosphodiesterase 3 Inhibitors,6,mechanism
+Serotonin 5-HT1D Receptor Antagonists,6,mechanism
+Cytochrome P-450 CYP2C18 Substrates with a Narrow Therapeutic Index,6,mechanism
+Hydantoins,6,chemical
+Oxazoles,6,chemical
+Sulfonamide Antibacterial,6,chemical
+Beta blocking agents and calcium channel blockers,6,mechanism
+"Beta Blocking Agents, Selective, and Thiazides",6,clinical
+Anti-Parkinson Agents (Dopamine Agonist),6,mechanism
+Local Anesthetics (Amide),6,clinical
+Throat Preparations,6,chemical
+Antihistamines for Topical Use,6,clinical
+Serotonin and Noradrenaline Reuptake Inhibitors,6,mechanism
+Norpregnenes,6,chemical
+Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor,6,mechanism
+Beta-Lactamase Resistant Penicillins,6,chemical
+Carbonic Anhydrase Inhibitors,6,mechanism
+Tertiary amine tricyclic antidepressants,6,chemical
+Vasodilation,6,chemical
+UGT2B7 Inhibitors,6,mechanism
+Xanthenes,6,chemical
+Aminoquinolines,6,chemical
+Adrenergic beta-1 Receptor Agonists,6,mechanism
+"Beta Blocking Agents, Non-Selective, and Thiazides",6,clinical
+Nasal Decongestants,6,clinical
+"Sympathomimetics, Plain",6,chemical
+Nicotinic Acids,6,chemical
+Corticosteroids Acting Locally,6,chemical
+Benzylisoquinolines,6,chemical
+Abortifacient Agents,6,clinical
+Phenothiazines With Piperazine Structure,6,chemical
+beta Lactam Antibiotics,6,chemical
+Angiogenesis Inhibitors,6,mechanism
+Dideoxynucleosides,6,chemical
+Indenes,6,chemical
+Antiandrogens,6,clinical
+Excitatory Amino Acid Agents,6,clinical
+UGT2B17 substrates,6,mechanism
+Androstanols,6,chemical
+Testosterone and derivatives,6,chemical
+Mineral Supplements,6,chemical
+"Antiallergic Agents, Excl. Corticosteroids",6,clinical
+Immunomodulatory Agents,6,clinical
+Organic Nitrates,6,chemical
+Vasodilators Used in Cardiac Diseases,6,clinical
+Chlorine Compounds,6,chemical
+Thiepins,6,chemical
+Pyridazines,6,chemical
+Miscellaneous GI Drugs,6,chemical
+Intestinal Antiinfectives,6,chemical
+Gonadotropin-releasing hormone agonist,5,mechanism
+Pituitary Hormones,5,chemical
+NTCP Inhibitors,5,mechanism
+Pterins,5,chemical
+"Amino Acids, Sulfur",5,chemical
+Salicylic Acid and Derivatives,5,chemical
+"Amino Acids, Neutral",5,chemical
+Ribonucleotides,5,chemical
+Cytochrome P-450 CYP3A7 Inhibitors (moderate),5,mechanism
+Aminobutyrates,5,chemical
+GABA Agonists,5,mechanism
+Ganglion Blockers,5,mechanism
+Solanaceous Alkaloids,5,chemical
+Cholinergic Receptor Agonist,5,mechanism
+"Acids, Noncarboxylic",5,chemical
+Appetite Depressants,5,clinical
+Appetite Suppression,5,chemical
+Triazole Derivatives,5,chemical
+Acetamides,5,chemical
+Antiinfectives for Treatment of Acne,5,clinical
+Cytochrome P-450 CYP3A5 Inhibitors (moderate),5,mechanism
+Dicarboxylic Acids,5,chemical
+Proton Pump Inhibitors,5,mechanism
+Proton-pump Inhibitors,5,mechanism
+High-Ceiling Diuretics,5,clinical
+Benzofurans,5,chemical
+"Antiadrenergic Agents, Peripherally Acting",5,clinical
+Cytochrome P-450 CYP2B6 Inducers (strong),5,mechanism
+Inducers of Drug Clearance,5,mechanism
+Purine Analogues,5,chemical
+Ergot-derivative Dopamine Receptor Agonists,5,mechanism
+Leprostatic Agents,5,clinical
+Cytochrome P-450 CYP2C19 Inducers (moderate),5,mechanism
+"Contraceptive Agents, Male",5,clinical
+Cytochrome P-450 CYP2A6 Inhibitors (strong),5,mechanism
+Imidazole Derivatives,5,chemical
+Isoxazoles,5,chemical
+Vitamin K Antagonists,5,mechanism
+"Natural and Semisynthetic Estrogens, Plain",5,chemical
+Tetrazoles,5,chemical
+Antipruritics and Local Anesthetics,5,clinical
+Tetrahydronaphthalenes,5,chemical
+Vinca Alkaloids,5,chemical
+"Barbiturates, Plain",5,chemical
+Mood Stabilizer,5,chemical
+OAT3/SLC22A8 Substrates with a Narrow Therapeutic Index,5,mechanism
+"Corticosteroids, Moderately Potent (Group II)",5,chemical
+Nitrates and Nitrites,5,chemical
+Biguanides,5,chemical
+"Diazepines, Oxazepines, Thiazepines and Oxepines",5,chemical
+Antiseptics and Disinfectants,5,clinical
+"Agents for Dermatitis, Excluding Corticosteroids",5,clinical
+Tertiary Amines,5,chemical
+Piperazine Derivatives,5,chemical
+Centrally-mediated Muscle Relaxation,5,chemical
+Adrenergic beta-3 Receptor Agonists,5,mechanism
+Epinephrine and similars,5,chemical
+"Antidepressive Agents, Tetracyclic",5,clinical
+Phenothiazine Derivatives,5,chemical
+Antiemetic Serotonin 5-HT3 Receptor Antagonists,5,mechanism
+Quinuclidines,5,chemical
+Serotonin 3 Receptor Antagonists,5,mechanism
+Anti-Dementia Drugs,5,clinical
+Anthracycline Topoisomerase Inhibitor,5,mechanism
+Anthracyclines,5,chemical
+Sympathomimetics Used as Decongestants,5,clinical
+Triazolobenzodiazepines,5,chemical
+Miotics,5,chemical
+Phenothiazines With Aliphatic Side-Chain,5,chemical
+Phenylcarbamates,5,chemical
+Agrochemicals,5,chemical
+Pesticides,5,chemical
+Free Radical Scavengers,5,chemical
+Cytidine Deaminase Substrates,5,mechanism
+Sympathomimetics in Glaucoma Therapy,5,clinical
+Phenylpiperidine opioids,5,chemical
+First-Generation Cephalosporins,5,chemical
+Stimulants,5,clinical
+Oxicams,5,chemical
+Cannabinoids and similars,5,chemical
+Angiogenesis Modulating Agents,5,clinical
+Growth Inhibitors,5,mechanism
+Isoindoles,5,chemical
+Estrogen Agonist/Antagonist,5,mechanism
+Estrogen Receptor Modulators,5,mechanism
+Imino Acids,5,chemical
+Androgen Receptor Inhibitors,5,mechanism
+Cell-mediated Immunity,5,chemical
+Increased Histamine Release,5,chemical
+Pyrrolidinones,5,chemical
+Phenylpropionates,5,chemical
+Imidazolines,5,chemical
+Tumor Necrosis Factor Blockers,5,mechanism
+"Lactams, Macrocyclic",5,chemical
+Rifamycins,5,chemical
+Delayed-Action Preparations,5,chemical
+OAT3/SLC22A8 Inducers,5,mechanism
+Cytochrome P-450 CYP3A5 Inducers (moderate),5,mechanism
+Non-statin Hypolipidemic Agents Indicated for Hyperlipidemia,5,clinical
+"Antiarrhythmics, Class Ic",5,clinical
+11-Hydroxycorticosteroids,5,chemical
+17-Hydroxycorticosteroids,5,chemical
+Opioid Anesthetics,5,clinical
+Local Anesthetics (Ester),5,clinical
+Fenamates,5,chemical
+Alkanes,5,chemical
+Pyrazolones,5,chemical
+Sugar Alcohols,5,chemical
+Anthracenes,5,chemical
+BSEP/ABCB11 inducers,5,mechanism
+Cytochrome P-450 CYP2C19 Inducers (strong),5,mechanism
+DPP-IV Inhibitors,5,mechanism
+Organic Anion Transporting Polypeptide 1B3 Inhibitors,5,mechanism
+Fertility Agents,4,clinical
+"Fertility Agents, Female",4,clinical
+"Pituitary Hormones, Posterior",4,chemical
+Anti-Gonadotropin-Releasing Hormones,4,clinical
+Antianemic Preparations,4,clinical
+Amino Acids and Derivatives,4,chemical
+Sugar Acids,4,chemical
+"Amino Acids, Essential",4,chemical
+Antipsoriatics for Topical Use,4,clinical
+Irrigating Solutions,4,chemical
+Adenine Nucleotides,4,chemical
+Purine Nucleotides,4,chemical
+Retinoids for Topical Use in Acne,4,chemical
+Antifibrinolytic Agents,4,clinical
+Angiotensin II Type 1 Receptor Blockers,4,mechanism
+Angiotensin II Type 2 Receptor Blockers,4,mechanism
+Lipoxygenase Inhibitors,4,mechanism
+Muscarinic Agonists,4,mechanism
+Pyrazines,4,chemical
+Arabinonucleosides,4,chemical
+Triazole and tetrazole derivatives,4,chemical
+UGT1A6 Inhibitors,4,mechanism
+OCT2 Substrates with a Narrow Therapeutic Index,4,mechanism
+Purinergic P2Y Receptor Antagonists,4,mechanism
+2-Pyridinylmethylsulfinylbenzimidazoles,4,chemical
+Increased Diuresis at Loop of Henle,4,chemical
+Sodium Potassium Chloride Symporter Inhibitors,4,mechanism
+Nitriles,4,chemical
+Fluoroquinolone Antibacterial,4,chemical
+Human Immunodeficiency Virus 1 Non-Nucleoside Analog Reverse Transcriptase Inhibitor,4,mechanism
+Non-Nucleoside Reverse Transcriptase Inhibitors,4,mechanism
+Nonnucleoside Reverse Transcriptase Inhibitors,4,mechanism
+Aminosalicylate,4,chemical
+Indole Derivatives,4,chemical
+Prolactine Inhibitors,4,mechanism
+Nucleoside Analog Antiviral,4,chemical
+Miscellaneous Local Anti-infectives,4,chemical
+Antifungal Agents (Vaginal),4,clinical
+Cytochrome P-450 CYP2C8 Inducers (strong),4,mechanism
+UGT1A9 Substrates with a Narrow Therapeutic Index,4,mechanism
+"Contraceptives, Postcoital",4,clinical
+Estrogen Contraceptives,4,clinical
+Short-Acting Antibacterial Sulfonamides,4,chemical
+4-Hydroxycoumarins,4,chemical
+Nonergot-derivative Dopamine Receptor Agonists,4,mechanism
+Purinergic P1 Receptor Antagonists,4,mechanism
+"Antiarrhythmics, Class Ia",4,clinical
+Analgesics and Anesthetics,4,clinical
+Anesthetics for Topical Use,4,clinical
+Aminoalkyl Ethers,4,chemical
+Glycoside Hydrolase Inhibitors,4,mechanism
+"Prostaglandins F, Synthetic",4,chemical
+Cytoprotective Agent,4,clinical
+Folic Acid Analogues,4,chemical
+Herpesvirus Nucleoside Analog DNA Polymerase Inhibitor,4,mechanism
+Hepatitis B Virus Nucleoside Analog Reverse Transcriptase Inhibitor,4,mechanism
+Carbapenems,4,chemical
+Penem Antibacterial,4,chemical
+Antimanic Agents,4,clinical
+Fatty Acid Derivatives,4,chemical
+Histone Deacetylase Inhibitors,4,mechanism
+UGT2B7 Substrates with a Narrow Therapeutic Index,4,mechanism
+Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors,4,mechanism
+Opium Alkaloids and Derivatives,4,chemical
+Ergotamines,4,chemical
+Pregnadienediols,4,chemical
+"Arteriolar Smooth Muscle, Agents Acting On",4,clinical
+Direct Vasodilators,4,clinical
+Nitric Oxide Donors,4,chemical
+Semi-synthetic Opioids,4,chemical
+Diamines,4,chemical
+Drugs Used in Opioid Dependence,4,chemical
+Agents Against Leishmaniasis and Trypanosomiasis,4,clinical
+Furans,4,chemical
+Potassium Channel Opener,4,mechanism
+Aromatase Inhibitors,4,mechanism
+Organometallic Compounds,4,chemical
+Alpha-and Beta-adrenergic Agonists,4,mechanism
+"EENT Drugs, Miscellaneous",4,chemical
+Antithyroid agents,4,clinical
+Cardanolides,4,chemical
+Cardenolides,4,chemical
+Cardiac Glycosides,4,chemical
+Microtubule Inhibition,4,chemical
+Decreased Blood Pressure,4,chemical
+Hypnotics (Nonbenzodiazepine),4,clinical
+"Amino Acids, Branched-Chain",4,chemical
+"Abortifacient Agents, Nonsteroidal",4,clinical
+"Ectoparasiticides, Incl. Scabicides",4,chemical
+"Ectoparasiticides, Incl. Scabicides, Insecticides and Repellents",4,chemical
+Insecticides,4,chemical
+Low-Ceiling Diuretics and Potassium-Sparing Agents,4,clinical
+Glucosides,4,chemical
+Butyrophenone Derivatives,4,chemical
+Fatty Alcohols,4,chemical
+Pharmaceutical Solutions,4,chemical
+Solutions,4,chemical
+Sulfonic Acids,4,chemical
+Leukotriene Antagonists,4,mechanism
+Imides,4,chemical
+Androgen Receptor Antagonists,4,mechanism
+"Antiandrogens, non-steroidal",4,clinical
+Cytochrome P-450 CYP2C9 Inducers (weak),4,mechanism
+Antihelminthic,4,clinical
+Cytochrome P-450 CYP1A2 Inducers (strong),4,mechanism
+"Low-Ceiling Diuretics, Excl. Thiazides",4,clinical
+Standardized Chemical Allergen,4,chemical
+Fluorouracil and prodrugs,4,chemical
+Carboxamide Derivatives,4,chemical
+Cytochrome P-450 CYP3A5 Inducers (strong),4,mechanism
+Neuromuscular Nondepolarizing Blockade,4,chemical
+Antivertigo Preparations,4,clinical
+Osmotic Laxatives,4,clinical
+UDP Glucuronosyltransferases Inhibitors,4,mechanism
+Chlorobenzoates,4,chemical
+Propulsives,4,chemical
+Mixed Agonist / Antagonist Opioids,4,mechanism
+Opiate Partial Agonists,4,mechanism
+Corticosteroids for Local Oral Treatment,4,clinical
+Cytochrome P-450 CYP3A7 Inducers (strength unknown),4,mechanism
+Anabolic Steroids,4,chemical
+Androgens and Estrogens,4,chemical
+Fibric Acids,4,chemical
+Isobutyrates,4,chemical
+Cytochrome P-450 CYP2B6 Inhibitors (weak),4,mechanism
+Electrolyte Solutions,4,chemical
+I.V. Solution Additives,4,chemical
+Pyridones,4,chemical
+Drugs Used in Alcohol Dependence,4,chemical
+Biphenyl Compounds,4,chemical
+Fentanyl and fentanyl analogues,4,chemical
+"Opioids, Anilidopiperidine",4,chemical
+Decreased Histamine Release,4,chemical
+Histamine H1 Inhibitors,4,mechanism
+"Fatty Acids, Monounsaturated",4,chemical
+Prostaglandins E,4,chemical
+ortho-Aminobenzoates,4,chemical
+Thioxanthene Derivatives,4,chemical
+Thioxanthenes,4,chemical
+Azepines,4,chemical
+Long-acting beta-adrenoceptor agonists,4,mechanism
+Chromones,4,chemical
+MATE 1 Substrates with a Narrow Therapeutic Index,4,mechanism
+Incretins,4,chemical
+Bile Acids and Salts,4,chemical
+Bile and Liver Therapy,4,clinical
+Cholanes,4,chemical
+Cholic Acids,4,chemical
+Trace Elements,4,chemical
+Zinc Compounds,4,chemical
+Receptor Tyrosine Kinase Inhibitors,4,mechanism
+Gonadotropin Releasing Hormone Receptor Agonist,3,mechanism
+Gonadotropin Releasing Hormone Receptor Agonists,3,mechanism
+Pituitary,3,chemical
+Calcineurin Inhibitor Immunosuppressant,3,mechanism
+Calcineurin Inhibitors,3,mechanism
+Picolines,3,chemical
+Vitamin B12 and Folic Acid,3,chemical
+Keto Acids,3,chemical
+Gastrointestinal Acidifying Agents,3,clinical
+Proteinogenic Amino Acids,3,chemical
+"Amino Acids, Diamino",3,chemical
+"Amino Acids, Dicarboxylic",3,chemical
+Cysteine,3,chemical
+Sulfides,3,chemical
+Radiation-Sensitizing Agents,3,clinical
+Anti-Parathyroid Agents,3,clinical
+Calcium Homeostasis,3,chemical
+Hematinics,3,chemical
+Vitamin A,3,chemical
+Food Additives,3,chemical
+Food Ingredients,3,chemical
+Naphthoquinones,3,chemical
+Angiotensin II Antagonists and Calcium Channel Blockers,3,mechanism
+Tests for Gastric Secretion,3,chemical
+Drugs Used in Nicotine Dependence,3,chemical
+Smoking Cessation Agents,3,clinical
+Aromatic L-amino Acid Decarboxylase Inhibitors,3,mechanism
+Sympathomimetic Amine Anorectic,3,chemical
+Cyclohexanols,3,chemical
+Thiazolidinediones,3,chemical
+Erythromycin and similars,3,chemical
+Macrolide Antimicrobial,3,chemical
+Purinergic P2 Receptor Antagonists,3,mechanism
+Ototoxic agents,3,clinical
+Guanidine Derivatives,3,chemical
+"Synthetic Anticholinergics, Quaternary Ammonium Compounds",3,chemical
+Cytochrome P-450 CYP3A7 Inhibitors (weak),3,mechanism
+Aminosalicylic Acids,3,chemical
+Drugs for Treatment of Lepra,3,clinical
+Cytochrome P-450 CYP3A7 Inducers (weak),3,mechanism
+Cytochrome P-450 CYP2E1 Inhibitors (strong),3,mechanism
+"Estrogens, Non-Steroidal",3,chemical
+Stilbestrols,3,chemical
+Cytochrome P-450 CYP2E1 Inhibitors (moderate),3,mechanism
+Nitroso Compounds,3,chemical
+Nitrosourea Compounds,3,chemical
+Nitrosoureas,3,chemical
+Cephamycins,3,chemical
+Acridines,3,chemical
+Aminoacridines,3,chemical
+Xanthines and Adrenergics,3,chemical
+Agents used to treat hypothyroidism,3,clinical
+"Antiarrhythmics, Class Ib",3,clinical
+Oligosaccharides,3,chemical
+BCRP/ABCG2 Inducers,3,mechanism
+Hexanols,3,chemical
+Prostaglandin analogs reducing intraocular pressure (IOP),3,chemical
+Progesterone Congeners,3,chemical
+Cyclohexanecarboxylic Acids,3,chemical
+Retinoids for cancer treatment,3,clinical
+Benzothiazoles,3,chemical
+Valerates,3,chemical
+Antipyretics,3,clinical
+Sympatholytic (Adrenergic Blocking) Agents,3,clinical
+COMT Inhibitors,3,mechanism
+Iron Compounds,3,chemical
+Ethylenediamines,3,chemical
+Belladonna Alkaloids,3,chemical
+Medicated Dressings,3,chemical
+Medicated Dressings With Antiinfectives,3,chemical
+GABA-A Receptor Agonists,3,mechanism
+Pregnadien Derivatives,3,chemical
+Piperidones,3,chemical
+Echinocandin Antifungal,3,chemical
+Echinocandins,3,chemical
+Adrenergic alpha-2 Receptor Antagonists,3,mechanism
+Thiadiazoles,3,chemical
+"Synthetic Anticholinergics, Esters With Tertiary Amino Group",3,chemical
+Potassium-Sparing Diuretics,3,clinical
+Nasal Decongestants for Systemic Use,3,clinical
+Sympathomimetics Excl. Antiglaucoma Preparations,3,chemical
+Digitalis Glycosides,3,chemical
+Progesterone and Derivatives,3,chemical
+Tetrahydroisoquinolines,3,chemical
+Imines,3,chemical
+Central Nervous System Depression,3,chemical
+"Sleep Aids, Pharmaceutical",3,chemical
+Herpes Simplex Virus Nucleoside Analog DNA Polymerase Inhibitor,3,mechanism
+Uricosuric Agents,3,clinical
+Renal Agents,3,clinical
+Deoxycytidine,3,chemical
+Cytochrome P-450 CYP3A5 Inducers (weak),3,mechanism
+Alkanesulfonic Acids,3,chemical
+Antivaricose Therapy,3,clinical
+Sclerosing Solutions,3,chemical
+Complex Mixtures,3,chemical
+Plant Extracts,3,chemical
+Hallucinogens,3,chemical
+Phthalimides,3,chemical
+Estrogen Agonist-antagonists,3,mechanism
+Spiro Compounds,3,chemical
+Indans,3,chemical
+Cytochrome P-450 CYP2B6 Inducers (weak),3,mechanism
+Antiplatyhelmintic Agents,3,clinical
+Benzimidazole Derivatives,3,chemical
+Mustard Compounds,3,chemical
+Nitrogen Mustard Compounds,3,chemical
+Anti-Estrogens,3,clinical
+Fluoropyrimidines,3,chemical
+Antihypertensives for Pulmonary Arterial Hypertension,3,clinical
+Cytochrome P-450 CYP2C9 Inducers (moderate),3,mechanism
+Endothelin Receptor Antagonists,3,mechanism
+Factor Xa Inhibitors,3,mechanism
+Central Alpha-agonists,3,mechanism
+Imidazoline Receptor Agonists,3,mechanism
+"Antimigraine Agents, Miscellaneous",3,clinical
+UGT2B17 Inhibitors,3,mechanism
+"alpha-Galactosidase, antagonists & inhibitors",3,mechanism
+Fatty Acid Synthesis Inhibitors,3,mechanism
+Cytochrome P-450 CYP2C8 Inducers (weak),3,mechanism
+Rifamycin Antimycobacterial,3,chemical
+Bcr-Abl Tyrosine Kinase Inhibitors,3,mechanism
+Anabolic Agents for Systemic Use,3,clinical
+Androstan Derivatives,3,chemical
+3-Oxoandrosten (4) Derivatives,3,chemical
+"Amino Acids, Acidic",3,chemical
+Sulfuric Acids,3,chemical
+17-Ketosteroids,3,chemical
+Ketosteroids,3,chemical
+Alcohol Deterrents,3,chemical
+Dental Agents,3,clinical
+Phenothiazines With Piperidine Structure,3,chemical
+Mast Cell Stabilizers,3,chemical
+Esters of Aminobenzoic Acid,3,chemical
+Nitrate Vasodilator,3,clinical
+Miscellaneous Antiprotozoals,3,chemical
+"Corticosteroids, Weak (Group I)",3,chemical
+Hydrocortisone and derivatives,3,chemical
+Chelating Agents,3,clinical
+Sequestering Agents,3,clinical
+Scopolamine Derivatives,3,chemical
+"Monoamine Oxidase Inhibitors, Non-Selective",3,mechanism
+P2Y12 Platelet Inhibitor,3,mechanism
+Chlorides,3,chemical
+Potassium Salt,3,chemical
+Topoisomerase I Inhibitors,3,mechanism
+Antihistamine Drugs,3,clinical
+Miscellaneous Vasodilatating Agents,3,clinical
+Barbiturates and Derivatives,3,chemical
+Phenobarbital and similars,3,chemical
+Teratogens,3,chemical
+Radiation-Protective Agents,3,clinical
+5-alpha Reductase Inhibitors,3,mechanism
+Substituted Alkylamines,3,chemical
+Expectorants,3,clinical
+Solvents,3,chemical
+Carbazoles,3,chemical
+Stereoisomerism,3,chemical
+Migraine Disorders,3,chemical
+Azetines,3,chemical
+Pharmaceutic Aids,3,chemical
+Monoamine Oxidase B Inhibitors,3,mechanism
+Fibric Acid Derivatives,3,chemical
+Rifamycin Antibacterial,3,chemical
+Prostacyclin Analogues,3,chemical
+Cryoprotective Agents,3,clinical
+Flavonoids,3,chemical
+Disease-modifying Antirheumatic Agents,3,clinical
+"Hydrocarbons, Fluorinated",3,chemical
+Calcium Salts,3,chemical
+Monoamine Oxidase A Inhibitors,3,mechanism
+Prokinetic Agents,3,clinical
+Cyclodecanes,3,chemical
+Microtubule Inhibitors,3,mechanism
+Taxane Derivatives,3,chemical
+Taxoids,3,chemical
+Acetanilides,3,chemical
+Cosmetics,3,chemical
+Bile Acid Preparations,3,chemical
+Bile acids and derivatives,3,chemical
+Bile Therapy,3,clinical
+Phosphodiesterase 4 Inhibitors,3,mechanism
+Other Diagnostics,3,clinical
+HCV NS3/4A Protease Inhibitors,3,mechanism
+NS3/4A Protease Inhibitors,3,mechanism
+Sodium-glucose Cotransporter 2 (SGLT2) Inhibitors,3,mechanism
+Pancreatic Hormones,3,chemical
+Pituitary Hormone Release Inhibiting Hormones,3,chemical
+Somatostatin and Analogues,3,chemical
+Janus Kinase Inhibitor,3,mechanism
+"Janus Kinases, antagonists & inhibitors",3,mechanism
+Hepatitis C Virus NS5A Inhibitor,3,mechanism
+Thrombin Inhibitors,2,mechanism
+Gonadotropins and Antigonadotropins,2,chemical
+Antidiuretic Agents,2,clinical
+Arginine Vasopressin,2,chemical
+Posterior Pituitary Lobe Hormones,2,chemical
+Vasopressin and Analogues,2,chemical
+Vasopressins,2,chemical
+Decreased GnRH Secretion,2,chemical
+Gonadotropin Releasing Hormone Receptor Antagonists,2,mechanism
+Gonadotropin-releasing Hormone Antagonists,2,mechanism
+Vasoconstriction,2,chemical
+Corrinoids,2,chemical
+Folic Acid and Derivatives,2,chemical
+Lipotropic Agents,2,clinical
+Other Nutritional Agents,2,clinical
+Disulfides,2,chemical
+Hydrogen Sulfide,2,chemical
+Caloric Agents,2,clinical
+Nutritional Support,2,chemical
+Anticarcinogenic Agents,2,clinical
+Flavoring Agents,2,clinical
+Sweetening Agents,2,clinical
+Phytol,2,chemical
+Vitamin K,2,chemical
+Oximes,2,chemical
+Angiotensin II Antagonists and Diuretics,2,mechanism
+Lignans,2,chemical
+gamma-Aminobutyric Acid-ergic Agonist,2,mechanism
+Miscellaneous Autonomic Drugs,2,chemical
+"Nicotine, antagonists & inhibitors",2,mechanism
+Nicotinic Agonists,2,mechanism
+Proteasome Inhibitors,2,mechanism
+Chlorohydrins,2,chemical
+Dimethylamines,2,chemical
+Beta-adrenergic Agents,2,clinical
+Neuraminidase Inhibitors,2,mechanism
+Anorexigenic Agents & Respiratory and CNS Stimulants,2,clinical
+Respiratory and CNS Stimulants,2,clinical
+Tricarboxylic Acids,2,chemical
+Neuromuscular Depolarizing Agents,2,clinical
+Catecholamine-depleting Sympatholytic,2,chemical
+Thienopyridines,2,chemical
+Renin Inhibitors,2,mechanism
+Gabapentinoids,2,chemical
+Deoxyadenosines,2,chemical
+Purine Antimetabolite,2,mechanism
+Miscellaneous Cardiac Drugs,2,chemical
+Histamine Receptor Antagonists,2,mechanism
+Deoxyuridine,2,chemical
+Phenytoin and Prodrugs,2,chemical
+UGT1A6 Substrates with a Narrow Therapeutic Index,2,mechanism
+"Synthetic Estrogens, Plain",2,chemical
+Cytochrome P-450 CYP3A7 Inducers (strong),2,mechanism
+OATP1B3 inducers,2,mechanism
+Indicators and Reagents,2,chemical
+Laboratory Chemicals,2,chemical
+Respiratory Smooth Muscle Relaxants,2,clinical
+"Amino Acids, Basic",2,chemical
+l-Triiodothyronine,2,chemical
+Thyronines,2,chemical
+Norepinephrine Reuptake Inhibitor,2,mechanism
+Intravaginal Contraceptives,2,clinical
+Decreased Fibrinolysis,2,chemical
+Pentanoic Acids,2,chemical
+Acetaminophen and Prodrugs,2,chemical
+Miscellaneous Analgesics and Antipyretics,2,clinical
+Ergotamine Derivative,2,chemical
+Benzophenones,2,chemical
+Diphenylpropylamine Derivatives,2,chemical
+QTc shortening agents,2,clinical
+Nitrofuran Derivatives,2,chemical
+Nitrofurans,2,chemical
+Calcium Channel Blockers (Nondihydropyridine),2,mechanism
+Miscellaneous Calcium-channel Blocking Agents,2,mechanism
+Selective Calcium Channel Blockers With Direct Cardiac Effects,2,mechanism
+Selective Alfa-1-adrenergic Blocking Agents,2,clinical
+Oxazolidine Derivatives,2,chemical
+UGT1A4 Inhibitors,2,mechanism
+Arteriolar Vasodilation,2,chemical
+Arteriolar Vasodilator,2,clinical
+"Oxazol, Thiazine, and Triazine Derivatives",2,chemical
+Antimalarial methanolquinolines,2,clinical
+Coccidiostats,2,chemical
+Intermediate-Acting Antibacterial Sulfonamides,2,chemical
+Phenylalanine Hydroxylase Activators,2,mechanism
+GABA Antagonists,2,mechanism
+Aluminium Compounds,2,chemical
+Inhibit Ovum Fertilization,2,chemical
+Progestin-containing Intrauterine Device,2,chemical
+Cytomegalovirus Nucleoside Analog DNA Polymerase Inhibitor,2,mechanism
+Cytosine,2,chemical
+Miscellaneous Antidepressants,2,chemical
+Detoxifying Agents for Antineoplastic Treatment,2,clinical
+Calcium Channel Blockers and Diuretics,2,mechanism
+Decreased Renal K+ Excretion,2,mechanism
+Epithelial Sodium Channel Blockers,2,mechanism
+Sulfur-Containing Imidazole Derivatives,2,chemical
+"Steroids, Chlorinated",2,chemical
+Carbamic Acid Esters,2,chemical
+Corpus Luteum Hormones,2,chemical
+Phenylurea Compounds,2,chemical
+Antifungals for Systemic Use,2,clinical
+Decreased Mitosis,2,chemical
+Zopiclone and prodrugs,2,chemical
+Tests for Bile Duct Patency,2,chemical
+Dibenzoxazepines,2,chemical
+Miscellaneous Antipsychotics,2,chemical
+Choline Esters,2,chemical
+Peroxisome Proliferator Receptor gamma Agonist,2,mechanism
+Peroxisome Proliferator-activated Receptor Activity,2,mechanism
+Aminopenicillins,2,chemical
+Beta-Lactamase Sensitive Penicillins,2,chemical
+Natural Penicillins,2,chemical
+Imino Pyranoses,2,chemical
+Imino Sugars,2,chemical
+"Hydrocarbons, Chlorinated",2,chemical
+Free Radicals,2,chemical
+Gases,2,chemical
+Oxides,2,chemical
+Oxygen Compounds,2,chemical
+Preparations Inhibiting Uric Acid Production,2,chemical
+Xanthine Oxidase Inhibitors,2,mechanism
+Podophyllotoxin Derivatives,2,chemical
+Nitrobenzenes,2,chemical
+Butyrophenones,2,chemical
+Loratadine and derivatives,2,chemical
+Antipsoriatics for Systemic Use,2,clinical
+Retinoids for Treatment of Psoriasis,2,clinical
+Sclerosing Agents for Local Injection,2,clinical
+Biological Products,2,chemical
+Plant Preparations,2,chemical
+Sesquiterpenes,2,chemical
+"Toxins, Biological",2,chemical
+Cinchona Alkaloids,2,chemical
+Cannabinoid Receptor Agonists,2,mechanism
+Miscellaneous Antiemetics,2,chemical
+Leukotriene Modifiers,2,chemical
+Pyrimidine Nucleotides,2,chemical
+Adamantanes,2,chemical
+Influenza A M2 Protein Inhibitor,2,mechanism
+M2 Protein Inhibitors,2,mechanism
+Cyclooxygenase-2 (COX-2) Inhibitors,2,mechanism
+Quinoxalines,2,chemical
+Anticestodal Agents,2,clinical
+Lipopeptides,2,chemical
+Thiazide-like Diuretic,2,clinical
+Mutagens,2,chemical
+Myeloablative Agonists,2,mechanism
+Nitrogen Mustard Analogues,2,chemical
+Phosphoramide Mustards,2,chemical
+Phosphoramides,2,chemical
+Decreased Protein Synthesis,2,chemical
+Decreased Sebaceous Gland Activity,2,chemical
+Thyroid Hormone Synthesis Inhibitor,2,mechanism
+Thyroid Hormone Synthesis Inhibitors,2,mechanism
+Triazines,2,chemical
+Amino Sugars,2,chemical
+"Belladonna and Derivatives, Plain",2,chemical
+Acyclovir and prodrug,2,chemical
+Herpes Zoster Virus Nucleoside Analog DNA Polymerase Inhibitor,2,mechanism
+Disaccharides,2,chemical
+Stimulation Large Intestine Fluid/Electrolyte Secretion,2,chemical
+Decreased Prostaglandin Production,2,chemical
+Piperazine and Derivatives,2,chemical
+Succinimide Derivatives,2,chemical
+Alpha and Beta Blocking Agents,2,clinical
+Thiobarbiturates,2,chemical
+Hydroxyprogesterones,2,chemical
+Amebicides,2,chemical
+Filaricides,2,chemical
+Isonicotinic Acids,2,chemical
+Morphinan Derivatives,2,chemical
+Opioid Agonist/Antagonist,2,mechanism
+Prednisolone and Prodrugs,2,chemical
+Glutamates,2,chemical
+Ophthalmic Solutions,2,chemical
+"Antidepressive Agents, Triazolopyridine",2,clinical
+Serotonin antagonist and reuptake inhibitors (SARIs),2,mechanism
+"Antiadrenergic Agents, Ganglion-Blocking",2,clinical
+Norbornanes,2,chemical
+Phenylalkylamine Derivatives,2,chemical
+Tryptamines,2,chemical
+Vitamin K Inhibitors,2,mechanism
+Glycosaminoglycans,2,chemical
+Mineralocorticoids,2,chemical
+"IMP Dehydrogenase, antagonists & inhibitors",2,mechanism
+Imidazoline Derivatives,2,chemical
+High-Ceiling Diuretics and Potassium-Sparing Agents,2,clinical
+Amprenavir and Prodrugs,2,chemical
+Opiate Antagonists,2,mechanism
+Glinide,2,chemical
+Miscellaneous Skeletal Muscle Relaxants,2,clinical
+Trypanocidal Agents,2,clinical
+Heavy Metal Antagonists,2,mechanism
+Hydroxamic Acids,2,chemical
+Thienamycins,2,chemical
+Hemodialysis Solution,2,chemical
+Topoisomerase 1 (TOP1) inhibitors,2,mechanism
+Dibenzoxepins,2,chemical
+Diphenylacetic Acids,2,chemical
+Organophosphates,2,chemical
+Organothiophosphates,2,chemical
+Organothiophosphorus Compounds,2,chemical
+Antiandrogens and Estrogens,2,clinical
+Antiinflammatory Products for Vaginal Administration,2,clinical
+Butanes,2,chemical
+Hydroxybenzoate Ethers,2,chemical
+Isomerism,2,chemical
+Butylpyrazolidines,2,chemical
+Non-selective Beta-adrenergic Agonists,2,mechanism
+Miscellaneous General Anesthetics,2,clinical
+Adenosine A2 Receptor Antagonists,2,mechanism
+"Abortifacient Agents, Steroidal",2,clinical
+Luteolytic Agents,2,clinical
+Propylamine Derivatives,2,chemical
+Selective Beta 1-adrenergic Agonists,2,mechanism
+Norepinephrine Releasing Agents,2,clinical
+"Sympathomimetics, Labour Repressants",2,chemical
+Antidiuretic Hormone Receptor Antagonists,2,mechanism
+"Metalloendopeptidases, antagonists & inhibitors",2,mechanism
+meta-Aminobenzoates,2,chemical
+Indazoles,2,chemical
+"Prostaglandins E, Synthetic",2,chemical
+Dihydroxyphenylalanine,2,chemical
+Melatonin Receptor Agonists,2,mechanism
+Nandrolone and esters,2,chemical
+Ethanolamine Derivatives,2,chemical
+Thiopurine Analogs,2,chemical
+Gold Preparations,2,chemical
+Organogold Compounds,2,chemical
+Specific Antirheumatic Agents,2,clinical
+Phenylammonium Compounds,2,chemical
+Antiadrenal Preparations,2,clinical
+Anticorticosteroids,2,clinical
+Cytochrome P-450 CYP2A6 Inhibitors (moderate),2,mechanism
+Ethyl Ethers,2,chemical
+MATE 2 Substrates with a Narrow Therapeutic Index,2,mechanism
+Preparations Increasing Uric Acid Excretion,2,mechanism
+Cresols,2,chemical
+Peroxisome Proliferator Receptor alpha Agonist,2,mechanism
+Peroxisome Proliferator-activated Receptor alpha Agonists,2,mechanism
+Chloride Channel Agonists,2,mechanism
+Alanine,2,chemical
+"Melatonin, agonists",2,mechanism
+Non-Selective Calcium Channel Blockers,2,mechanism
+Heptanoic Acids,2,chemical
+Serotonin 4 Receptor Agonists,2,mechanism
+Serotonin-4 Receptor Agonist,2,mechanism
+Diphenylbutylpiperidine Derivatives,2,chemical
+"Vaginal Creams, Foams, and Jellies",2,chemical
+Papaverine and Derivatives,2,chemical
+Azasteroids,2,chemical
+"Ethers, Cyclic",2,chemical
+Flavones,2,chemical
+Increased Norepinephrine Activity,2,chemical
+Calcium Compounds,2,chemical
+Cytochrome P-450 CYP2E1 Inducers (weak),2,mechanism
+Peripheral Opioid Receptor Antagonists,2,mechanism
+Prostaglandins I,2,chemical
+UGT1A3 Inhibitors,2,mechanism
+Human epidermal growth factor receptor 2 (HER2) tyrosine kinase inhibitors,2,mechanism
+Long-Acting Antibacterial Sulfonamides,2,chemical
+Lithium Compounds,2,chemical
+Blood Coagulation Factors,2,chemical
+"Metals, Alkaline Earth",2,chemical
+Antigonadotropins and Similar Agents,2,clinical
+Sunscreen Agents,2,clinical
+Hydroxybutyrates,2,chemical
+Cholagogues and Choleretics,2,chemical
+Cyclopropanes,2,chemical
+Prostaglandin Antagonists,2,mechanism
+Cicatrizants,2,chemical
+Preparations for Treatment of Wounds and Ulcers,2,clinical
+"Diuretics, Osmotic",2,clinical
+Quinolizines,2,chemical
+Vascular endothelial growth factor receptor (VEGFR) tyrosine kinase inhibitors,2,mechanism
+Monoterpenes,2,chemical
+Cytochrome P-450 CYP1A2 Inducers (weak),2,mechanism
+Histamine Agonists,2,mechanism
+Complement Inactivating Agents,2,clinical
+Direct factor Xa inhibitors,2,mechanism
+Sodium-Glucose Transporter 2 Inhibitors,2,mechanism
+Somatostatin Receptor Agonists,2,mechanism
+Sphingosine 1 Phosphate Receptor Modulators,2,mechanism
+Sphingosine 1-phosphate Receptor Modulator,2,mechanism
+B-Raf serine-threonine kinase (BRAF) inhibitors,2,mechanism
+Mitogen-activated protein kinase (MEK) inhibitors,2,mechanism
+RNA Replicase Inhibitors,2,mechanism
+Enemas,2,chemical
+Cyclin-dependent kinase (CDK) inhibitors,2,mechanism
+Peroxides,2,chemical
+Histamine H3 Antagonists,2,mechanism
+Alkalies,2,chemical
+"Carbon Compounds, Inorganic",2,chemical
+Carbonic Acid,2,chemical
+Basic Ointments and Protectants,2,clinical
+"Preservatives, Pharmaceutical",2,chemical
+Coloring Agents,2,clinical
+Trypsin Inhibitors,2,mechanism
+Gonadotropins,1,chemical
+Factor VIII Activator,1,mechanism
+Increased Coagulation Factor VIII Activity,1,chemical
+Increased Coagulation Factor VIII Concentration,1,chemical
+Vasopressin Analog,1,chemical
+"Arginine Vasopressin, analogs & derivatives",1,chemical
+Decreased Diuresis,1,chemical
+Cyclosporins,1,chemical
+"Vitamin B 12, biosynthesis",1,chemical
+Pyruvates,1,chemical
+Organic Acids,1,chemical
+Urinary Acidifying Agents,1,clinical
+Vitamin C and analogues,1,chemical
+Biogenic Polyamines,1,chemical
+Dietary Fats,1,chemical
+"Dietary Fats, Unsaturated",1,chemical
+Fats,1,chemical
+"Fatty Acids, Essential",1,chemical
+"Fatty Acids, Omega-3",1,chemical
+Linolenic Acids,1,chemical
+Flavins,1,chemical
+Glycerophosphates,1,chemical
+Glycerophospholipids,1,chemical
+Phosphatidic Acids,1,chemical
+Phosphatidylserines,1,chemical
+Phospholipids,1,chemical
+Glycine Agents,1,clinical
+Esters,1,chemical
+Tests for Fat Absorption,1,chemical
+Analogs/Derivatives,1,chemical
+"Cholecalciferol, antagonists & inhibitors",1,mechanism
+Adenosine Triphosphate,1,chemical
+GABA-B Receptor Agonists,1,mechanism
+Gaba-derivative Skeletal Muscle Relaxants,1,clinical
+Gastrins,1,chemical
+Gastrointestinal Hormones,1,chemical
+"Pentagastrin, antagonists & inhibitors",1,mechanism
+Cholinergic Nicotinic Agonist,1,mechanism
+Ganglionic Stimulants,1,clinical
+Boron Compounds,1,chemical
+Boronic Acids,1,chemical
+Aromatic Amino Acid Decarboxylase Inhibitors,1,mechanism
+Chromans,1,chemical
+Erythromycins,1,chemical
+Caffeine and Caffeine Containing Products,1,chemical
+Choline Derivatives,1,chemical
+Neuromuscular Depolarizing Blockade,1,chemical
+Succinates,1,chemical
+Antimalarial diaminopyrimidines,1,clinical
+Decreased Sympathetic Activity,1,chemical
+Aminosalicylic Acid and Derivatives,1,chemical
+2-Chloroadenosine,1,chemical
+Ethers of Tropine or Tropine Derivatives,1,chemical
+Lysergic Acid,1,chemical
+Miscellaneous Antimycobacterials,1,chemical
+Carcinogens,1,chemical
+Oxazolidinones,1,chemical
+Decreased Platelet Production,1,chemical
+Platelet-reducing Agents,1,clinical
+Thrombocytosis,1,chemical
+Fibrinolytic Agents,1,clinical
+Uncoupling Agents,1,clinical
+Hexoses,1,chemical
+Ketoses,1,chemical
+Monosaccharides,1,chemical
+Intercalating Agents,1,clinical
+Triiodothyronine,1,chemical
+Trisaccharides,1,chemical
+Glycoconjugates,1,chemical
+Glycopeptides,1,chemical
+"Thymidylate Synthase, antagonists & inhibitors",1,mechanism
+Tenofovir and prodrugs,1,chemical
+Cytochrome P-450 CYP2A6 Inducers (strong),1,mechanism
+UGT1A3 Substrates with a Narrow Therapeutic Index,1,mechanism
+Extended-spectrum Penicillins,1,chemical
+Nitrophenols,1,chemical
+Cyanides,1,chemical
+Ferric Compounds,1,chemical
+Ferricyanides,1,chemical
+Nitroferricyanide Derivatives,1,chemical
+Atropine Derivatives,1,chemical
+"Peptidylprolyl Isomerase, antagonists & inhibitors",1,mechanism
+Benzothiazepine Derivatives,1,chemical
+Prostatic Hyperplasia,1,chemical
+4-Hydroxyphenyl-Pyruvate Dioxygenase Inhibitor,1,mechanism
+"4-Hydroxyphenylpyruvate Dioxygenase, antagonists & inhibitors",1,mechanism
+Hydroxyphenylpyruvate Dioxygenase Inhibitors,1,mechanism
+Pyrimidine Derivatives,1,chemical
+Appetite Stimulants,1,clinical
+Megestrol,1,chemical
+Ergonovine,1,chemical
+Monobactam Antibacterial,1,chemical
+Monobactams,1,chemical
+Benzoxazoles and derivatives,1,chemical
+Nitric Oxide Synthase,1,chemical
+Phenylalanine Hydroxylase Activator,1,mechanism
+Aluminum Complex,1,chemical
+Gastric Cytoprotectants,1,chemical
+Protectants,1,clinical
+Thioglycosides,1,chemical
+"Norepinephrine, antagonists & inhibitors",1,mechanism
+Diketopiperazines,1,chemical
+Digoxin and derivatives,1,chemical
+"Digoxin, immunology",1,chemical
+"Progesterone, antagonists & inhibitors",1,mechanism
+Tubulin Inhibiting Agent,1,clinical
+Bromobenzoates,1,chemical
+Restless Legs Syndrome,1,chemical
+Gaucher Disease,1,chemical
+Glucosylceramide Synthase Inhibitor,1,mechanism
+Glucosylceramide Synthase Inhibitors,1,mechanism
+Mineralocorticoid (Aldosterone) Receptor Antagonists,1,mechanism
+Mineralocorticoid Receptor Antagonists,1,mechanism
+Methylphenidate and isomer,1,chemical
+Chlorine Containing Products,1,chemical
+Schizophrenia,1,chemical
+Miscellaneous Derivatives,1,chemical
+Endothelium-Dependent Relaxing Factors,1,chemical
+Gasotransmitters,1,chemical
+Nitrogen Oxides,1,chemical
+Reactive Nitrogen Species,1,chemical
+Trimethoprim and Derivatives,1,chemical
+"Ribonucleotide Reductases, antagonists & inhibitors",1,mechanism
+Amphenicols,1,chemical
+Inhibition Gastric Acid Secretion,1,chemical
+Isonipecotic Acids,1,chemical
+Alpha-Adrenoreceptor Antagonists and Diuretics,1,mechanism
+Butanones,1,chemical
+Alkanesulfonates,1,chemical
+Surface-Active Agents,1,clinical
+Convulsants,1,chemical
+GABA-A Receptor Antagonists,1,mechanism
+Herbs (Hypotensive Properties),1,chemical
+Cytosine Nucleotides,1,chemical
+Cyclic Amines,1,chemical
+Phthalic Acids,1,chemical
+Thalidomide Analog,1,chemical
+Cardiac Rhythm Alteration,1,chemical
+Azaspirodecanedione Derivatives,1,chemical
+Phosphinic Acids,1,chemical
+UDP Glucuronosyltransferases Inducers,1,mechanism
+Aminocaproates,1,chemical
+Caproates,1,chemical
+Sigma-1 Agonist,1,mechanism
+Sigma-1 Receptor Agonists,1,mechanism
+Uncompetitive N-methyl-D-aspartate Receptor Antagonist,1,mechanism
+Uncompetitive NMDA Receptor Antagonists,1,mechanism
+Quinazolinones,1,chemical
+Chelating Activity,1,chemical
+Phosphonic Acid Derivatives,1,chemical
+Pyrophosphate Analog DNA Polymerase Inhibitor,1,mechanism
+Pyridinium Compounds,1,chemical
+Thiouracil,1,chemical
+Thiouracils,1,chemical
+Urease Inhibitor,1,mechanism
+Urease Inhibitors,1,mechanism
+Adenosine Deaminase Inhibitors,1,mechanism
+Coformycin,1,chemical
+Formycins,1,chemical
+Diphenylmethane Derivatives,1,chemical
+Neuraminic Acids,1,chemical
+Sialic Acids,1,chemical
+Glycylcyclines,1,chemical
+Increased Medullary Respiratory Drive,1,chemical
+UGT1A6 inducer,1,mechanism
+Indirect factor Xa inhibitors,1,mechanism
+Miscellaneous Anticoagulants,1,clinical
+"Belladonna Alkaloids, Tertiary Amines",1,chemical
+Sulfathiazoles,1,chemical
+"Anorexigenic Agents & Respiratory and Cerebral Stimulants, Miscellaneous",1,clinical
+Acidifying Activity,1,chemical
+Ammonia Detoxicants,1,chemical
+Osmotic Activity,1,chemical
+Carnitine Analog,1,chemical
+Androstadienes,1,chemical
+Succinimides,1,chemical
+Acid Sensing Ion Channel Blockers,1,mechanism
+Alpha and Beta Blocking Agents and Thiazides,1,clinical
+Salicylamides,1,chemical
+Depigmenting Agents,1,clinical
+Melanin Synthesis Inhibitors,1,mechanism
+Pregnen (4) Derivatives,1,chemical
+"Receptors, AMPA",1,mechanism
+Thiocarbamide Derivatives,1,chemical
+"Protein-Lysine 6-Oxidase, antagonists & inhibitors",1,mechanism
+Cytochrome P-450 CYP3A7 Inducers (moderate),1,mechanism
+Bacitracins,1,chemical
+Decreased Cell Wall Synthesis & Repair,1,chemical
+Miscellaneous Antilipemic Agents,1,clinical
+Nicotinic Acid and Derivatives,1,chemical
+Clofibric Acid,1,chemical
+"Adenosine, antagonists & inhibitors",1,mechanism
+"Antiarrhythmics, Class V",1,clinical
+Purinergic Agonists,1,mechanism
+Purinergic P1 Receptor Agonists,1,mechanism
+"Gonadotropin-Releasing Hormone, agonists",1,mechanism
+"Gonadotropin-Releasing Hormone, antagonists & inhibitors",1,mechanism
+Pituitary Function,1,chemical
+Tests for Fertility Disturbances,1,chemical
+Adrenal Cytotoxic Agents,1,clinical
+Benzomorphan Derivatives,1,chemical
+Benzomorphans,1,chemical
+Partial Opioid Agonist/Antagonist,1,mechanism
+"Laxatives, magnesium containing",1,clinical
+Magnesium Compounds,1,chemical
+Magnesium Salts,1,chemical
+Sulfates,1,chemical
+Decreased Autonomic Ganglionic Activity,1,chemical
+Secondary and Tertiary Amines,1,chemical
+Verapamil and analogues,1,chemical
+Local Hemostatics,1,chemical
+Aprepitant and Prodrugs,1,chemical
+Neurokinin 1 Antagonists,1,mechanism
+Neurokinin-1 Receptor Antagonists,1,mechanism
+Substance P/Neurokinin-1 Receptor Antagonist,1,mechanism
+Amaryllidaceae Alkaloids,1,chemical
+Organofluorophosphonates,1,chemical
+Rodenticides,1,chemical
+Antimetabolite Immunosuppressant,1,mechanism
+Mycophenolic Acid and Prodrugs,1,chemical
+Non-selective Alfa-adrenergic Blocking Agents,1,clinical
+Nitrofuran Antibacterial,1,chemical
+Aporphines,1,chemical
+Emetics,1,clinical
+4-Quinolones,1,chemical
+"Respiratory Agents, Miscellaneous",1,clinical
+Estren Derivatives,1,chemical
+Immune Response Modifiers,1,chemical
+Increased Cytokine Activity,1,chemical
+Increased Cytokine Production,1,chemical
+Interferon Inducers,1,mechanism
+Toll-Like Receptor Agonists,1,mechanism
+Explosive Agents,1,clinical
+Cholinesterase Reactivators,1,chemical
+Enzyme Reactivators,1,mechanism
+Emesis Suppression,1,chemical
+Benzamidines,1,chemical
+Decreased Leukotriene Production,1,chemical
+Sympathomimetic-like Agent,1,clinical
+Wakefulness-Promoting Agents,1,clinical
+Iron Chelating Activity,1,chemical
+Iron Chelating Agents,1,clinical
+Siderophores,1,chemical
+Indoleacetic Acids,1,chemical
+Cell Stimulants and Proliferants,1,clinical
+Chlorobenzenes,1,chemical
+Chlorophenols,1,chemical
+Phenol and Derivatives,1,chemical
+Potassium Compounds,1,chemical
+Genitourinary Arterial Vasodilation,1,chemical
+Prostaglandin E1 Agonist,1,mechanism
+Prostaglandin Receptor Agonists,1,mechanism
+Venous Vasodilation,1,chemical
+Benzilates,1,chemical
+Decreased Parasympathetic Acetylcholine Activity,1,chemical
+Digestive/GI System Activity Alteration,1,chemical
+GI Motility Alteration,1,chemical
+Podophyllotoxin,1,chemical
+"Estradiol, agonists",1,mechanism
+"Estrogens, agonists",1,mechanism
+Naphthaleneacetic Acids,1,chemical
+Ethylenediamine Derivatives,1,chemical
+Substituted Ethylene Diamines,1,chemical
+Dopamine D1 Receptor Agonists,1,mechanism
+Blood Viscosity Reducer,1,chemical
+Hematologic Activity Alteration,1,chemical
+Hemorrheologic Agents,1,clinical
+Purine Derivatives,1,chemical
+Antiglaucoma Agents,1,clinical
+Carbolines,1,chemical
+Acetyl Aldehyde Dehydrogenase Inhibitors,1,mechanism
+Aldehyde Dehydrogenase Inhibitor,1,mechanism
+Sulfur Containing Products,1,chemical
+Thiocarbamates,1,chemical
+Menstruation-Inducing Agents,1,clinical
+Progestational Hormone Receptor Antagonists,1,mechanism
+Progesterone Receptor Modulators,1,mechanism
+Progestin Antagonist,1,mechanism
+Antidiarrheals,1,clinical
+Antipropulsives,1,clinical
+Phenazines,1,chemical
+Cystine Depleting Agents,1,clinical
+Cystine Disulfide Reduction,1,chemical
+Mercaptoethylamines,1,chemical
+Imidazothiazole Derivatives,1,chemical
+"Levamisole, analogs & derivatives",1,chemical
+Triazenes,1,chemical
+Enkephalins,1,chemical
+Levulinic Acids,1,chemical
+Opioid Peptides,1,chemical
+Optical Imaging Agent,1,clinical
+Photosensitizing Agents for Phototherapy,1,clinical
+Porphyrin Precursor,1,chemical
+Roentgenography,1,chemical
+Sensitizers Used in Photodynamic/radiation Therapy,1,clinical
+Allylamine Antifungal,1,chemical
+Allylamines,1,chemical
+Decreased Tracheobronchial Stretch Receptor Activity,1,mechanism
+Non-narcotic Antitussive,1,chemical
+"Intraocular Pressure, drug effects",1,chemical
+Decreased Immunologic Activity,1,chemical
+Mammalian target of rapamycin (mTOR) kinase inhibitors,1,mechanism
+mTOR Inhibitor Immunosuppressant,1,mechanism
+mTOR Inhibitors,1,mechanism
+Sirolimus and Prodrugs,1,chemical
+Clomiphene,1,chemical
+"Ovulation Stimulants, Synthetic",1,clinical
+Vasopeptidase Inhibitors,1,mechanism
+Bibenzyls,1,chemical
+Dihydrostilbenoids,1,chemical
+Cytochrome P-450 CYP2E1 Inducers (moderate),1,mechanism
+Nerve Depressants,1,clinical
+Aryloxyacetic Acid Derivatives,1,chemical
+Glycolates,1,chemical
+Phenoxyacetates,1,chemical
+GABA Uptake Inhibitors,1,mechanism
+Nipecotic Acid and Derivatives,1,chemical
+"Cocaine, antagonists & inhibitors",1,mechanism
+Esters of Benzoic Acid,1,chemical
+Biopolymers,1,chemical
+Macromolecular Substances,1,chemical
+Polymers,1,chemical
+Meglitinides,1,chemical
+Adamantane Derivatives,1,chemical
+Nitroimidazole Antimicrobial,1,chemical
+Nitroimidazole Derivatives,1,chemical
+Nitroimidazoles,1,chemical
+"Dinoprostone, antagonists & inhibitors",1,mechanism
+Dioxanes,1,chemical
+Other Antihistamines,1,chemical
+Oripavine Derivatives,1,chemical
+Hydrazones,1,chemical
+Prostaglandin E1 Analog,1,chemical
+Estrogen Receptor Antagonists,1,mechanism
+Hydrazides,1,chemical
+Gentamicins,1,chemical
+gamma-Aminobutyric Acid A Receptor Agonist,1,mechanism
+"Hydrocarbons, Brominated",1,chemical
+Actinomycin,1,chemical
+Actinomycines,1,chemical
+Decreased Cholesterol Absorption,1,chemical
+Dietary Cholesterol Absorption Inhibitor,1,mechanism
+"Estrogenic Steroids, Alkylated",1,chemical
+Norpregnatrienes,1,chemical
+Anti-Acne Preparations for Systemic Use,1,clinical
+Retinoids for Treatment of Acne,1,clinical
+"Dopamine, metabolism",1,mechanism
+Thionucleosides,1,chemical
+Gold Compounds,1,chemical
+Gabapentin and Prodrugs,1,chemical
+Cromolyn Sodium,1,chemical
+Mast-cell Stabilizers,1,chemical
+Ganciclovir and prodrug,1,chemical
+Antisickling Agents,1,clinical
+Tests for Pituitary Function,1,chemical
+Calcimimetic Agents,1,clinical
+Calcium-sensing Receptor Agonist,1,mechanism
+Increased Calcium-sensing Receptor Sensitivity,1,mechanism
+"Colitis, Ulcerative",1,chemical
+Inflammatory Bowel Diseases,1,chemical
+Bethanechol Compounds,1,chemical
+Increased Prothrombin Activity,1,chemical
+Reversed Anticoagulation Activity,1,chemical
+Warfarin Reversal Agent,1,clinical
+"Adjuvants, Pharmaceutic",1,chemical
+Genitourinary Smooth Muscle Relaxants,1,clinical
+N-methyl-D-aspartate Receptor Antagonist,1,mechanism
+Cytochrome P-450 CYP1A2 Inducers (moderate),1,mechanism
+Cytochrome P-450 CYP2A6 Inducers (moderate),1,mechanism
+Cytochrome P-450 CYP2B6 Inducers (moderate),1,mechanism
+UGT1A9 Inducers,1,mechanism
+COX-1 Inhibitors,1,mechanism
+Aminocoumarins,1,chemical
+Arabinonucleotides,1,chemical
+"DNA (Cytosine-5-)-Methyltransferases, antagonists & inhibitors",1,mechanism
+First Generation Antihistamines,1,chemical
+Lanatosides,1,chemical
+Streptomycins,1,chemical
+Intestinal Lipase Inhibitor,1,mechanism
+Lipase Inhibitors,1,mechanism
+Peripherally Acting Antiobesity Products,1,chemical
+Strophanthins,1,chemical
+Strophanthus Glycosides,1,chemical
+Flavanones,1,chemical
+Fluorobenzenes,1,chemical
+Nucleoside Analog Antifungal,1,chemical
+"Norepinephrine, Serotonin, and Dopamine Reuptake Inhibitor Anorectic",1,mechanism
+Oxidative Phosphorylation Coupling Factors,1,chemical
+Sulfonium Derivatives,1,chemical
+Hypoglycemia-Treating Agents,1,clinical
+Thiazide Derivatives,1,chemical
+Tests for Diabetes,1,chemical
+Adrenergic beta2-Antagonists,1,mechanism
+Free Radical Scavenging Activity,1,chemical
+Penicillinase-resistant Penicillins,1,chemical
+Naphthyridines,1,chemical
+Aminoketone Antidepressants,1,chemical
+Dopamine And Norepinephrine Reuptake Inhibitors,1,mechanism
+Increased Dopamine Activity,1,chemical
+"Acids, Aldehydic",1,chemical
+Uronic Acids,1,chemical
+Benzylammonium Compounds,1,chemical
+Bretylium Compounds,1,chemical
+Acidifying Agents,1,clinical
+Methylhydrazines,1,chemical
+Arsenicals,1,chemical
+Guanidine Derivatives and Diuretics,1,clinical
+"Ethers, Chemically Close to Antihistamines",1,chemical
+UGT2B7 inducers,1,mechanism
+Propiophenones,1,chemical
+Androstenediols,1,chemical
+Ergot-derived Dopamine Receptor Agonist,1,mechanism
+Decreased DNA Replication,1,chemical
+Decreased RNA Replication,1,chemical
+Hydroxypyridones,1,chemical
+Lincomycins,1,chemical
+Lincosamide Antibacterial,1,chemical
+Lincosamides,1,chemical
+Neuromuscular Blockade,1,chemical
+Sleep Initiation and Maintenance Disorders,1,chemical
+Anthraquinones,1,chemical
+Benzodiazepine Antagonist,1,mechanism
+Bunolol,1,chemical
+Other Macrolides,1,chemical
+Dantrolene and Derivatives,1,chemical
+Decreased Striated Muscle Contraction,1,chemical
+Decreased Striated Muscle Tone,1,chemical
+Direct-acting Skeletal Muscle Relaxants,1,clinical
+"Anesthetics, Dissociative",1,clinical
+Excitatory Amino Acid Agonists,1,mechanism
+"N-Methylaspartate, agonists",1,mechanism
+Dibenzothiazepines,1,chemical
+Thiazepines,1,chemical
+Albumins,1,chemical
+Dopa and Dopa Derivatives,1,chemical
+"Levodopa, antagonists & inhibitors",1,mechanism
+Aripiprazole and prodrugs,1,chemical
+Prostacycline Vasodilator,1,clinical
+Bis-Trimethylammonium Compounds,1,chemical
+Partial Cholinergic Nicotinic Agonist,1,mechanism
+Partial Cholinergic Nicotinic Agonists,1,mechanism
+Hydrazinophthalazine Derivatives,1,chemical
+Hydrazinophthalazine Derivatives and Diuretics,1,clinical
+Phthalazines,1,chemical
+Drug Delivery Systems,1,chemical
+Oxytocin and Analogues,1,chemical
+Adrenocortical Insufficiency,1,chemical
+Adrenocorticotropic Hormone,1,chemical
+Anterior Pituitary Lobe Hormones and Analogues,1,chemical
+Melanocortins,1,chemical
+"Pituitary Hormones, Anterior",1,chemical
+Pro-Opiomelanocortin,1,chemical
+Metaproterenol,1,chemical
+Hexosamines,1,chemical
+Herbs and Natural Products,1,chemical
+Hydroxyquinolines,1,chemical
+Antacids and Adsorbents,1,chemical
+Phosphate Binder,1,chemical
+Phosphate Chelating Activity,1,chemical
+Preparations With No Effect on Uric Acid Metabolism,1,mechanism
+Fourth-Generation Cephalosporins,1,chemical
+Cefpodoxime,1,chemical
+Ajmaline and derivatives,1,chemical
+Piperidinedione Derivatives,1,chemical
+Decreased Central Nervous System Organized Electrical Activity,1,chemical
+"Heroin, agonists",1,mechanism
+Illicit Drugs,1,chemical
+Street Drugs,1,chemical
+Amphetamine Anorectic,1,chemical
+Cholelitholytic Agents,1,clinical
+Antianemia Drugs,1,clinical
+Iron Preparations,1,chemical
+Dipeptidase Inhibitors,1,mechanism
+Renal Dehydropeptidase Inhibitor,1,mechanism
+beta-Lactamase Inhibitors,1,mechanism
+Nitrites,1,chemical
+Histamine H1 Inverse Agonists,1,mechanism
+Benzylamines,1,chemical
+MAO Inhibitors and Diuretics,1,mechanism
+Cholestadienes,1,chemical
+Cholestadienols,1,chemical
+Other Miscellaneous Antibacterial Agents,1,clinical
+Steroid Antibacterials,1,chemical
+Polyphenols,1,chemical
+"Phencyclidine, antagonists & inhibitors",1,mechanism
+Palmitic Acids,1,chemical
+Carbamide products,1,chemical
+Emollients and Protectives,1,chemical
+i.v. Solutions,1,chemical
+Solutions Producing Osmotic Diuresis,1,chemical
+Niflumic Acid and Prodrugs,1,chemical
+"Estrogens, Conjugated (USP)",1,chemical
+Aminopyrine,1,chemical
+CCR5 Co-receptor Antagonist,1,mechanism
+CCR5 Receptor Antagonists,1,mechanism
+HIV Fusion Inhibitors,1,mechanism
+Viral Fusion Protein Inhibitors,1,mechanism
+Mandelic Acids,1,chemical
+Vesicular Monoamine Transporter 2 Inhibitor,1,mechanism
+Vesicular Monoamine Transporter 2 Inhibitors,1,mechanism
+Harringtonines,1,chemical
+Calcitonin Gene-Related Peptide Receptor Antagonists,1,mechanism
+"Receptors, Calcitonin Gene-Related Peptide, antagonists & inhibitors",1,mechanism
+Serotonin 2c Receptor Agonists,1,mechanism
+Serotonin 5-HT2C Receptor Agonists,1,mechanism
+Glucagon-Like Peptide 1,1,chemical
+Calophyllum,1,chemical
+Cyclopentane Monoterpenes,1,chemical
+"Pyrethrines, Incl. Synthetic Compounds",1,chemical
+Pyrethrins,1,chemical
+Scabicides and Pediculicides,1,chemical
+Iodine Radioisotopes,1,chemical
+"Receptors, AMPA, antagonists & inhibitors",1,mechanism
+Histone deacetylase (HDAC) inhibitors,1,mechanism
+Neuroactive Steroid Gamma-Aminobutyric Acid A Receptor Positive Modulator,1,mechanism
+"Adenosine Triphosphatases, antagonists & inhibitors",1,mechanism
+Bone Resorption Inhibition,1,chemical
+Calcium Resorption Inhibitor,1,mechanism
+Gastric Function,1,chemical
+"PPAR gamma, agonists",1,mechanism
+Epoxide Hydrolase Inhibitors,1,mechanism
+Antimony Compounds,1,clinical
+Gluconates,1,chemical
+Schistosomicides,1,chemical
+Agents reducing cytokine levels,1,clinical
+Cytochrome P450 17A1 Inhibitors,1,mechanism
+Farnesoid X Receptor Agonist,1,mechanism
+Farnesoid X Receptor Agonists,1,mechanism
+Antidote for Acetaminophen Overdose,1,clinical
+Decreased Respiratory Secretion Viscosity,1,chemical
+Increased Glutathione Concentration,1,chemical
+Reduction Activity,1,chemical
+Cannabinoid Receptor Antagonists,1,mechanism
+"Receptor, Cannabinoid, CB1, antagonists & inhibitors",1,mechanism
+Bradykinin B2 Receptor Antagonists,1,mechanism
+Bradykinin Receptor Antagonists,1,mechanism
+Drugs Used in Hereditary Angioedema,1,chemical
+Intercellular Signaling Peptides and Proteins,1,chemical
+Kinins,1,chemical
+Vasopressin V2 Receptor Antagonist,1,mechanism
+Vasopressin V2 Receptor Antagonists,1,mechanism
+Increased Blood Pressure,1,chemical
+"Calcium Channels, N-Type",1,mechanism
+Conotoxins,1,chemical
+Fluids and Secretions,1,chemical
+Marine Toxins,1,chemical
+Mollusk Venoms,1,chemical
+N-Calcium Channel Receptor Antagonists,1,mechanism
+Venoms,1,chemical
+HCV Protease Inhibitors,1,mechanism
+"Sodium-Glucose Transport Proteins, antagonists & inhibitors",1,mechanism
+"Hypertension, Pulmonary",1,chemical
+Farnesyltransferase Inhibitor,1,mechanism
+Farnesyltransferase Inhibitors,1,mechanism
+Serotonin 5-HT4 Receptor Agonists,1,mechanism
+"Receptors, Vascular Endothelial Growth Factor, antagonists & inhibitors",1,mechanism
+"Protein Kinase C, antagonists & inhibitors",1,mechanism
+Somatostatin Agonists,1,mechanism
+Bronchoconstrictor Agents,1,clinical
+Methacholine Compounds,1,chemical
+Acid Preparations,1,chemical
+"Digestives, Incl. Enzymes",1,mechanism
+Methylating Activity,1,chemical
+Methylating Agent,1,clinical
+Basic Lotions and Liniments,1,chemical
+Capsaicin and Similar Agents,1,clinical
+Polyunsaturated Alkamides,1,chemical
+TRPV1 Channel Agonists,1,mechanism
+Metal Chelating Activity,1,chemical
+Metal Chelator,1,chemical
+Acromegaly,1,chemical
+Hematopoietic Stem Cell Mobilizer,1,chemical
+Increased Hematopoietic Stem Cell Mobilization,1,chemical
+Ammonium Ion Binding Activity,1,mechanism
+Nitrogen Binding Agent,1,mechanism
+Urea Cycle Disorder Agents,1,clinical
+Thiourea,1,chemical
+Biocompatible Materials,1,chemical
+Lubricants,1,chemical
+Surgical Aids,1,chemical
+Viscoelastic Substances,1,chemical
+Viscosupplements,1,chemical
+Chloride Channel Activation Potentiators,1,mechanism
+Cystic Fibrosis Transmembrane Conductance Regulator Potentiators,1,chemical
+Hedgehog Pathway Inhibitor,1,mechanism
+Hedgehog pathway inhibitors,1,mechanism
+Smoothened Receptor Antagonists,1,mechanism
+Taurodeoxycholic Acid,1,chemical
+Tetraethylammonium Compounds,1,chemical
+Glutarates,1,chemical
+Ketoglutaric Acids,1,chemical
+Anaplastic lymphoma kinase (ALK) inhibitors,1,mechanism
+Organic Cation Transporter 1 Inhibitors,1,mechanism
+Dihydroorotate Dehydrogenase Inhibitors,1,mechanism
+Pyrimidine Synthesis Inhibitor,1,mechanism
+Enzyme Activators,1,mechanism
+Guanylate Cyclase Activators,1,mechanism
+Guanylate Cyclase-C Agonist,1,mechanism
+Guanylyl Cyclase C Agonists,1,mechanism
+Selective Beta 3-adrenergic Agonists,1,mechanism
+Biologics for Rheumatoid Arthritis Treatment,1,clinical
+"Janus Kinase 3, antagonists & inhibitors",1,mechanism
+Janus Kinase Inhibitors,1,mechanism
+Diarylquinoline Antimycobacterial,1,chemical
+Fumarates,1,chemical
+"MAP Kinase Kinase 1, antagonists & inhibitors",1,mechanism
+"MAP Kinase Kinase 2, antagonists & inhibitors",1,mechanism
+Cytochrome P-450 CYP2C9 Inducers (strong),1,mechanism
+Organic Anion Transporter 1 Inhibitors,1,mechanism
+"Proto-Oncogene Proteins B-raf, antagonists & inhibitors",1,mechanism
+Hepatitis C Virus Nucleotide Analog NS5B Polymerase Inhibitor,1,mechanism
+Uracil Nucleotides,1,chemical
+Capillary Stabilizing Agents,1,clinical
+Cyclohexylamines,1,chemical
+Contact Laxatives,1,clinical
+Increased Large Intestinal Motility,1,chemical
+Quinolizidines,1,chemical
+Antileishmanial,1,clinical
+Bruton's tyrosine kinase (BTK) inhibitors,1,mechanism
+"Estrogens, Antiestrogens, and Estrogen Agonist-Antagonists",1,mechanism
+"Cyclin-Dependent Kinases, antagonists & inhibitors",1,mechanism
+MATE 2-K Inhibitors,1,mechanism
+Poly (ADP-ribose) polymerase (PARP) inhibitors,1,mechanism
+Poly(ADP-ribose) Polymerase Inhibitors,1,mechanism
+Dopamine D2 Receptor Agonists,1,mechanism
+"Somatostatin, agonists",1,mechanism
+HCV Replication Complex Inhibitors,1,mechanism
+Dioxoles,1,chemical
+Eslicarbazepine and prodrugs,1,chemical
+Copper-containing Intrauterine Device,1,chemical
+Decreased Embryonic Implantation,1,chemical
+Decreased Sperm Motility,1,chemical
+Chalcogens,1,chemical
+Medical Gases,1,chemical
+Parenteral Iron Replacement,1,chemical
+Phosphate salts,1,chemical
+Phosphoric Acids,1,chemical
+Phosphorus Acids,1,chemical
+Phosphorus Compounds,1,chemical
+Polyphosphates,1,chemical
+Dibenzothiepins,1,chemical
+Hepatitis C Virus Non-Nucleoside NS5B Palm Polymerase Inhibitor,1,mechanism
+Methylamines,1,chemical
+"Migraine Disorders, drug therapy",1,clinical
+Nitrates,1,chemical
+Azetidines,1,chemical
+Benzoquinones,1,chemical
+Electron Transport Chain Complex Proteins,1,chemical
+Ubiquinone,1,chemical
+Oxadiazoles,1,chemical
+Sydnones,1,chemical
+"Belladonna Alkaloids, Semisynthetic, Quaternary Ammonium Compounds",1,chemical
+Acrylates,1,chemical
+Perchlorates,1,chemical
+Increased IgG Production,1,chemical
+Non-Standardized Chemical Allergen,1,chemical
+Other Cold and Cough Preparations,1,chemical
+Triose Sugar Alcohols,1,chemical
+Sodium,1,chemical
+Antiperspirants,1,clinical
+Astringents and Deodorants,1,chemical
+Root Canal Filling Materials,1,chemical
+Citrates,1,chemical
+"Polyvalent cation containing laxatives, antacids, oral supplements",1,clinical
+Radioisotopes,1,chemical
+Environmental Pollutants,1,chemical
+Water Pollutants,1,chemical
+"Water Pollutants, Chemical",1,chemical
+Antracen Derivatives,1,chemical
+Bicyclic Monoterpenes,1,chemical
+Bornanes,1,chemical
+Butanols,1,chemical
+Diagnostic Dye,1,clinical
+Tests for Renal Function and Ureteral Injuries,1,chemical
+BCL-2 Inhibitor,1,mechanism
+Increased Cellular Death,1,chemical
+Alkylmercury Compounds,1,chemical
+Ethylmercury Compounds,1,chemical
+Mercurial Products,1,chemical
+Organomercury Compounds,1,chemical
+"Platelet Activating Factor, antagonists & inhibitors",1,mechanism
+Artemisia,1,chemical
+Artemisinin and derivatives,1,chemical
+Reactive Oxygen Species,1,chemical
+Histamine-3 (H3) Receptor Antagonists/Inverse Agonists,1,mechanism
+Histamine-3 Receptor Antagonist/Inverse Agonist,1,mechanism
+"Receptors, Histamine H3",1,mechanism
+Diarylheptanoids,1,chemical
+Heptanes,1,chemical
+Mitogen-Activated Protein Kinase Kinase 1 Inhibitors,1,mechanism
+Mitogen-Activated Protein Kinase Kinase 2 Inhibitors,1,mechanism
+"Janus Kinase 2, antagonists & inhibitors",1,mechanism
+Crown Compounds,1,chemical
+OATP1B1/SLCO1B1 Inducers,1,mechanism
+"Prostatic Neoplasms, drug therapy",1,clinical
+"Glycogen Synthase Kinase 3, antagonists & inhibitors",1,mechanism
+Irritants,1,chemical
+"Receptors, Lysosphingolipid, antagonists & inhibitors",1,mechanism
+HSP90 Heat-Shock Proteins,1,chemical
+"Fibrinolysin, antagonists & inhibitors",1,mechanism
+"Kallikreins, antagonists & inhibitors",1,mechanism
+Silver Compounds,1,chemical
+Thrombopoietin Receptor Agonist,1,mechanism
+"NADH, NADPH Oxidoreductases, antagonists & inhibitors",1,mechanism
+Benzeneacetamides,1,chemical
+Proteinase Inhibitors,1,mechanism
+Liver Therapy,1,clinical
+"Liver Therapy, Lipotropics",1,clinical
+Pentacyclic Triterpenes,1,chemical
+Triterpenes,1,chemical
+Tocopherols,1,chemical
+Vitamin E,1,chemical
+"Metals, Alkali",1,chemical
+"Metals, Light",1,chemical
+Carbonates,1,chemical
+Household Products,1,chemical
+Mouthwashes,1,chemical
+"Skin Ulcer, drug therapy",1,clinical
+Aerosols,1,chemical
+"Administration, Topical",1,chemical
+Ligands,1,mechanism

@@ -231,7 +231,56 @@ def new_links() -> None:
     save(fig, "new_links")
 
 
+def leakage() -> None:
+    """How much of the signal is knowledge recorded after the drug's use was known?
+
+    Left: how often a known link is simply written in the drug's own text. Middle: what
+    the model keeps as that knowledge is taken away. Right: which kind of category carries it.
+    """
+    folds = pd.read_csv(RESULTS / "leakage.csv").pivot(index="fold", columns="condition", values="auprc")
+    stats = pd.read_csv(RESULTS / "leakage_mentions.csv").set_index("quantity")["value"]
+    named = float(stats["share of known pairs named in the text"])
+    chance = float(stats["share expected if mentions were unrelated to links"])
+
+    fig, axes = plt.subplots(1, 3, figsize=(16.5, 4.2), width_ratios=[1, 1.15, 1])
+
+    ax = axes[0]
+    bars(ax, ["Named in the drug's\nown text", "Expected if the text\nsaid nothing useful"],
+         [named, chance], [ORANGE, GRAY], fmt="{:.1%}")
+    ax.set_title("Known links the data already spells out", pad=24)
+    ax.set_xlabel("Share of the 42,200 known (drug, disease) links")
+    ax.xaxis.set_major_formatter(PercentFormatter(1, decimals=0))
+    ax.annotate(f"{named / chance:.0f}x chance", (named, 1), xycoords=("data", "axes fraction"),
+                xytext=(-6, 6), textcoords="offset points", ha="right", color=MUTED, style="italic")
+
+    ax = axes[1]
+    steps = ["all six", "disease names masked", "no clinical knowledge", "preclinical only"]
+    labels = ["All six sources", "Disease names masked\nout of the text",
+              "...and no clinical\ncategories either", "Structure and targets\nonly (reference)"]
+    mean, sd = folds[steps].mean(), folds[steps].std()
+    bars(ax, labels, mean, [BLUE, ORANGE, ORANGE, GRAY], sd, "{:.3f}")
+    ax.set_title("What survives when that knowledge is removed", pad=24)
+    ax.set_xlabel("AUPRC on drugs never seen in training, 5 folds")
+    # Room on the right for the note, so it cannot sit on top of the last bar's label.
+    ax.set_xlim(0, (mean + sd).max() * 1.55)
+    kept = (mean[steps[2]] - mean[steps[3]]) / (mean[steps[0]] - mean[steps[3]])
+    ax.annotate(f"naming diseases and labelling\nindications explain only {1 - kept:.0%}\nof the margin over\nstructure and targets",
+                (0.985, 0.08), xycoords="axes fraction", ha="right", va="bottom", color=MUTED, style="italic")
+
+    ax = axes[2]
+    kinds = ["only categories", "only categories: clinical", "only categories: mechanism",
+             "only categories: chemical"]
+    labels = ["Every category", "Clinical\n(\"Antidiabetic Agents\")", "Mechanism\n(\"CYP2C9 Inhibitors\")",
+              "Chemical class\n(\"Benzodiazepines\")"]
+    bars(ax, labels, folds[kinds].mean(), [BLUE, ORANGE, GRAY, GRAY], folds[kinds].std(), "{:.3f}")
+    ax.set_title("Drug categories, split by what they state", pad=24)
+    ax.set_xlabel("AUPRC on new drugs, network given categories only")
+
+    fig.tight_layout(w_pad=4)
+    save(fig, "leakage")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(exist_ok=True)
-    for draw in [composition, benchmark, protocol, ablation, evidence, new_links]:
+    for draw in [composition, benchmark, protocol, ablation, evidence, new_links, leakage]:
         draw()

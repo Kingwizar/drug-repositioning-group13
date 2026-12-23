@@ -131,6 +131,15 @@ def build_features(drugs: pd.DataFrame, diseases: pd.DataFrame) -> dict[str, np.
     }
 
 
+def disease_sources() -> dict[str, np.ndarray]:
+    """The two halves of `disease_features`, kept apart so they can be ablated.
+
+    `load_dataset` concatenates them; this reads the same cache without doing so.
+    """
+    features = np.load(CACHE)
+    return {"text": features["disease_text"], "group": features["disease_group"]}
+
+
 def load_dataset() -> Dataset:
     """Load everything. Features are computed once, then read from data/processed/."""
     drugs, diseases, labels = load_tables()

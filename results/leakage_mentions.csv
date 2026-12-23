@@ -1,0 +1,8 @@
+quantity,value
+known pairs,42200.0
+known pairs whose disease is named in the drug's text,1498.0
+share of known pairs named in the text,0.0355
+share expected if mentions were unrelated to links,0.002
+drugs,1410.0
+drugs naming at least one disease,1182.0
+disease names found per drug (median),2.0

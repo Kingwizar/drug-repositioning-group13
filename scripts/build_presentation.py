@@ -24,6 +24,7 @@ IMAGES = {
     "3475822069b9c252cf6e34b618e08912": "ablation_leave_one_out.png",
     "fdcf4bd8e64a00f7b898fb6b6a0dabd3": "evidence.png",
     "b8a2b66e637ed8c44b132f7f81c6642b": "new_links.png",
+    "b14cf94e581dfa11255e7b53fa599848": "leakage.png",
 }
 
 # The editor draws the 1920x1080 slide box; a plain browser does not, so add it here.
@@ -96,12 +97,12 @@ def heading(raw: str, slide_id: str) -> str:
 
 
 def main() -> None:
-    deck = json.loads((SRC / "deck.json").read_text())
+    deck = json.loads((SRC / "deck.json").read_text(encoding="utf-8"))
     order = deck["order"]
 
     bodies, notes = [], []
     for slide_id in order:
-        raw = (SRC / f"slides/{slide_id}.html").read_text()
+        raw = (SRC / f"slides/{slide_id}.html").read_text(encoding="utf-8")
         body = ASIDE.sub("", raw).strip()
         for content_id, name in IMAGES.items():
             body = body.replace(f"/_blob/{content_id}", f"assets/{name}")
@@ -133,7 +134,7 @@ def main() -> None:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{html.escape(deck["faces"]["space-grotesk"]["href"])}">
 <style>
-{(SRC / "deck.css").read_text().strip()}
+{(SRC / "deck.css").read_text(encoding="utf-8").strip()}
 {VIEWER_CSS.strip()}
 </style>
 </head>
@@ -144,7 +145,7 @@ def main() -> None:
 </script>
 </body>
 </html>
-""")
+""", encoding="utf-8")
 
     starts = {section["start"]: section["description"] for section in deck["sections"].values()}
     lines = [
@@ -170,7 +171,7 @@ def main() -> None:
         if entry["eyebrow"]:
             lines += [f"*{entry['eyebrow']}*", ""]
         lines += [entry["note"] or "_No note._", ""]
-    (DECK / "speaker-notes.md").write_text("\n".join(lines))
+    (DECK / "speaker-notes.md").write_text("\n".join(lines), encoding="utf-8")
 
     print(f"presentation/index.html and presentation/speaker-notes.md: {len(order)} slides")
 

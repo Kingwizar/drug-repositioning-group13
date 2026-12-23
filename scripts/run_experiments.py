@@ -1,6 +1,6 @@
 """Run every experiment of the project and write the numbers to results/.
 
-Usage: python scripts/run_experiments.py [benchmark] [ablation] [protocol] [evidence] [new_links]
+Usage: python scripts/run_experiments.py [benchmark] [ablation] [protocol] [evidence] [new_links] [leakage] [disease_side]
 With no argument, everything runs in that order. "benchmark" saves the scores that the
 last three read, and "evidence" saves the treatment scores that "new_links" reads.
 """
@@ -19,7 +19,13 @@ sys.path.insert(0, str(ROOT))
 
 from drugrepo import baselines  # noqa: E402
 from drugrepo.ctd import load_evidence  # noqa: E402
-from drugrepo.data import ALL_VIEWS, PRECLINICAL_VIEWS, Dataset, load_dataset  # noqa: E402
+from drugrepo.data import (  # noqa: E402
+    ALL_VIEWS,
+    PRECLINICAL_VIEWS,
+    Dataset,
+    disease_sources,
+    load_dataset,
+)
 from drugrepo.metrics import evaluate  # noqa: E402
 from drugrepo.splits import N_FOLDS, SETTINGS, Split, make_splits  # noqa: E402
 from drugrepo.train import Config, Trainer  # noqa: E402
@@ -214,8 +220,83 @@ def new_links(data: Dataset) -> None:
     }).to_csv(RESULTS / "top_new_treatments.csv", index=False, float_format="%.3f")
 
 
+def leakage(data: Dataset) -> None:
+    """How much of the signal is knowledge recorded after the drug's use was known?
+
+    Two things in the data are written about drugs that already have an approved use: the
+    free text, which often names the disease outright, and the curated therapeutic
+    categories. Here they are taken away. Disease names are masked out of all three text
+    fields, and the category vocabulary is split by what kind of statement each category
+    makes. New drugs, the same five folds and seeds as the ablation.
+    """
+    from drugrepo.leakage import category_split, category_views, masked_text_views, mention_report
+
+    mention_report(data.drugs, data.diseases, data.labels).to_csv(RESULTS / "leakage_mentions.csv", index=False)
+    categories = category_split(data.drugs)
+    categories.to_csv(RESULTS / "category_split.csv", index=False)
+    print("categories by kind:", categories["kind"].value_counts().to_dict(), flush=True)
+
+    extra = masked_text_views(data.drugs, data.diseases) | category_views(data.drugs, categories)
+    data = replace(data, drug_views=data.drug_views | extra)
+    masked = ["mechanism_masked", "pharmacology_masked", "description_masked"]
+    conditions = {
+        "all six": ALL_VIEWS,
+        "disease names masked": ["structure", "targets", "categories", *masked],
+        "only categories": ["categories"],
+        "only categories: clinical": ["categories_clinical"],
+        "only categories: mechanism": ["categories_mechanism"],
+        "only categories: chemical": ["categories_chemical"],
+        "only description, masked": ["description_masked"],
+        "only mechanism, masked": ["mechanism_masked"],
+        "only pharmacology, masked": ["pharmacology_masked"],
+        "no clinical knowledge": ["structure", "targets", "categories_mechanism", "categories_chemical", *masked],
+        "preclinical only": PRECLINICAL_VIEWS,
+    }
+    rows = []
+    for fold, split in enumerate(make_splits(data.labels, data.drug_groups, "new_drugs")):
+        for name, views in conditions.items():
+            score = train_and_score(data, split, views, "new_drugs", MAIN_MODEL, seed=fold)
+            rows.append({"condition": name, "fold": fold, **evaluate(score, data.labels, split.test_mask)})
+            print(fold, name, round(rows[-1]["auprc"], 3), flush=True)
+        pd.DataFrame(rows).to_csv(RESULTS / "leakage.csv", index=False)
+
+
+def disease_side(data: Dataset) -> None:
+    """What does the disease half of the input contribute?
+
+    The six drug views are ablated one by one, but `disease_features` never is, even
+    though it is also two sources concatenated: PubMedBERT over the disease name and
+    description, and a multi-hot of its MeSH SlimMapping groups. Dropping both is a fair
+    condition rather than a broken one, because the model keeps a free learned embedding
+    and a prevalence-initialised bias per disease, so the disease side simply falls back
+    on what the training labels alone teach it. Every disease is seen during training in
+    the new-drugs setting, so that fallback may be all it ever needed.
+    """
+    sources = disease_sources()
+    both = np.concatenate([sources["text"], sources["group"]], axis=1)
+    assert np.array_equal(both, data.disease_features), "disease_sources is out of step with load_dataset"
+    conditions = {
+        "name and description + group": both,
+        "only name and description": sources["text"],
+        "only group": sources["group"],
+        "learned embedding only": np.zeros((len(data.diseases), 1), dtype=np.float32),
+    }
+    print({name: features.shape[1] for name, features in conditions.items()}, flush=True)
+
+    rows = []
+    for fold, split in enumerate(make_splits(data.labels, data.drug_groups, "new_drugs")):
+        for name, features in conditions.items():
+            variant = replace(data, disease_features=features)
+            score = train_and_score(variant, split, ALL_VIEWS, "new_drugs", MAIN_MODEL, seed=fold)
+            rows.append({"disease_features": name, "fold": fold,
+                         **evaluate(score, data.labels, split.test_mask)})
+            print(fold, name, round(rows[-1]["auprc"], 3), flush=True)
+        pd.DataFrame(rows).to_csv(RESULTS / "disease_side.csv", index=False)
+
+
 EXPERIMENTS = {
-    "benchmark": benchmark, "ablation": ablation, "protocol": protocol, "evidence": evidence, "new_links": new_links
+    "benchmark": benchmark, "ablation": ablation, "protocol": protocol, "evidence": evidence,
+    "new_links": new_links, "leakage": leakage, "disease_side": disease_side,
 }
 
 if __name__ == "__main__":

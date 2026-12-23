@@ -1,6 +1,6 @@
 # Presentation
 
-The slides we give in class on 24 December 2026, and the script that goes with them. Eighteen
+The slides we give in class on 24 December 2026, and the script that goes with them. Nineteen
 slides, about twenty minutes.
 
 Open **`index.html`** in any browser. Arrow keys, page keys or the space bar step through the deck;
@@ -17,8 +17,13 @@ we would give.
 | 1–5 | Cover, roadmap, the task, the six feature views, what the labels mean | 62% of the links in the dataset are side effects, not treatments |
 | 6–7 | The two cross-validation settings, the negative-sampling experiment | The same model scores 0.21 or 0.98 depending only on how negatives are chosen |
 | 8–9 | The two networks, the benchmark against four baselines | Both networks beat every baseline in both settings |
-| 10–13 | The ablation, both halves; treatments versus side effects; the external test | The signal is in prose written about already-approved drugs |
-| 14–18 | A worked prediction, how the work is checked, the limits, what we take away | |
+| 10–11 | The ablation, both halves | The signal is in prose written about already-approved drugs |
+| 12 | Masking the disease names out of that prose | The prose is not naming the answer: masking it costs nothing |
+| 13–14 | Treatments versus side effects; the external test | |
+| 15–19 | A worked prediction, how the work is checked, the limits, what we take away | |
+
+Slide 12 is optional: delete `"leakage"` from `order` in `src/deck.json` and rebuild to drop it.
+Nothing else depends on it.
 
 Every figure in `assets/` is produced by `scripts/make_figures.py`, except
 `ablation_single_source.png`, which is the left panel of `figures/ablation.png` as it stood when the
