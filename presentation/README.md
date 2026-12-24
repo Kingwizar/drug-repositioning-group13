@@ -29,6 +29,12 @@ Every figure in `assets/` is produced by `scripts/make_figures.py`, except
 `ablation_single_source.png`, which is the left panel of `figures/ablation.png` as it stood when the
 deck was built.
 
+## PowerPoint version
+
+`Group13_DrugRepositioning.pptx` is a separate, shorter deck (16 slides plus 3 backup, about twenty
+minutes) for presenting from PowerPoint, with speaker notes on every slide. It is written
+independently of the HTML deck: if a number changes, change it in both.
+
 ## Making a PDF, or taking it into Canva
 
 `Group13_DrugRepositioning_slides.pdf` is a ready-made export of the nineteen slides, one per page at
