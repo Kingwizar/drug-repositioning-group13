@@ -31,7 +31,7 @@ deck was built.
 
 ## PowerPoint version
 
-`Group13_DrugRepositioning.pptx` is a separate, shorter deck (16 slides plus 3 backup, about twenty
+`Group13_DrugRepositioning.pptx` is a separate, shorter deck (17 slides plus 2 backup, about twenty
 minutes) for presenting from PowerPoint, with speaker notes on every slide. It is written
 independently of the HTML deck: if a number changes, change it in both.
 
