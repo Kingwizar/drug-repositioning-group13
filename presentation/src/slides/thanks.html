@@ -18,5 +18,5 @@ Why not a graph neural network? It is the obvious next step and we say so. We us
 
 How do you know the new-drug split does not leak? The molecule grouping by InChIKey skeleton, plus a test that asserts no group straddles a fold and no drug attends to its own variants.
 
-What would you do with another two weeks? Build the disease graph, and repeat the protocol experiment on a second benchmark to show the effect is not specific to this dataset.</aside>
+Did you check whether the disease features matter? Yes, and they barely do: deleting them entirely costs 0.010 AUPRC, about a third of one fold's spread, because every disease appears in training and the model keeps a learned embedding for each. For the drug side, taking away the four written sources costs 0.157. That says nothing about a genuinely new disease, which this dataset has no split for. What would you do with another two weeks? Build the disease graph, and repeat the protocol experiment on a second benchmark to show the effect is not specific to this dataset.</aside>
 </section>

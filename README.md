@@ -204,7 +204,7 @@ New drugs, all six drug views, the same five folds:
 
 Deleting the entire disease-side input costs 0.010 AUPRC, about a third of one fold's standard
 deviation of 0.028. Thirty-five binary MeSH flags match 768 dimensions of PubMedBERT exactly. For
-comparison, taking away the drug text costs 0.157.
+comparison, taking away the four written drug sources (categories and the three text fields) costs 0.157.
 
 So the benchmark is almost entirely one-sided: what can be measured here lives on the drug side, and
 the disease side is nearly free. The reason is the protocol, not the biology — in the new-drugs
