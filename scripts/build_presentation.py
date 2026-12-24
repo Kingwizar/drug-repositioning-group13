@@ -29,6 +29,9 @@ IMAGES = {
 
 # The editor draws the 1920x1080 slide box; a plain browser does not, so add it here.
 VIEWER_CSS = """
+/* The editor resets browser margins; a plain browser does not, and without this every
+   paragraph gains ~30px and most slides overflow the 1080px box. */
+* { margin: 0; }
 html, body { margin: 0; background: #11161f; }
 body { display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 28px 0; }
 .stage { width: 1920px; height: 1080px; transform-origin: top center; }

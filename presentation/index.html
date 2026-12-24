@@ -189,6 +189,9 @@ td.no { color: var(--muted); white-space: nowrap; }
 
 /* Closing slide */
 .big-link { font-family: 'Space Grotesk', 'Trebuchet MS', sans-serif; font-size: 38px; font-weight: 500; margin-top: 32px; }
+/* The editor resets browser margins; a plain browser does not, and without this every
+   paragraph gains ~30px and most slides overflow the 1080px box. */
+* { margin: 0; }
 html, body { margin: 0; background: #11161f; }
 body { display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 28px 0; }
 .stage { width: 1920px; height: 1080px; transform-origin: top center; }
@@ -215,7 +218,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="spacer"></div>
 <p class="note">National Central University · 24 December 2026</p>
 </section>
-<p class="folio">1 / 19</p></div></div>
+<p class="folio">1 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="agenda" data-transition="fade">
 <p class="eyebrow">ROADMAP</p>
 <h2>What we will cover</h2>
@@ -229,7 +232,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="spacer"></div>
 <p class="note">Three of these are findings we did not expect when we started. We will flag each one.</p>
 </section>
-<p class="folio">2 / 19</p></div></div>
+<p class="folio">2 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="task" data-transition="fade">
 <p class="eyebrow">THE TASK</p>
 <h2>Given a drug and a disease, are they associated?</h2>
@@ -241,7 +244,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="spacer"></div>
 <p class="sub">There are no negative examples anywhere in this data. An unlisted pair means <b>unknown</b>, not <b>no</b>. Every choice that follows comes from that one fact.</p>
 </section>
-<p class="folio">3 / 19</p></div></div>
+<p class="folio">3 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="features" data-transition="fade">
 <p class="eyebrow">METHOD · FROM RECORDS TO VECTORS</p>
 <h2>Six views of a drug, one vector per disease</h2>
@@ -256,7 +259,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="spacer"></div>
 <p class="note">Variants of one molecule share the first block of their InChIKey, so omeprazole and esomeprazole stay together: 1,410 drugs fall into <b>1,384 groups</b>, and a group is never split across folds.</p>
 </section>
-<p class="folio">4 / 19</p></div></div>
+<p class="folio">4 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="composition" data-transition="fade">
 <p class="eyebrow">FINDING 1 · WHAT THE LABELS MEAN</p>
 <h2>62% of the links are side effects, not treatments</h2>
@@ -269,7 +272,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 </div>
 </div>
 </section>
-<p class="folio">5 / 19</p></div></div>
+<p class="folio">5 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="evaluation" data-transition="fade">
 <p class="eyebrow">METHOD · HOW WE EVALUATE</p>
 <h2>Two settings, and no sampled negatives</h2>
@@ -291,14 +294,14 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <p class="body" style="font-size:28px">No negatives are sampled, in training or in testing. A candidate disease competes against all 1,573, which is the situation a real screen faces. We report AUPRC, because AUROC sits near 0.9 for everything here and hides the differences.</p>
 </div>
 </section>
-<p class="folio">6 / 19</p></div></div>
+<p class="folio">6 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="protocol" data-transition="fade">
 <p class="eyebrow">FINDING 2 · THE HEADLINE</p>
 <h2>The protocol decides the score, not the model</h2>
 <div class="figcard" style="margin-top:36px"><img src="assets/protocol.png" alt="Grouped bars comparing AUROC and AUPRC for our model and the popularity baseline under three negative-sampling choices. AUPRC is 0.21 against all unlisted pairs, 0.95 with random one-to-one negatives, and 0.98 with easy one-to-one negatives." style="width:1400px; height:461px; object-fit:contain"></div>
-<p class="note" style="margin-top:28px; font-size:28px">One model, one set of predictions, scored three ways. AUPRC <b>0.21 → 0.98</b> with nothing changed but the negatives — and a popularity baseline that never looks at the drug reaches <b>0.97</b> the same way.</p>
+<p class="note" style="margin-top:28px; font-size:28px">One model, one set of predictions, scored three ways. AUPRC <b>0.21 → 0.98</b> with nothing changed but the negatives — and a popularity baseline with no chemistry and no text reaches <b>0.97</b> the same way (known drugs).</p>
 </section>
-<p class="folio">7 / 19</p></div></div>
+<p class="folio">7 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="models" class="dark" data-transition="fade">
 <p class="eyebrow">THE MODELS</p>
 <h2>Two networks, both scoring one drug against all 1,573 diseases</h2>
@@ -319,14 +322,14 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="spacer"></div>
 <p class="note" style="font-size:28px">Trained on every cell of the matrix with binary cross-entropy — no negative sampling in training either. Early stopping on validation AUPRC. One configuration for every experiment, chosen on the validation half of three folds.</p>
 </section>
-<p class="folio">8 / 19</p></div></div>
+<p class="folio">8 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="benchmark" data-transition="fade">
 <p class="eyebrow">RESULTS · FIVE-FOLD CROSS-VALIDATION</p>
 <h2>Both networks beat every baseline</h2>
 <div class="figcard" style="margin-top:32px"><img src="assets/benchmark.png" alt="Two bar charts of AUPRC with error bars. On known drugs neighbour attention reaches 0.211 and the best baseline 0.162. On new drugs neighbour attention reaches 0.321 and kernel ridge 0.301." style="width:1500px; height:485px; object-fit:contain"></div>
 <p class="note" style="margin-top:28px; font-size:28px">Neighbour attention wins all five folds in both settings. But on new drugs its margin over kernel ridge, <b>+0.020</b>, is smaller than the spread between folds, <b>± 0.024</b> — a well-tuned similarity baseline is close, and we say so.</p>
 </section>
-<p class="folio">9 / 19</p></div></div>
+<p class="folio">9 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="ablation" data-transition="fade">
 <p class="eyebrow">FINDING 3 · WHERE THE SIGNAL COMES FROM</p>
 <h2>Half of it is text written about approved drugs</h2>
@@ -339,7 +342,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 </div>
 </div>
 </section>
-<p class="folio">10 / 19</p></div></div>
+<p class="folio">10 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="leaveout" data-transition="fade">
 <p class="eyebrow">FINDING 3 · CONTINUED</p>
 <h2>Remove the structure and the model improves</h2>
@@ -352,14 +355,21 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 </div>
 </div>
 </section>
-<p class="folio">11 / 19</p></div></div>
+<p class="folio">11 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="leakage" data-transition="fade">
 <p class="eyebrow">FINDING 3 · PUT TO THE TEST</p>
 <h2>But the text is not naming the answer</h2>
 <div class="figcard" style="margin-top:36px"><img src="assets/leakage.png" alt="Three panels. Left: the disease is named in the drug's own text for 3.5% of known links, against 0.2% expected by chance. Middle: AUPRC on new drugs is 0.320 with all six sources, 0.323 with every disease name masked out of the text, 0.312 with the clinical categories dropped as well, and 0.163 with chemical structure and protein targets only. Right: all categories alone reach 0.289, the clinical ones 0.269, mechanism 0.213 and chemical class 0.188." style="width:1640px; height:418px; object-fit:contain"></div>
 <p class="note" style="margin-top:28px; font-size:28px">Mask all 1,573 disease names out of the text and the model does not get worse &mdash; it gains <b>0.003</b>, on five folds out of five. Drop the clinical categories too and it still scores <b>0.312</b> against 0.320. The circularity we suspected explains <b>5%</b> of the margin over structure and targets.</p>
 </section>
-<p class="folio">12 / 19</p></div></div>
+<p class="folio">12 / 20</p></div></div>
+<div class="stage"><div class="plate"><section id="diseaseside" data-transition="fade">
+<p class="eyebrow">FINDING 3 · THE OTHER SIDE</p>
+<h2>Delete the disease input entirely and almost nothing happens</h2>
+<div class="figcard" style="margin-top:30px"><img src="assets/disease_side.png" alt="Left: AUPRC on new drugs is 0.320 with the full disease input, 0.320 with the MeSH group alone, 0.318 with name and description alone and 0.310 with no disease input at all. Right: the paired change against the full input is 0.000, -0.001 and -0.010, against -0.157 when the drug text and categories are removed." style="width:1560px; height:449px; object-fit:contain"></div>
+<p class="note" style="margin-top:26px; font-size:27px">We ablate the drug six ways, so we did the same to the disease. Taking away its <b>803 dimensions</b> of PubMedBERT and MeSH groups costs <b>0.010 AUPRC</b> &mdash; a third of one fold&rsquo;s spread. Taking away the drug text costs <b>0.157</b>. The benchmark is almost entirely one-sided.</p>
+</section>
+<p class="folio">13 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="evidence" data-transition="fade">
 <p class="eyebrow">FINDING 4 · FIXING WHAT IT LEARNS</p>
 <h2>Train on treatments only, and it stops predicting harm</h2>
@@ -373,21 +383,21 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 </div>
 </div>
 </section>
-<p class="folio">13 / 19</p></div></div>
+<p class="folio">14 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="newlinks" data-transition="fade">
 <p class="eyebrow">FINDING 5 · AN EXTERNAL TEST</p>
 <h2>It ranks treatments the dataset never listed</h2>
 <div class="figrow">
 <div class="figcard"><img src="assets/new_links.png" alt="Bar chart of confirmed treatments among the thousand best-ranked unlisted pairs: 28 for the network trained on treatments, 20 for popularity, 16 for the network trained on all links, 13 for matrix factorisation and 6 for kernel ridge." style="width:1100px; height:409px; object-fit:contain"></div>
 <div class="figcol">
-<p style="font-size:28px">CTD has grown since the dataset was built. <b>1,036</b> therapeutic links it lists today are absent from our 2.2 million candidate pairs — a base rate of 0.05%, and no model saw any of them.</p>
-<p style="font-size:28px; color:#4e5f75">Our network puts <b>28</b> of them in its top 1,000 — <b>59× chance</b>, and first of every method we tried.</p>
-<p style="font-size:28px; color:#4e5f75">The best baseline finds <b>20</b>. The lead is real, but it is 1.4×, not a different league — and at the top 500 popularity is actually ahead.</p>
+<p style="font-size:25px">CTD has grown since the dataset was built. <b>1,036</b> therapeutic links it lists today are absent from our 2.2 million candidate pairs — a base rate of 0.05%, and no model saw any of them.</p>
+<p style="font-size:25px; color:#4e5f75">Our network puts <b>28</b> of them in its top 1,000 — <b>59× chance</b>, and first of every method we tried.</p>
+<p style="font-size:25px; color:#4e5f75">The best baseline finds <b>20</b>. The lead is real, but it is 1.4×, not a different league — and at the top 500 popularity is actually ahead.</p>
 </div>
 </div>
-<p class="note" style="margin-top:36px; font-size:26px">What those top pairs actually are: well-established uses this 2024 snapshot simply omits — paclitaxel for pancreatic cancer, ibuprofen for rheumatoid arthritis. That is the sanity check we wanted to pass. <b>It is not a discovery, and nothing here is medical advice.</b></p>
+<p class="note" style="margin-top:20px; font-size:24px">What those top pairs actually are: well-established uses this 2024 snapshot simply omits — paclitaxel for pancreatic cancer, ibuprofen for rheumatoid arthritis. That is the sanity check we wanted to pass. <b>It is not a discovery, and nothing here is medical advice.</b></p>
 </section>
-<p class="folio">14 / 19</p></div></div>
+<p class="folio">15 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="demo" class="dark" data-transition="fade">
 <p class="eyebrow">A WORKED EXAMPLE</p>
 <h2>Every prediction names the drugs it came from</h2>
@@ -403,19 +413,19 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 </div>
 <p class="note" style="margin-top:32px; font-size:26px">The script retrains from scratch with metformin&rsquo;s whole molecule group held out, so the ranking is never a lookup of something the model memorised. The names on the right are the training drugs its attention weighted most.</p>
 </section>
-<p class="folio">15 / 19</p></div></div>
+<p class="folio">16 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="engineering" class="dark" data-transition="fade">
 <p class="eyebrow">HOW WE KEPT OURSELVES HONEST</p>
 <h2>Every number in this talk is one command away</h2>
 <div class="cards">
 <div class="card"><p class="num">5</p><p class="lab">folds behind every number, reported as mean and standard deviation &mdash; never a single run</p></div>
 <div class="card"><p class="num">0</p><p class="lab">negatives sampled, in training or in testing: every cell of the matrix is scored</p></div>
-<div class="card"><p class="num">4</p><p class="lab">tests for what would silently invalidate the results, run on every change</p></div>
+<div class="card"><p class="num">15</p><p class="lab">automated checks for what would silently invalidate the results: split leakage, metrics, self-attention, text masking</p></div>
 </div>
 <div class="spacer"></div>
 <p class="note" style="font-size:27px">The tests check the three things we could not verify by eye: that no split leaks a test pair into training, that our fast metrics match scikit-learn exactly, and that no drug ever attends to itself or to a variant of itself. One configuration is used for every experiment, chosen once on the validation half of three folds.</p>
 </section>
-<p class="folio">16 / 19</p></div></div>
+<p class="folio">17 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="limits" data-transition="fade">
 <p class="eyebrow">LIMITS</p>
 <h2>What these numbers cannot tell you</h2>
@@ -428,7 +438,7 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="lim"><p class="h">No therapeutic claim</p><p class="b">Nothing here is a discovery and nothing here is medical advice. The top of our ranking is textbook medicine the snapshot omits.</p></div>
 </div>
 </section>
-<p class="folio">17 / 19</p></div></div>
+<p class="folio">18 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="takeaways" class="accent" data-transition="fade">
 <p class="eyebrow">WHAT WE TAKE AWAY</p>
 <h2>Four things we would tell the next group</h2>
@@ -439,9 +449,9 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <div class="step"><p class="n">4</p><p class="t">Hold out whole molecules, and ask which features a genuinely new drug would actually have.</p></div>
 </div>
 <div class="spacer"></div>
-<p class="note" style="font-size:28px">Code, every result table and all six figures: <b>github.com/Kingwizar/drug-repositioning-group13</b></p>
+<p class="note" style="font-size:28px">Code, every result table and all eight figures: <b>github.com/Kingwizar/drug-repositioning-group13</b></p>
 </section>
-<p class="folio">18 / 19</p></div></div>
+<p class="folio">19 / 20</p></div></div>
 <div class="stage"><div class="plate"><section id="thanks" class="accent" data-transition="fade">
 <p class="eyebrow">GROUP 13 · CE6146</p>
 <div class="spacer"></div>
@@ -449,9 +459,9 @@ section { width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidde
 <p class="sub">Questions welcome &mdash; especially about the protocol.</p>
 <p class="big-link">github.com/Kingwizar/drug-repositioning-group13</p>
 <div class="spacer"></div>
-<p class="note">Code, the five result tables, all six figures, and the tests behind them.</p>
+<p class="note">Code, the result tables, all eight figures, and the tests behind them.</p>
 </section>
-<p class="folio">19 / 19</p></div></div>
+<p class="folio">20 / 20</p></div></div>
 <script>
 // Scale every slide to the window; arrow keys, page keys and the space bar step through them.
 const stages = [...document.querySelectorAll('.stage')];

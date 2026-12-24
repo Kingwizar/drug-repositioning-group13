@@ -231,6 +231,54 @@ def new_links() -> None:
     save(fig, "new_links")
 
 
+DISEASE_NAMES = {
+    "name and description + group": "Name and description\n+ MeSH group (803 dims)",
+    "only group": "MeSH group only\n(35 dims)",
+    "only name and description": "Name and description\nonly (768 dims)",
+    "learned embedding only": "Nothing: learned\nembedding only",
+}
+
+
+def disease_side() -> None:
+    """The drug side is ablated six ways; this is the disease side, taken away entirely.
+
+    Left: AUPRC for each disease input. Right: the paired change against the full input, on the
+    same five folds, with the cost of removing the drug text for scale.
+    """
+    folds = pd.read_csv(RESULTS / "disease_side.csv").pivot(index="fold", columns="disease_features", values="auprc")
+    full = folds["name and description + group"]
+    leakage = pd.read_csv(RESULTS / "leakage.csv").pivot(index="fold", columns="condition", values="auprc")
+    text_cost = (leakage["preclinical only"] - leakage["all six"]).mean()
+
+    order = list(DISEASE_NAMES)
+    mean, sd = folds[order].mean(), folds[order].std()
+    fig, axes = plt.subplots(1, 2, figsize=(12.5, 3.6), width_ratios=[1, 1])
+
+    bars(axes[0], [DISEASE_NAMES[v] for v in order], mean, [BLUE, GRAY, GRAY, ORANGE], sd, "{:.3f}")
+    axes[0].set_title("What the disease side is given", pad=24)
+    axes[0].set_xlabel("AUPRC on new drugs, all six drug sources, 5 folds")
+
+    ax = axes[1]
+    change = folds[order[1:]].sub(full, axis=0)
+    names = [DISEASE_NAMES[v].replace("\n", " ") for v in order[1:]] + ["For scale: all drug text\nand categories removed"]
+    values = list(change.mean()) + [text_cost]
+    y = np.arange(len(values))[::-1]
+    ax.barh(y, values, height=0.56, color=[GRAY, GRAY, ORANGE, BLUE])
+    for yi, value in zip(y, values):
+        side = -1 if value < 0 else 1
+        ax.annotate(f"{value:+.3f}".replace("+0.000", "0.000"), (value, yi), xytext=(side * 7, 0),
+                    textcoords="offset points", va="center", ha="right" if value < 0 else "left", color=INK)
+    ax.set_yticks(y, [n.replace("\n", " ") if len(n) < 34 else n for n in names])
+    ax.axvline(0, color=AXIS, linewidth=1.2)
+    ax.set_xlim(min(values) * 1.35, abs(min(values)) * 0.45)
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:+.02f}".replace("+0.00", "0")))
+    ax.set_title("What it costs to take it away", pad=24)
+    ax.set_xlabel("Change in AUPRC against the full input, same five folds")
+
+    fig.tight_layout(w_pad=4)
+    save(fig, "disease_side")
+
+
 def leakage() -> None:
     """How much of the signal is knowledge recorded after the drug's use was known?
 
@@ -282,5 +330,5 @@ def leakage() -> None:
 
 if __name__ == "__main__":
     FIGURES.mkdir(exist_ok=True)
-    for draw in [composition, benchmark, protocol, ablation, evidence, new_links, leakage]:
+    for draw in [composition, benchmark, protocol, ablation, evidence, new_links, leakage, disease_side]:
         draw()
