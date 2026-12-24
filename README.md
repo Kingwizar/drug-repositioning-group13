@@ -10,6 +10,9 @@ The slides for the talk, and the script that goes with them, are in
 [`presentation/`](presentation/) — open `presentation/index.html` in a browser, or read the PDF
 export [`presentation/Group13_DrugRepositioning_slides.pdf`](presentation/Group13_DrugRepositioning_slides.pdf).
 
+The 12-minute PowerPoint we present is [`presentation/Group13_DrugRepositioning.pptx`](presentation/Group13_DrugRepositioning.pptx),
+with its spoken text in [`presentation/oral-12min.md`](presentation/oral-12min.md).
+
 To check every number below in a few seconds, without the dataset or a GPU, run
 [`notebooks/reproduce_results.ipynb`](notebooks/reproduce_results.ipynb): it rebuilds each table from
 the files in `results/`.

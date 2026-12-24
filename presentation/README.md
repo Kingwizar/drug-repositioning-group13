@@ -33,11 +33,15 @@ deck was built. The slides built in the editor refer to their figures by a deck 
 `scripts/build_presentation.py` maps to `assets/` through `IMAGES`; `diseaseside.html` was written by
 hand and points at `assets/` directly.
 
-## PowerPoint version
+## PowerPoint version, 12 minutes
 
-`Group13_DrugRepositioning.pptx` is a separate, shorter deck (17 slides plus 2 backup, about twenty
-minutes) for presenting from PowerPoint, with speaker notes on every slide. It is written
-independently of the HTML deck: if a number changes, change it in both.
+`Group13_DrugRepositioning.pptx` is the deck we present: 14 slides for twelve minutes, then 5 backup
+slides for questions (the six views of a drug, a worked example, the limits, all results,
+reproducibility). The spoken text is in **`oral-12min.md`**, slide by slide with the speaker for each,
+and it is also in the speaker notes of the .pptx. About 1,600 words, which is roughly twelve minutes.
+
+The HTML deck below is the longer version (20 slides, about twenty minutes) with its own script in
+`speaker-notes.md`. The two are written independently: if a number changes, change it in both.
 
 ## Making a PDF, or taking it into Canva
 
