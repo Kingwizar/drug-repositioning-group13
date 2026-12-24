@@ -4,7 +4,7 @@
 <div class="cards">
 <div class="card"><p class="num">5</p><p class="lab">folds behind every number, reported as mean and standard deviation &mdash; never a single run</p></div>
 <div class="card"><p class="num">0</p><p class="lab">negatives sampled, in training or in testing: every cell of the matrix is scored</p></div>
-<div class="card"><p class="num">4</p><p class="lab">tests for what would silently invalidate the results, run on every change</p></div>
+<div class="card"><p class="num">15</p><p class="lab">automated checks for what would silently invalidate the results: split leakage, metrics, self-attention, text masking</p></div>
 </div>
 <div class="spacer"></div>
 <p class="note" style="font-size:27px">The tests check the three things we could not verify by eye: that no split leaks a test pair into training, that our fast metrics match scikit-learn exactly, and that no drug ever attends to itself or to a variant of itself. One configuration is used for every experiment, chosen once on the validation half of three folds.</p>
