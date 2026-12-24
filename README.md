@@ -20,9 +20,10 @@ Group 13, CE6146 Introduction to Deep Learning, National Central University.
 
 | Member | Contribution |
 |---|---|
-| _name_ | _to fill in_ |
-| _name_ | _to fill in_ |
-| _name_ | _to fill in_ |
+| [@Kingwizar](https://github.com/Kingwizar) | Data pipeline and features, the two networks, the baselines, the benchmark, protocol, ablation, evidence and external-test experiments, the figures, the slides |
+| [@Veritexxx](https://github.com/Veritexxx) | The leakage audit (masking disease names, sorting the categories) and the disease-side ablation |
+| [@Oxnight](https://github.com/Oxnight) | The reproduction notebook, the PDF export of the deck, slide-overflow and macOS download fixes |
+| [@MrArnaudMichel](https://github.com/MrArnaudMichel) | Review of the documentation and the test notes |
 
 ## What we found
 
@@ -204,7 +205,7 @@ New drugs, all six drug views, the same five folds:
 
 Deleting the entire disease-side input costs 0.010 AUPRC, about a third of one fold's standard
 deviation of 0.028. Thirty-five binary MeSH flags match 768 dimensions of PubMedBERT exactly. For
-comparison, taking away the four written drug sources (categories and the three text fields) costs 0.157.
+comparison, taking away the drug text costs 0.157.
 
 So the benchmark is almost entirely one-sided: what can be measured here lives on the drug side, and
 the disease side is nearly free. The reason is the protocol, not the biology — in the new-drugs
@@ -308,14 +309,13 @@ jupyter notebook notebooks/reproduce_results.ipynb   # rebuilds the tables from 
 Feature building (fingerprints and PubMedBERT embeddings) runs once on first use and is cached in
 `data/processed/`. Data is not stored in this repository.
 
-Install `torch` from the CUDA index *before* `requirements.txt`. The bare `torch` pin there
-resolves to the CPU-only wheel on Windows, which runs the experiments but turns two hours into
-a night. Check with `python -c "import torch; print(torch.cuda.is_available())"`.
-
 Notes for reproducing:
 
 - Developed with Python 3.12. The experiments use a GPU when there is one and fall back to the CPU,
-  where they are much slower (see the CUDA note above); the tests run in seconds on a laptop.
+  where they are much slower; `scripts/predict.py` and the tests are fine on a laptop.
+- Install `torch` from the CUDA index *before* `requirements.txt`. The bare `torch` pin there
+  resolves to the CPU-only wheel on Windows, which runs the experiments but turns two hours into
+  a night. Check with `python -c "import torch; print(torch.cuda.is_available())"`.
 - Every split and every model is seeded (the fold number), so a rerun on the same data gives the same
   folds. GPU kernels are not bit-for-bit deterministic, so expect differences in the third decimal.
 - CTD is updated monthly and `download_data.py` fetches the current release. Tables built from CTD
@@ -341,7 +341,7 @@ Notes for reproducing:
 | `notebooks/reproduce_results.ipynb` | Rebuilds every table of this README from `results/`, with no data and no GPU |
 | `tests/` | 15 checks for what would silently invalidate the results (leaking splits, metrics, self-attention, text masking) |
 | `results/`, `figures/` | Every number and figure in this README |
-| `presentation/` | The nineteen slides we present, and the speaker script |
+| `presentation/` | The twenty slides we present, and the speaker script |
 
 ## Data
 

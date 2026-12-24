@@ -1,7 +1,7 @@
 # Presentation
 
-The slides we give in class on 24 December 2026, and the script that goes with them. Nineteen
-slides, about twenty minutes.
+The slides we give in class on 24 December 2026, and the script that goes with them. Twenty
+slides, about twenty-two minutes.
 
 Open **`index.html`** in any browser. Arrow keys, page keys or the space bar step through the deck;
 scrolling works too. The slides are 1920 × 1080 and scale to the window.
@@ -19,15 +19,19 @@ we would give.
 | 8–9 | The two networks, the benchmark against four baselines | Both networks beat every baseline in both settings |
 | 10–11 | The ablation, both halves | The signal is in prose written about already-approved drugs |
 | 12 | Masking the disease names out of that prose | The prose is not naming the answer: masking it costs nothing |
-| 13–14 | Treatments versus side effects; the external test | |
-| 15–19 | A worked prediction, how the work is checked, the limits, what we take away | |
+| 13 | Ablating the disease side of the input | Deleting it entirely costs 0.010 AUPRC, against 0.157 for the drug text |
+| 14–15 | Treatments versus side effects; the external test | |
+| 16–20 | A worked prediction, how the work is checked, the limits, what we take away | |
 
-Slide 12 is optional: delete `"leakage"` from `order` in `src/deck.json` and rebuild to drop it.
-Nothing else depends on it.
+Slides 12 and 13 are optional: delete `"leakage"` or `"diseaseside"` from `order` in `src/deck.json`
+and rebuild to drop either. Nothing else depends on them, except the two mentions of slide thirteen
+in the notes of slides 19 and 20.
 
 Every figure in `assets/` is produced by `scripts/make_figures.py`, except
 `ablation_single_source.png`, which is the left panel of `figures/ablation.png` as it stood when the
-deck was built.
+deck was built. The slides built in the editor refer to their figures by a deck content id, which
+`scripts/build_presentation.py` maps to `assets/` through `IMAGES`; `diseaseside.html` was written by
+hand and points at `assets/` directly.
 
 ## PowerPoint version
 
@@ -37,7 +41,7 @@ independently of the HTML deck: if a number changes, change it in both.
 
 ## Making a PDF, or taking it into Canva
 
-`Group13_DrugRepositioning_slides.pdf` is a ready-made export of the nineteen slides, one per page at
+`Group13_DrugRepositioning_slides.pdf` is a ready-made export of the twenty slides, one per page at
 1920 × 1080, for presenting without a browser or without internet (the HTML loads two web fonts).
 Regenerate it after any change to the slides.
 
