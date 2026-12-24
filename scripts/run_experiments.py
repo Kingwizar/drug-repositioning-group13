@@ -1,6 +1,6 @@
 """Run every experiment of the project and write the numbers to results/.
 
-Usage: python scripts/run_experiments.py [benchmark] [ablation] [protocol] [evidence] [new_links] [leakage]
+Usage: python scripts/run_experiments.py [benchmark] [ablation] [protocol] [evidence] [new_links] [leakage] [disease_side]
 With no argument, everything runs in that order. "benchmark" saves the scores that the
 last three read, and "evidence" saves the treatment scores that "new_links" reads.
 """
@@ -19,7 +19,13 @@ sys.path.insert(0, str(ROOT))
 
 from drugrepo import baselines  # noqa: E402
 from drugrepo.ctd import load_evidence  # noqa: E402
-from drugrepo.data import ALL_VIEWS, PRECLINICAL_VIEWS, Dataset, load_dataset  # noqa: E402
+from drugrepo.data import (  # noqa: E402
+    ALL_VIEWS,
+    PRECLINICAL_VIEWS,
+    Dataset,
+    disease_sources,
+    load_dataset,
+)
 from drugrepo.metrics import evaluate  # noqa: E402
 from drugrepo.splits import N_FOLDS, SETTINGS, Split, make_splits  # noqa: E402
 from drugrepo.train import Config, Trainer  # noqa: E402
@@ -255,9 +261,42 @@ def leakage(data: Dataset) -> None:
         pd.DataFrame(rows).to_csv(RESULTS / "leakage.csv", index=False)
 
 
+def disease_side(data: Dataset) -> None:
+    """What does the disease half of the input contribute?
+
+    The six drug views are ablated one by one, but `disease_features` never is, even
+    though it is also two sources concatenated: PubMedBERT over the disease name and
+    description, and a multi-hot of its MeSH SlimMapping groups. Dropping both is a fair
+    condition rather than a broken one, because the model keeps a free learned embedding
+    and a prevalence-initialised bias per disease, so the disease side simply falls back
+    on what the training labels alone teach it. Every disease is seen during training in
+    the new-drugs setting, so that fallback may be all it ever needed.
+    """
+    sources = disease_sources()
+    both = np.concatenate([sources["text"], sources["group"]], axis=1)
+    assert np.array_equal(both, data.disease_features), "disease_sources is out of step with load_dataset"
+    conditions = {
+        "name and description + group": both,
+        "only name and description": sources["text"],
+        "only group": sources["group"],
+        "learned embedding only": np.zeros((len(data.diseases), 1), dtype=np.float32),
+    }
+    print({name: features.shape[1] for name, features in conditions.items()}, flush=True)
+
+    rows = []
+    for fold, split in enumerate(make_splits(data.labels, data.drug_groups, "new_drugs")):
+        for name, features in conditions.items():
+            variant = replace(data, disease_features=features)
+            score = train_and_score(variant, split, ALL_VIEWS, "new_drugs", MAIN_MODEL, seed=fold)
+            rows.append({"disease_features": name, "fold": fold,
+                         **evaluate(score, data.labels, split.test_mask)})
+            print(fold, name, round(rows[-1]["auprc"], 3), flush=True)
+        pd.DataFrame(rows).to_csv(RESULTS / "disease_side.csv", index=False)
+
+
 EXPERIMENTS = {
     "benchmark": benchmark, "ablation": ablation, "protocol": protocol, "evidence": evidence,
-    "new_links": new_links, "leakage": leakage,
+    "new_links": new_links, "leakage": leakage, "disease_side": disease_side,
 }
 
 if __name__ == "__main__":
